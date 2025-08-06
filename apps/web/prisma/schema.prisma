@@ -1,0 +1,442 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// =====================================================
+// PROFILES TABLE
+// =====================================================
+model Profile {
+  id                    String    @id @db.Uuid
+  username              String?   @unique @db.Text
+  fullName              String?   @map("full_name") @db.Text
+  avatarUrl             String?   @map("avatar_url") @db.Text
+  email                 String?   @db.Text
+  createdAt             DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  updatedAt             DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz
+  isPremium             Boolean   @default(false) @map("is_premium")
+  subscriptionEndDate   DateTime? @map("subscription_end_date") @db.Timestamptz
+  preferredLanguage     String    @default("en") @map("preferred_language") @db.Text
+  timezone              String    @default("UTC") @db.Text
+  notificationPreferences Json    @default("{\"email\": true, \"push\": false}") @map("notification_preferences")
+
+  // Relations
+  userProgress UserProgress[]
+  userAchievements UserAchievement[]
+  friendshipsInitiated Friendship[] @relation("InitiatedFriendships")
+  friendshipsReceived Friendship[] @relation("ReceivedFriendships")
+  userPurchases UserPurchase[]
+  exerciseAttempts ExerciseAttempt[]
+  conceptReviews ConceptReview[]
+  userProficiency UserProficiency[]
+  learningSessions LearningSession[]
+  learningProfile UserLearningProfile?
+  savedContent SavedContent[]
+  userLessonProgress UserLessonProgress[]
+
+  @@map("profiles")
+}
+
+// =====================================================
+// USER PROGRESS TABLE
+// =====================================================
+model UserProgress {
+  userId                String    @id @map("user_id") @db.Uuid
+  createdAt             DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  selectedLanguage      String    @default("it") @map("selected_language") @db.Text
+  totalXp               Int       @default(0) @map("total_xp")
+  gems                  Int       @default(0)
+  streak                Int       @default(0)
+  lastCompletedDate     DateTime? @map("last_completed_date") @db.Timestamptz
+  availableSkips        Int       @default(0) @map("available_skips")
+  activeBoostMultiplier Int       @default(1) @map("active_boost_multiplier")
+  boostEndTime          BigInt?   @map("boost_end_time")
+  dailyProgress         Int?      @map("daily_progress")
+  dailyQuests           Json[]    @map("daily_quests")
+  isWordBankEnabled     Boolean   @default(true) @map("is_word_bank_enabled")
+  lastLessonResult      Json?     @map("last_lesson_result")
+  lastQuestResetDate    DateTime? @map("last_quest_reset_date") @db.Timestamptz
+  lessonsCompletedToday Int       @default(0) @map("lessons_completed_today")
+  updatedAt             DateTime? @default(now()) @updatedAt @map("updated_at") @db.Timestamptz
+  username              String?   @db.Text
+  xpEarnedToday         Int?      @default(0) @map("xp_earned_today")
+  completedLessonsIt    String[]  @default([]) @map("completed_lessons_it") @db.Text
+  unlockedLessonsIt     String[]  @default(["{greetings-essentials}"]) @map("unlocked_lessons_it") @db.Text
+  completedLessonsEs    String[]  @default([]) @map("completed_lessons_es") @db.Text
+  unlockedLessonsEs     String[]  @default(["{basics-1}"]) @map("unlocked_lessons_es") @db.Text
+  completedLessonsRo    String[]  @default([]) @map("completed_lessons_ro") @db.Text
+  unlockedLessonsRo     String[]  @default([]) @map("unlocked_lessons_ro") @db.Text
+  profileId             String?   @map("profile_id") @db.Uuid
+  currentCourse         String    @default("it") @map("current_course") @db.Text
+  coursesProgress       Json      @default("{}") @map("courses_progress")
+  achievements          Json      @default("[]")
+  totalStudyTime        Int       @default(0) @map("total_study_time")
+  lastStudySession      DateTime? @map("last_study_session") @db.Timestamptz
+  preferredStudyTime    String    @default("anytime") @map("preferred_study_time") @db.Text
+  studyRemindersEnabled Boolean   @default(true) @map("study_reminders_enabled")
+
+  // Relations
+  profile Profile? @relation(fields: [profileId], references: [id], onDelete: Cascade)
+
+  @@index([userId], map: "idx_user_progress_user_id")
+  @@index([selectedLanguage], map: "idx_user_progress_selected_language")
+  @@map("user_progress")
+}
+
+// =====================================================
+// ACHIEVEMENTS TABLE
+// =====================================================
+model Achievement {
+  id               String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code             String    @unique @db.Text
+  name             String    @db.Text
+  description      String    @db.Text
+  category         String    @db.Text
+  icon             String    @db.Text
+  points           Int       @default(10)
+  requirement      Json
+  isActive         Boolean   @default(true) @map("is_active")
+  displayOrder     Int       @default(0) @map("display_order")
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz
+
+  // Relations
+  userAchievements UserAchievement[]
+
+  @@index([category], map: "idx_achievements_category")
+  @@map("achievements")
+}
+
+// =====================================================
+// USER ACHIEVEMENTS TABLE
+// =====================================================
+model UserAchievement {
+  id              String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId          String    @map("user_id") @db.Uuid
+  achievementId   String    @map("achievement_id") @db.Uuid
+  unlockedAt      DateTime  @default(now()) @map("unlocked_at") @db.Timestamptz
+  progress        Json      @default("{}")
+  isNotified      Boolean   @default(false) @map("is_notified")
+
+  // Relations
+  user        Profile     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  achievement Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, achievementId], map: "unique_user_achievement")
+  @@index([userId], map: "idx_user_achievements_user_id")
+  @@index([achievementId], map: "idx_user_achievements_achievement_id")
+  @@map("user_achievements")
+}
+
+// =====================================================
+// FRIENDSHIPS TABLE
+// =====================================================
+model Friendship {
+  id           String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId       String    @map("user_id") @db.Uuid
+  friendId     String    @map("friend_id") @db.Uuid
+  status       String    @default("pending") @db.Text
+  createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  acceptedAt   DateTime? @map("accepted_at") @db.Timestamptz
+
+  // Relations
+  user   Profile @relation("InitiatedFriendships", fields: [userId], references: [id], onDelete: Cascade)
+  friend Profile @relation("ReceivedFriendships", fields: [friendId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, friendId], map: "unique_friendship")
+  @@index([userId], map: "idx_friendships_user_id")
+  @@index([friendId], map: "idx_friendships_friend_id")
+  @@map("friendships")
+}
+
+// =====================================================
+// SHOP ITEMS TABLE
+// =====================================================
+model ShopItem {
+  id            String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  itemType      String    @map("item_type") @db.Text
+  name          String    @db.Text
+  description   String    @db.Text
+  price         Int
+  currency      String    @default("gems") @db.Text
+  metadata      Json      @default("{}")
+  isActive      Boolean   @default(true) @map("is_active")
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz
+
+  // Relations
+  userPurchases UserPurchase[]
+
+  @@map("shop_items")
+}
+
+// =====================================================
+// USER PURCHASES TABLE
+// =====================================================
+model UserPurchase {
+  id           String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId       String    @map("user_id") @db.Uuid
+  itemId       String    @map("item_id") @db.Uuid
+  purchasedAt  DateTime  @default(now()) @map("purchased_at") @db.Timestamptz
+  priceAt      Int       @map("price_at")
+  metadata     Json      @default("{}")
+
+  // Relations
+  user     Profile  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  shopItem ShopItem @relation(fields: [itemId], references: [id])
+
+  @@index([userId], map: "idx_user_purchases_user_id")
+  @@map("user_purchases")
+}
+
+// =====================================================
+// EXERCISE ATTEMPTS TABLE
+// =====================================================
+model ExerciseAttempt {
+  id              String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId          String    @map("user_id") @db.Uuid
+  lessonId        String    @map("lesson_id") @db.Text
+  exerciseId      String    @map("exercise_id") @db.Text
+  exerciseType    String    @map("exercise_type") @db.Text
+  attemptedAt     DateTime  @default(now()) @map("attempted_at") @db.Timestamptz
+  isCorrect       Boolean   @map("is_correct")
+  timeTaken       Int       @map("time_taken")
+  hintsUsed       Int       @default(0) @map("hints_used")
+  userAnswer      Json      @map("user_answer")
+  correctAnswer   Json      @map("correct_answer")
+  metadata        Json      @default("{}")
+
+  // Relations
+  user Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId], map: "idx_exercise_attempts_user_id")
+  @@index([lessonId], map: "idx_exercise_attempts_lesson_id")
+  @@index([attemptedAt], map: "idx_exercise_attempts_attempted_at")
+  @@map("exercise_attempts")
+}
+
+// =====================================================
+// CONCEPT REVIEWS TABLE
+// =====================================================
+model ConceptReview {
+  id              String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId          String    @map("user_id") @db.Uuid
+  conceptId       String    @map("concept_id") @db.Text
+  lastReviewedAt  DateTime  @default(now()) @map("last_reviewed_at") @db.Timestamptz
+  reviewCount     Int       @default(1) @map("review_count")
+  correctCount    Int       @default(0) @map("correct_count")
+  nextReviewAt    DateTime  @map("next_review_at") @db.Timestamptz
+  difficulty      Float     @default(2.5)
+  interval        Int       @default(1)
+
+  // Relations
+  user Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, conceptId], map: "unique_user_concept")
+  @@index([userId], map: "idx_concept_reviews_user_id")
+  @@index([nextReviewAt], map: "idx_concept_reviews_next_review")
+  @@map("concept_reviews")
+}
+
+// =====================================================
+// USER PROFICIENCY TABLE
+// =====================================================
+model UserProficiency {
+  id                  String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId              String    @map("user_id") @db.Uuid
+  languageCode        String    @map("language_code") @db.Text
+  proficiencyLevel    String    @default("beginner") @map("proficiency_level") @db.Text
+  vocabularySize      Int       @default(0) @map("vocabulary_size")
+  grammarScore        Float     @default(0) @map("grammar_score")
+  pronunciationScore  Float     @default(0) @map("pronunciation_score")
+  fluencyScore        Float     @default(0) @map("fluency_score")
+  overallScore        Float     @default(0) @map("overall_score")
+  lastAssessedAt      DateTime  @default(now()) @map("last_assessed_at") @db.Timestamptz
+  updatedAt           DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz
+
+  // Relations
+  user Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, languageCode], map: "unique_user_language_proficiency")
+  @@index([userId], map: "idx_user_proficiency_user_id")
+  @@map("user_proficiency")
+}
+
+// =====================================================
+// LEARNING SESSIONS TABLE
+// =====================================================
+model LearningSession {
+  id              String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId          String    @map("user_id") @db.Uuid
+  startedAt       DateTime  @default(now()) @map("started_at") @db.Timestamptz
+  endedAt         DateTime? @map("ended_at") @db.Timestamptz
+  durationMinutes Int?      @map("duration_minutes")
+  lessonsCompleted Int      @default(0) @map("lessons_completed")
+  xpEarned        Int       @default(0) @map("xp_earned")
+  exercisesAttempted Int    @default(0) @map("exercises_attempted")
+  correctAnswers  Int       @default(0) @map("correct_answers")
+  languageCode    String    @map("language_code") @db.Text
+  sessionGoals    Json?     @map("session_goals")
+  sessionNotes    String?   @map("session_notes") @db.Text
+
+  // Relations
+  user Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId], map: "idx_learning_sessions_user_id")
+  @@index([startedAt], map: "idx_learning_sessions_started_at")
+  @@map("learning_sessions")
+}
+
+// =====================================================
+// USER LEARNING PROFILE TABLE
+// =====================================================
+model UserLearningProfile {
+  userId              String    @id @map("user_id") @db.Uuid
+  learningStyle       String    @default("balanced") @map("learning_style") @db.Text
+  dailyGoalMinutes    Int       @default(15) @map("daily_goal_minutes")
+  weeklyGoalDays      Int       @default(5) @map("weekly_goal_days")
+  preferredDifficulty String    @default("adaptive") @map("preferred_difficulty") @db.Text
+  focusAreas          Json      @default("[]") @map("focus_areas")
+  weaknessAreas       Json      @default("[]") @map("weakness_areas")
+  createdAt           DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  updatedAt           DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz
+
+  // Relations
+  profile Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_learning_profile")
+}
+
+// =====================================================
+// SAVED CONTENT TABLE
+// =====================================================
+model SavedContent {
+  id              String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId          String    @map("user_id") @db.Uuid
+  contentType     String    @map("content_type") @db.Text // 'story', 'exercise', 'conversation', etc.
+  title           String    @db.Text
+  content         Json      // Flexible JSON to store different content structures
+  metadata        Json      // Theme, difficulty, language, settings, etc.
+  audioUrls       Json?     @map("audio_urls") // Map of content IDs to audio file URLs
+  isFavorite      Boolean   @default(false) @map("is_favorite")
+  tags            String[]  @default([]) @db.Text
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  updatedAt       DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz
+  lastAccessedAt  DateTime? @map("last_accessed_at") @db.Timestamptz
+  
+  // Relations
+  user Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId, contentType], map: "idx_saved_content_user_type")
+  @@index([userId, createdAt], map: "idx_saved_content_user_created")
+  @@map("saved_content")
+}
+
+// =====================================================
+// USER LESSON PROGRESS TABLE
+// =====================================================
+model UserLessonProgress {
+  id           String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId       String    @map("user_id") @db.Uuid
+  lessonId     String    @map("lesson_id") @db.Uuid
+  courseCode   String    @map("course_code") @db.Text // 'it', 'es', 'ro', etc.
+  status       String    @db.Text // 'locked', 'unlocked', 'completed'
+  completedAt  DateTime? @map("completed_at") @db.Timestamptz
+  unlockedAt   DateTime? @map("unlocked_at") @db.Timestamptz
+  xpEarned     Int       @default(0) @map("xp_earned")
+  score        Float?    @db.Real // Percentage score if applicable
+  metadata     Json      @default("{}") // For storing additional progress data
+  
+  // Relations
+  user    Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson  Lesson  @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, lessonId])
+  @@index([userId, courseCode], map: "idx_user_lesson_progress_user_course")
+  @@index([userId, status], map: "idx_user_lesson_progress_user_status")
+  @@index([userId, completedAt], map: "idx_user_lesson_progress_completed")
+  @@map("user_lesson_progress")
+}
+
+// =====================================================
+// COURSE CONTENT TABLES
+// =====================================================
+model Course {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code        String    @unique @db.Text // 'it', 'es', etc.
+  name        String    @db.Text
+  description String    @db.Text
+  metadata    Json      @default("{}")
+  isActive    Boolean   @default(true) @map("is_active")
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz
+  
+  sections    Section[]
+  @@map("courses")
+}
+
+model Section {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  courseId    String    @map("course_id") @db.Uuid
+  code        String    @db.Text // '01-fundamentals'
+  title       String    @db.Text
+  description String    @db.Text
+  order       Int
+  metadata    Json      @default("{}")
+  
+  course      Course    @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  chapters    Chapter[]
+  
+  @@unique([courseId, code])
+  @@index([courseId], map: "idx_sections_course_id")
+  @@map("sections")
+}
+
+model Chapter {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  sectionId   String    @map("section_id") @db.Uuid
+  code        String    @db.Text // '01-greetings'
+  title       String    @db.Text
+  description String    @db.Text
+  order       Int
+  difficulty  String    @db.Text
+  metadata    Json      @default("{}") // Contains all chapter metadata
+  
+  section     Section   @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  lessons     Lesson[]
+  
+  @@unique([sectionId, code])
+  @@index([sectionId], map: "idx_chapters_section_id")
+  @@map("chapters")
+}
+
+model Lesson {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  chapterId   String    @map("chapter_id") @db.Uuid
+  code        String    @db.Text // 'greetings-essentials'
+  title       String    @db.Text
+  description String?   @db.Text
+  icon        String    @default("BookOpen") @db.Text
+  xpReward    Int       @default(15) @map("xp_reward")
+  gemReward   Int       @default(1) @map("gem_reward")
+  difficulty  String    @default("A1") @db.Text
+  order       Int       @default(0)
+  vocabulary  String[]  @default([]) @db.Text
+  reviewVocabulary String[] @default([]) @map("review_vocabulary") @db.Text
+  exercises   Json      @default("[]") // Store exercises as JSON for flexibility
+  culturalNotes String[] @default([]) @map("cultural_notes") @db.Text
+  metadata    Json      @default("{}")
+  
+  chapter     Chapter   @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  userLessonProgress UserLessonProgress[]
+  
+  @@unique([chapterId, code])
+  @@index([code], map: "idx_lessons_code")
+  @@index([chapterId], map: "idx_lessons_chapter_id")
+  @@map("lessons")
+}

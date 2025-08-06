@@ -1,0 +1,71 @@
+{
+  "id": "01-fundamentals",
+  "title": "Fundamentals",
+  "description": "Master the basics of Italian with essential vocabulary, greetings, numbers, and colors",
+  "order": 1,
+  "difficulty": "beginner",
+  "estimatedHours": 20,
+  "prerequisites": [],
+  "learningObjectives": [
+    "Learn basic Italian greetings and introductions",
+    "Master numbers 1-100 and basic counting",
+    "Identify and describe colors and shapes",
+    "Use essential adjectives for descriptions"
+  ],
+  "tooltipSentences": [
+    { "english": "Hello / Goodbye (informal)", "italian": "Ciao" },
+    { "english": "Good morning", "italian": "Buongiorno" },
+    { "english": "Good evening", "italian": "Buonasera" },
+    { "english": "Thank you", "italian": "Grazie" },
+    { "english": "Thank you very much", "italian": "Grazie mille" },
+    { "english": "Please", "italian": "Per favore" },
+    { "english": "You're welcome", "italian": "Prego" },
+    { "english": "Goodbye (formal)", "italian": "Arrivederci" }
+  ],
+  "chapters": [
+    {
+      "id": "01-greetings",
+      "title": "Greetings & Introductions",
+      "description": "Essential greetings, introductions, and polite expressions",
+      "order": 1,
+      "estimatedHours": 5,
+      "difficulty": "beginner",
+      "lessonCount": 3
+    },
+    {
+      "id": "02-numbers",
+      "title": "Numbers & Counting",
+      "description": "Learn numbers, counting, and basic mathematical expressions",
+      "order": 2,
+      "estimatedHours": 4,
+      "difficulty": "beginner",
+      "lessonCount": 3
+    },
+    {
+      "id": "03-colors-shapes",
+      "title": "Colors & Shapes",
+      "description": "Identify colors, shapes, and basic visual descriptions",
+      "order": 3,
+      "estimatedHours": 4,
+      "difficulty": "beginner",
+      "lessonCount": 3
+    },
+    {
+      "id": "04-descriptions",
+      "title": "Basic Descriptions",
+      "description": "Essential adjectives and descriptive vocabulary",
+      "order": 4,
+      "estimatedHours": 7,
+      "difficulty": "beginner",
+      "lessonCount": 4
+    }
+  ],
+  "totalLessons": 13,
+  "tags": ["beginner", "vocabulary", "basics", "essential"],
+  "skills": ["vocabulary", "pronunciation", "basic-grammar"],
+  "completionCriteria": {
+    "minimumScore": 80,
+    "requiredLessons": "all",
+    "practiceExercises": 10
+  }
+}

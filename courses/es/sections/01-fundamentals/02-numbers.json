@@ -1,0 +1,155 @@
+{
+  "chapterId": "02-numbers",
+  "chapterMetadata": {
+    "id": "02-numbers",
+    "title": "Numbers & Counting",
+    "description": "Learn Spanish numbers from 1-20, basic counting, and numerical expressions",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 2,
+    "vocabulary": ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once", "doce", "trece", "catorce", "quince", "dieciséis", "diecisiete", "dieciocho", "diecinueve", "veinte"],
+    "grammar": ["Number gender agreement", "Cardinal numbers", "Age expressions"],
+    "culturalNotes": ["Number system similarities with Latin", "Traditional counting games", "Time and date expressions"],
+    "skills": ["vocabulary", "pronunciation", "mathematical-thinking"],
+    "tags": ["numbers", "counting", "mathematics", "beginner"],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "prerequisites": ["01-greetings"],
+    "learningObjectives": [
+      "Count from 1 to 20 in Spanish",
+      "Use numbers in basic contexts (age, quantity)",
+      "Understand number pronunciation patterns",
+      "Form simple numerical expressions"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 6
+    }
+  },
+  "lessons": [
+    {
+      "id": "numbers-1-20",
+      "title": "Numbers 1-20",
+      "description": "Master Spanish numbers from 1 to 20",
+      "icon": "Hash",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once", "doce", "trece", "catorce", "quince", "dieciséis", "diecisiete", "dieciocho", "diecinueve", "veinte"],
+      "reviewVocabulary": ["hola", "gracias"],
+      "exercises": [
+        {
+          "id": "count-to-five",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'five' in Spanish?",
+          "options": ["cinco", "seis", "cuatro", "tres"],
+          "correctAnswer": "cinco",
+          "explanation": "'Cinco' means five in Spanish."
+        },
+        {
+          "id": "number-seven",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What number is 'siete'?",
+          "options": ["6", "7", "8", "9"],
+          "correctAnswer": "7",
+          "explanation": "'Siete' is seven in Spanish."
+        },
+        {
+          "id": "translate-ten",
+          "type": "translation",
+          "points": 15,
+          "question": "Translate to Spanish: 'ten'",
+          "options": ["diez", "nueve", "ocho", "once", "doce", "siete"],
+          "correctAnswer": ["diez"],
+          "explanation": "'Diez' means ten in Spanish."
+        },
+        {
+          "id": "count-sequence",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "uno, dos, __BLANK__",
+          "bankOptions": ["tres", "cuatro", "cinco", "seis"],
+          "correctBlanks": ["tres"],
+          "explanation": "The sequence is: uno (1), dos (2), tres (3).",
+          "promptEnglish": "Count: one, two, ___"
+        },
+        {
+          "id": "number-fifteen",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'fifteen' in Spanish?",
+          "options": ["catorce", "quince", "dieciséis", "trece"],
+          "correctAnswer": "quince",
+          "explanation": "'Quince' means fifteen in Spanish."
+        },
+        {
+          "id": "translate-twenty",
+          "type": "translation",
+          "points": 15,
+          "question": "How do you say 'twenty' in Spanish?",
+          "options": ["veinte", "doce", "diez", "treinta", "catorce", "quince"],
+          "correctAnswer": ["veinte"],
+          "explanation": "'Veinte' means twenty in Spanish."
+        },
+        {
+          "id": "number-twelve",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What does 'doce' mean?",
+          "options": ["ten", "eleven", "twelve", "thirteen"],
+          "correctAnswer": "twelve",
+          "explanation": "'Doce' means twelve in Spanish."
+        },
+        {
+          "id": "age-expression",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "Tengo __BLANK__ años",
+          "bankOptions": ["dieciocho", "diecisiete", "diecinueve", "veinte"],
+          "correctBlanks": ["dieciocho"],
+          "explanation": "'Tengo dieciocho años' means 'I am eighteen years old'.",
+          "promptEnglish": "I am eighteen years old"
+        }
+      ],
+      "culturalNotes": [
+        "Spanish numbers from 16-19 are written as one word (dieciséis, diecisiete, etc.)",
+        "In some regions, 'catorce' may be pronounced slightly differently",
+        "Numbers are essential for telling time, dates, and ages in Spanish",
+        "Many Spanish-speaking countries use the 24-hour clock format"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "uno",
+          "translation": "one",
+          "pronunciation": "OO-noh",
+          "example": "Tengo un hermano.",
+          "category": "number"
+        },
+        {
+          "word": "cinco",
+          "translation": "five",
+          "pronunciation": "THEEN-koh",
+          "example": "Cinco libros en la mesa.",
+          "category": "number"
+        },
+        {
+          "word": "diez",
+          "translation": "ten",
+          "pronunciation": "dyeth",
+          "example": "Son las diez de la mañana.",
+          "category": "number"
+        },
+        {
+          "word": "veinte",
+          "translation": "twenty",
+          "pronunciation": "VAYN-teh",
+          "example": "Ella tiene veinte años.",
+          "category": "number"
+        }
+      ]
+    }
+  ]
+}

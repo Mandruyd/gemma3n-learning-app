@@ -1,0 +1,300 @@
+{
+  "chapterId": "03-colors-shapes",
+  "chapterMetadata": {
+    "id": "03-colors-shapes",
+    "title": "03 Colors Shapes",
+    "description": "Chapter 03-colors-shapes",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "colors-shapes",
+      "title": "Basic Colors",
+      "icon": "Palette",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "rosso",
+        "blu",
+        "verde",
+        "giallo",
+        "nero",
+        "bianco",
+        "rosa",
+        "arancione"
+      ],
+      "reviewVocabulary": [
+        "uno",
+        "due",
+        "tre",
+        "ciao",
+        "grazie",
+        "buongiorno",
+        "per favore"
+      ],
+      "exercises": [
+        {
+          "id": "cs-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'red' in Italian?",
+          "options": [
+            "Rosso",
+            "Verde",
+            "Blu",
+            "Giallo"
+          ],
+          "correctAnswer": "Rosso",
+          "difficulty": "easy",
+          "concepts": [
+            "rosso",
+            "colors"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Rosso = red. Remember: rosso/a changes with gender"
+        },
+        {
+          "id": "cs-ex2",
+          "type": "matching",
+          "question": "Match the colors",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "csp1",
+                "content": "Blue",
+                "matchId": "csa1"
+              },
+              "answer": {
+                "id": "csa1",
+                "content": "Blu",
+                "matchId": "csp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "csp2",
+                "content": "Green",
+                "matchId": "csa2"
+              },
+              "answer": {
+                "id": "csa2",
+                "content": "Verde",
+                "matchId": "csp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "csp3",
+                "content": "Yellow",
+                "matchId": "csa3"
+              },
+              "answer": {
+                "id": "csa3",
+                "content": "Giallo",
+                "matchId": "csp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "blu",
+            "verde",
+            "giallo"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "cs-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two red roses, please",
+          "direction": "en-it",
+          "correctAnswer": "Due rose rosse, per favore",
+          "wordTranslations": {
+            "Two": "Due",
+            "red": "rosse",
+            "roses": "rose",
+            "please": "per favore"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "due",
+            "rosso",
+            "per-favore",
+            "colors-numbers"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Combining numbers and politeness with colors"
+        },
+        {
+          "id": "cs-ex4",
+          "type": "translation",
+          "question": "Translate: 'Nero'",
+          "options": [
+            "White",
+            "Black",
+            "Gray",
+            "Brown"
+          ],
+          "correctAnswer": "Black",
+          "difficulty": "easy",
+          "concepts": [
+            "nero",
+            "colors"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cs-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the phrase:",
+          "promptEnglish": "Three white flowers",
+          "italianTemplate": "__BLANK__ fiori __BLANK__",
+          "correctBlanks": [
+            "Tre",
+            "bianchi"
+          ],
+          "bankOptions": [
+            "Tre",
+            "Due",
+            "bianchi",
+            "neri",
+            "rossi",
+            "verdi",
+            "chiaro",
+            "scuro"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "bianco",
+            "numbers-colors"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Numbers before noun, colors after (and must agree)"
+        },
+        {
+          "id": "cs-ex6",
+          "type": "multipleChoice",
+          "question": "What color is 'rosa'?",
+          "options": [
+            "Pink",
+            "Purple",
+            "Orange",
+            "Brown"
+          ],
+          "correctAnswer": "Pink",
+          "difficulty": "easy",
+          "concepts": [
+            "rosa",
+            "colors"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cs-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! One green tea, thank you",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! Un tè verde, grazie",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "One": "Un",
+            "green": "verde",
+            "tea": "tè",
+            "thank you": "grazie"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "buongiorno",
+            "un",
+            "verde",
+            "grazie",
+            "complete-review"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Using greetings, numbers, colors, and politeness together"
+        },
+        {
+          "id": "cs-ex8",
+          "type": "translation",
+          "question": "Translate: 'Arancione'",
+          "options": [
+            "Orange",
+            "Yellow",
+            "Red",
+            "Pink"
+          ],
+          "correctAnswer": "Orange",
+          "difficulty": "easy",
+          "concepts": [
+            "arancione",
+            "colors"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cs-ex9",
+          "type": "fillInBlanks",
+          "question": "Describe the Italian flag:",
+          "promptEnglish": "Green, white and red",
+          "italianTemplate": "__BLANK__, __BLANK__ e __BLANK__",
+          "correctBlanks": [
+            "Verde",
+            "bianco",
+            "rosso"
+          ],
+          "bankOptions": [
+            "Verde",
+            "bianco",
+            "rosso",
+            "blu",
+            "giallo",
+            "nero",
+            "chiaro",
+            "scuro"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "verde",
+            "bianco",
+            "rosso",
+            "italian-flag"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "The Italian flag has three vertical stripes"
+        },
+        {
+          "id": "cs-ex10",
+          "type": "multipleChoice",
+          "question": "How do you say 'Hello! Five yellow flowers'?",
+          "options": [
+            "Ciao! Cinque fiori gialli",
+            "Ciao! Cinque gialli fiori",
+            "Buongiorno! Cinque fiori gialli",
+            "Ciao! Fiori cinque gialli"
+          ],
+          "correctAnswer": "Ciao! Cinque fiori gialli",
+          "difficulty": "hard",
+          "concepts": [
+            "ciao",
+            "cinque",
+            "giallo",
+            "word-order"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Remember: number + noun + color (adjective)"
+        }
+      ],
+      "culturalNotes": [
+        "The Italian flag is green, white, and red (verde, bianco, rosso)",
+        "Italians often use 'azzurro' (light blue) for the national team color",
+        "Color adjectives must agree with the noun's gender and number"
+      ]
+    }
+  ]
+}

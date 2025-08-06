@@ -1,0 +1,181 @@
+{
+  "chapterId": "05-food",
+  "chapterMetadata": {
+    "id": "05-food",
+    "title": "Food & Drinks",
+    "description": "Essential food vocabulary and dining expressions",
+    "order": 5,
+    "difficulty": "beginner",
+    "estimatedHours": 2.5,
+    "vocabulary": ["comida", "agua", "leche", "café", "té", "pan", "queso", "pollo", "pescado", "arroz", "pasta", "fruta", "manzana", "naranja", "plátano", "verdura", "tomate", "cebolla", "tengo hambre", "tengo sed"],
+    "grammar": ["Food articles", "Verb 'tener' (to have)", "Basic food expressions"],
+    "culturalNotes": ["Spanish meal times", "Regional food differences", "Dining etiquette"],
+    "skills": ["vocabulary", "food-ordering", "basic-needs"],
+    "tags": ["food", "drinks", "dining", "basic-needs", "beginner"],
+    "totalLessons": 1,
+    "totalExercises": 10,
+    "prerequisites": ["01-greetings", "02-numbers", "03-colors", "04-family"],
+    "learningObjectives": [
+      "Name common foods and drinks",
+      "Express hunger and thirst",
+      "Order simple meals",
+      "Understand basic food categories"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 7
+    }
+  },
+  "lessons": [
+    {
+      "id": "food-basics",
+      "title": "Basic Food & Drinks",
+      "description": "Learn essential food vocabulary and how to express basic needs",
+      "icon": "Coffee",
+      "xpReward": 25,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": ["comida", "agua", "leche", "café", "té", "pan", "queso", "pollo", "pescado", "arroz", "pasta", "fruta", "manzana", "naranja", "plátano", "verdura", "tomate", "cebolla", "tengo hambre", "tengo sed"],
+      "reviewVocabulary": ["gracias", "por favor", "uno", "dos", "hermano", "familia"],
+      "exercises": [
+        {
+          "id": "basic-water",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'water' in Spanish?",
+          "options": ["agua", "leche", "café", "té"],
+          "correctAnswer": "agua",
+          "explanation": "'Agua' means water in Spanish. Note: we say 'el agua' even though it's feminine."
+        },
+        {
+          "id": "food-word",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What does 'comida' mean?",
+          "options": ["drink", "food", "house", "family"],
+          "correctAnswer": "food",
+          "explanation": "'Comida' means food in Spanish."
+        },
+        {
+          "id": "hungry-expression",
+          "type": "translation",
+          "points": 15,
+          "question": "How do you say 'I am hungry'?",
+          "options": ["tengo hambre", "tengo sed", "tengo frío", "tengo sueño", "estoy hambre", "soy hambre"],
+          "correctAnswer": ["tengo hambre"],
+          "explanation": "'Tengo hambre' means 'I am hungry'. In Spanish, we use 'tener' (to have) for this expression."
+        },
+        {
+          "id": "coffee-milk",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "Quiero __BLANK__ con __BLANK__",
+          "bankOptions": ["café", "leche", "agua", "té"],
+          "correctBlanks": ["café", "leche"],
+          "explanation": "'Quiero café con leche' means 'I want coffee with milk'.",
+          "promptEnglish": "I want coffee with milk"
+        },
+        {
+          "id": "fruit-apple",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'apple'?",
+          "options": ["naranja", "plátano", "manzana", "fruta"],
+          "correctAnswer": "manzana",
+          "explanation": "'Manzana' means apple in Spanish."
+        },
+        {
+          "id": "thirsty-expression",
+          "type": "translation",
+          "points": 15,
+          "question": "Translate: 'I am thirsty'",
+          "options": ["tengo sed", "tengo hambre", "quiero agua", "necesito agua"],
+          "correctAnswer": ["tengo sed"],
+          "explanation": "'Tengo sed' means 'I am thirsty'. Like hunger, we use 'tener' for this expression."
+        },
+        {
+          "id": "bread-cheese",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What does 'pan' mean?",
+          "options": ["cheese", "bread", "meat", "fish"],
+          "correctAnswer": "bread",
+          "explanation": "'Pan' means bread in Spanish."
+        },
+        {
+          "id": "chicken-fish",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "Me gusta el __BLANK__ y el __BLANK__",
+          "bankOptions": ["pollo", "pescado", "queso", "pan"],
+          "correctBlanks": ["pollo", "pescado"],
+          "explanation": "'Me gusta el pollo y el pescado' means 'I like chicken and fish'.",
+          "promptEnglish": "I like chicken and fish"
+        },
+        {
+          "id": "orange-banana",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "Which fruit is 'plátano'?",
+          "options": ["orange", "apple", "banana", "grape"],
+          "correctAnswer": "banana",
+          "explanation": "'Plátano' means banana in Spanish."
+        },
+        {
+          "id": "restaurant-order",
+          "type": "fillInBlanks",
+          "points": 10,
+          "template": "Quiero __BLANK__ y __BLANK__, por favor",
+          "bankOptions": ["arroz", "pollo", "pasta", "pescado"],
+          "correctBlanks": ["arroz", "pollo"],
+          "explanation": "'Quiero arroz y pollo, por favor' means 'I want rice and chicken, please'.",
+          "promptEnglish": "I want rice and chicken, please"
+        }
+      ],
+      "culturalNotes": [
+        "In Spain, lunch (almuerzo) is typically eaten between 2-4 PM",
+        "Dinner (cena) is often eaten very late, around 9-10 PM",
+        "Tapas culture allows for small plates shared among friends",
+        "Each Spanish-speaking country has its own traditional dishes"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "agua",
+          "translation": "water",
+          "pronunciation": "AH-gwah",
+          "example": "Quiero un vaso de agua.",
+          "category": "drink"
+        },
+        {
+          "word": "comida",
+          "translation": "food",
+          "pronunciation": "koh-MEE-dah",
+          "example": "La comida está deliciosa.",
+          "category": "food"
+        },
+        {
+          "word": "tengo hambre",
+          "translation": "I am hungry",
+          "pronunciation": "TEHN-goh AHM-breh",
+          "example": "Tengo hambre, vamos a comer.",
+          "category": "expression"
+        },
+        {
+          "word": "café",
+          "translation": "coffee",
+          "pronunciation": "kah-FEH",
+          "example": "Bebo café cada mañana.",
+          "category": "drink"
+        },
+        {
+          "word": "manzana",
+          "translation": "apple",
+          "pronunciation": "mahn-SAH-nah",
+          "example": "La manzana es roja.",
+          "category": "fruit"
+        }
+      ]
+    }
+  ]
+}

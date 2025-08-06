@@ -1,0 +1,297 @@
+{
+  "chapterId": "01-questions-answers",
+  "chapterMetadata": {
+    "id": "01-questions-answers",
+    "title": "01 Questions Answers",
+    "description": "Chapter 01-questions-answers",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "questions-answers",
+      "title": "Questions & Answers",
+      "icon": "HelpCircle",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "chi",
+        "cosa",
+        "dove",
+        "quando",
+        "perché",
+        "come",
+        "quanto",
+        "quale"
+      ],
+      "reviewVocabulary": [
+        "ciao",
+        "grazie",
+        "per favore",
+        "ora",
+        "ristorante",
+        "famiglia",
+        "buono",
+        "oggi",
+        "domani"
+      ],
+      "exercises": [
+        {
+          "id": "qa-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'What' in Italian?",
+          "options": [
+            "Chi",
+            "Cosa",
+            "Dove",
+            "Quando"
+          ],
+          "correctAnswer": "Cosa",
+          "difficulty": "easy",
+          "concepts": [
+            "cosa",
+            "question-words"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Cosa = what. Also 'che' or 'che cosa'"
+        },
+        {
+          "id": "qa-ex2",
+          "type": "matching",
+          "question": "Match the question words",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "qap1",
+                "content": "Who",
+                "matchId": "qaa1"
+              },
+              "answer": {
+                "id": "qaa1",
+                "content": "Chi",
+                "matchId": "qap1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "qap2",
+                "content": "Where",
+                "matchId": "qaa2"
+              },
+              "answer": {
+                "id": "qaa2",
+                "content": "Dove",
+                "matchId": "qap2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "qap3",
+                "content": "When",
+                "matchId": "qaa3"
+              },
+              "answer": {
+                "id": "qaa3",
+                "content": "Quando",
+                "matchId": "qap3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "chi",
+            "dove",
+            "quando"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "qa-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Where is the restaurant?",
+          "direction": "en-it",
+          "correctAnswer": "Dov'è il ristorante?",
+          "wordTranslations": {
+            "Where": "Dov'",
+            "is": "è",
+            "the": "il",
+            "restaurant": "ristorante"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "dove",
+            "ristorante",
+            "location-questions"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Dove + è = Dov'è (contraction)"
+        },
+        {
+          "id": "qa-ex4",
+          "type": "translation",
+          "question": "Translate: 'Quanto costa?'",
+          "options": [
+            "Where is it?",
+            "How much does it cost?",
+            "What is it?",
+            "When is it?"
+          ],
+          "correctAnswer": "How much does it cost?",
+          "difficulty": "easy",
+          "concepts": [
+            "quanto",
+            "price-questions"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Essential shopping phrase!"
+        },
+        {
+          "id": "qa-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the question:",
+          "promptEnglish": "How is the pizza?",
+          "italianTemplate": "__BLANK__ è la pizza?",
+          "correctBlanks": [
+            "Come"
+          ],
+          "bankOptions": [
+            "Come",
+            "Cosa",
+            "Dove",
+            "Quando",
+            "Chi",
+            "Quanto",
+            "quale",
+            "quanti"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "come",
+            "quality-questions"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Come = how (asking about quality/state)"
+        },
+        {
+          "id": "qa-ex6",
+          "type": "multipleChoice",
+          "question": "How do you ask 'What time is it?'",
+          "options": [
+            "Che ora è?",
+            "Quando è?",
+            "Dove è ora?",
+            "Come ora?"
+          ],
+          "correctAnswer": "Che ora è?",
+          "difficulty": "medium",
+          "concepts": [
+            "che-ora",
+            "time-questions"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Remember this from the time lesson!"
+        },
+        {
+          "id": "qa-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Why is the coffee cold?",
+          "direction": "en-it",
+          "correctAnswer": "Perché il caffè è freddo?",
+          "wordTranslations": {
+            "Why": "Perché",
+            "the": "il",
+            "coffee": "caffè",
+            "is": "è",
+            "cold": "freddo"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "perché",
+            "caffè",
+            "freddo",
+            "why-questions"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Perché = why (also means 'because')"
+        },
+        {
+          "id": "qa-ex8",
+          "type": "translation",
+          "question": "Translate: 'Non lo so'",
+          "options": [
+            "I don't understand",
+            "I don't know",
+            "I don't want",
+            "I don't have"
+          ],
+          "correctAnswer": "I don't know",
+          "difficulty": "easy",
+          "concepts": [
+            "non-lo-so",
+            "common-answers"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Very useful phrase when you're stuck!"
+        },
+        {
+          "id": "qa-ex9",
+          "type": "fillInBlanks",
+          "question": "At the restaurant:",
+          "promptEnglish": "Which wine is good?",
+          "italianTemplate": "__BLANK__ vino è __BLANK__?",
+          "correctBlanks": [
+            "Quale",
+            "buono"
+          ],
+          "bankOptions": [
+            "Quale",
+            "Quanto",
+            "buono",
+            "freddo",
+            "rosso",
+            "grande",
+            "quale",
+            "quanti"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "quale",
+            "buono",
+            "selection-questions"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Quale = which (for choosing between options)"
+        },
+        {
+          "id": "qa-ex10",
+          "type": "multipleChoice",
+          "question": "Someone asks 'Chi è?' (Who is it?). You answer:",
+          "options": [
+            "Sono io",
+            "È io",
+            "Io sono",
+            "Chi sono"
+          ],
+          "correctAnswer": "Sono io",
+          "difficulty": "hard",
+          "concepts": [
+            "chi",
+            "identity-answers"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Sono io = It's me (literally 'I am')"
+        }
+      ],
+      "culturalNotes": [
+        "Italians often answer questions with gestures - a shrug can mean 'I don't know'",
+        "It's polite to ask 'Come sta?' (How are you?) even in shops",
+        "When confused, 'Come?' is more polite than 'Cosa?' to ask for repetition"
+      ]
+    }
+  ]
+}

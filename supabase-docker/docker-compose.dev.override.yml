@@ -1,0 +1,13 @@
+# Development override for docker-compose
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.override.yml up
+
+services:
+  api:
+    # Mount source code for live updates during development
+    volumes:
+      - ../apps/api/src:/app/apps/api/src:ro
+      - ../apps/api/package.json:/app/apps/api/package.json:ro
+    # Use development command that watches for changes
+    command: ["pnpm", "--filter=api", "dev"]
+    environment:
+      - NODE_ENV=development

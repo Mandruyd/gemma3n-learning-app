@@ -1,0 +1,237 @@
+{
+  "chapterId": "02-numbers",
+  "chapterMetadata": {
+    "id": "02-numbers",
+    "title": "Numbers & Counting",
+    "description": "Learn Romanian numbers from 1-20, basic counting, and numerical expressions",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 4,
+    "prerequisites": ["01-greetings"],
+    "learningObjectives": [
+      "Count from 1 to 20 in Romanian",
+      "Understand number gender rules (un/o, doi/două)",
+      "Use numbers in basic contexts (age, quantity)",
+      "Form simple numerical expressions"
+    ],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "vocabulary": [
+      "zero", "unu", "doi", "trei", "patru",
+      "cinci", "șase", "șapte", "opt", "nouă",
+      "zece", "unsprezece", "doisprezece", "treisprezece",
+      "paisprezece", "cincisprezece", "șaisprezece",
+      "șaptesprezece", "optsprezece", "nouăsprezece", "douăzeci"
+    ],
+    "grammar": [
+      "Number gender agreement (un băiat / o fată)",
+      "Cardinal vs ordinal numbers"
+    ],
+    "culturalNotes": [
+      "Romanian number system similarities with Latin",
+      "Traditional counting rhymes and games"
+    ],
+    "skills": [
+      "vocabulary",
+      "pronunciation",
+      "mathematical-thinking"
+    ],
+    "tags": [
+      "numbers",
+      "counting",
+      "mathematics",
+      "beginner"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 5
+    }
+  },
+  "lessons": [
+    {
+      "id": "numbers-1-20",
+      "title": "Numbers 1-20",
+      "description": "Master Romanian numbers from 1 to 20",
+      "icon": "Hash",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "zero", "unu", "doi", "trei", "patru",
+        "cinci", "șase", "șapte", "opt", "nouă",
+        "zece", "unsprezece", "doisprezece", "treisprezece",
+        "paisprezece", "cincisprezece", "șaisprezece",
+        "șaptesprezece", "optsprezece", "nouăsprezece", "douăzeci"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "unu",
+          "translation": "one",
+          "pronunciation": "OO-noo",
+          "category": "number",
+          "example": "Am un măr."
+        },
+        {
+          "word": "doi",
+          "translation": "two (masculine)",
+          "pronunciation": "doy",
+          "category": "number",
+          "example": "Doi băieți joacă fotbal."
+        },
+        {
+          "word": "trei",
+          "translation": "three",
+          "pronunciation": "tray",
+          "category": "number",
+          "example": "Trei pisici dorm."
+        },
+        {
+          "word": "patru",
+          "translation": "four",
+          "pronunciation": "PAH-troo",
+          "category": "number",
+          "example": "Patru cărți pe masă."
+        },
+        {
+          "word": "cinci",
+          "translation": "five",
+          "pronunciation": "chinch",
+          "category": "number",
+          "example": "Cinci degete la o mână."
+        },
+        {
+          "word": "șase",
+          "translation": "six",
+          "pronunciation": "SHAH-seh",
+          "category": "number",
+          "example": "Șase mere roșii."
+        },
+        {
+          "word": "șapte",
+          "translation": "seven",
+          "pronunciation": "SHAHP-teh",
+          "category": "number",
+          "example": "Șapte zile într-o săptămână."
+        },
+        {
+          "word": "opt",
+          "translation": "eight",
+          "pronunciation": "opt",
+          "category": "number",
+          "example": "Opt ore de somn."
+        },
+        {
+          "word": "nouă",
+          "translation": "nine",
+          "pronunciation": "NO-wah",
+          "category": "number",
+          "example": "Nouă luni de școală."
+        },
+        {
+          "word": "zece",
+          "translation": "ten",
+          "pronunciation": "ZEH-cheh",
+          "category": "number",
+          "example": "Zece degete în total."
+        },
+        {
+          "word": "douăzeci",
+          "translation": "twenty",
+          "pronunciation": "DOH-wah-zech",
+          "category": "number",
+          "example": "Douăzeci de elevi în clasă."
+        }
+      ],
+      "reviewVocabulary": ["Bună", "Mulțumesc"],
+      "exercises": [
+        {
+          "id": "count-to-five",
+          "type": "multipleChoice",
+          "question": "How do you say 'five' in Romanian?",
+          "options": ["cinci", "șase", "patru", "trei"],
+          "correctAnswer": "cinci",
+          "explanation": "'Cinci' means five in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "number-seven",
+          "type": "multipleChoice",
+          "question": "What number is 'șapte'?",
+          "options": ["6", "7", "8", "9"],
+          "correctAnswer": "7",
+          "explanation": "'Șapte' is seven in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "translate-ten",
+          "type": "translation",
+          "question": "Translate to Romanian: 'ten'",
+          "options": ["zece", "nouă", "opt", "unsprezece", "doisprezece", "șapte"],
+          "correctAnswer": ["zece"],
+          "explanation": "'Zece' means ten in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "count-sequence",
+          "type": "fillInBlanks",
+          "promptEnglish": "Count: one, two, ___",
+          "template": "unu, doi, __BLANK__",
+          "correctBlanks": ["trei"],
+          "bankOptions": ["trei", "patru", "cinci", "șase"],
+          "explanation": "The sequence is: unu (1), doi (2), trei (3).",
+          "points": 15
+        },
+        {
+          "id": "number-four",
+          "type": "multipleChoice",
+          "question": "How do you say 'four' in Romanian?",
+          "options": ["trei", "patru", "cinci", "șase"],
+          "correctAnswer": "patru",
+          "explanation": "'Patru' means four in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "translate-twenty",
+          "type": "translation",
+          "question": "How do you say 'twenty' in Romanian?",
+          "options": ["douăzeci", "doisprezece", "zece", "treizeci", "paisprezece", "cincisprezece"],
+          "correctAnswer": ["douăzeci"],
+          "explanation": "'Douăzeci' means twenty in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "number-nine",
+          "type": "multipleChoice",
+          "question": "What does 'nouă' mean?",
+          "options": ["new", "nine", "no", "now"],
+          "correctAnswer": "nine",
+          "explanation": "'Nouă' means nine. Don't confuse it with 'nou' (new).",
+          "points": 10
+        },
+        {
+          "id": "fill-number-gap",
+          "type": "fillInBlanks",
+          "promptEnglish": "Seven days in a week",
+          "template": "__BLANK__ zile într-o săptămână",
+          "correctBlanks": ["șapte"],
+          "bankOptions": ["șapte", "șase", "opt", "nouă"],
+          "explanation": "'Șapte zile într-o săptămână' means 'Seven days in a week'.",
+          "points": 15
+        }
+      ],
+      "culturalNotes": [
+        "Romanian numbers from 11-19 follow a pattern similar to English 'eleven-nineteen'.",
+        "The word 'zece' (ten) appears in compound numbers like 'unsprezece' (11).",
+        "Two has different forms: 'doi' for masculine and 'două' for feminine nouns.",
+        "Romanians often count on their fingers starting with the thumb."
+      ],
+      "tips": [
+        "Practice the unique Romanian sounds: 'ș' (sh) in 'șase' and 'șapte'.",
+        "Notice that 11-19 end in '-sprezece' (similar to '-teen' in English).",
+        "Remember: 'doi' is for masculine nouns, 'două' for feminine (we'll learn this later).",
+        "Count everyday objects to practice numbers naturally."
+      ]
+    }
+  ]
+}

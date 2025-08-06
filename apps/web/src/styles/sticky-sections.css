@@ -1,0 +1,74 @@
+/* Simplified sticky sections with Framer Motion */
+
+/* Basic lesson grid spacing */
+.lesson-grid {
+  padding-top: 0.5rem;
+  transition: padding-top 0.3s ease;
+}
+
+/* Ensure lesson cards have proper spacing */
+.lesson-grid > * {
+  margin-top: 0.5rem;
+}
+
+.lesson-grid > *:first-child {
+  margin-top: 0;
+}
+
+/* Smooth fade in animation for lesson grids */
+.lesson-grid-container {
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stagger animation for individual lessons */
+.lesson-item {
+  animation: fadeInScale 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation-fill-mode: both;
+}
+
+.lesson-item:nth-child(1) { animation-delay: 0.05s; }
+.lesson-item:nth-child(2) { animation-delay: 0.1s; }
+.lesson-item:nth-child(3) { animation-delay: 0.15s; }
+.lesson-item:nth-child(4) { animation-delay: 0.2s; }
+.lesson-item:nth-child(5) { animation-delay: 0.25s; }
+.lesson-item:nth-child(6) { animation-delay: 0.3s; }
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Smooth scroll behavior for section navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .lesson-grid {
+    padding: 0.75rem 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .lesson-grid {
+    padding: 0.5rem;
+  }
+}

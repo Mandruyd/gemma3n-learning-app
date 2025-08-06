@@ -1,0 +1,369 @@
+{
+  "chapterId": "03-ai-conversations",
+  "chapterMetadata": {
+    "id": "03-ai-conversations",
+    "title": "03 Ai Conversations",
+    "description": "Chapter 03-ai-conversations",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 3
+  },
+  "lessons": [
+    {
+      "id": "ai-conversations-greetings",
+      "title": "AI Practice: Greetings",
+      "icon": "MessageCircle",
+      "xpReward": 25,
+      "gemRewardOnCompletion": 2,
+      "exercises": [
+        {
+          "id": "greetings-ai-meet",
+          "type": "aiConversation",
+          "title": "Meet Someone New",
+          "question": "You're at a coffee shop in Rome and want to introduce yourself to someone at the next table. Start a conversation!",
+          "context": "Use the greetings and phrases you've learned to introduce yourself. Say hello, tell them your name, ask for their name, and have a brief polite exchange. Remember to use 'Ciao' or 'Buongiorno' appropriately, and 'Piacere' when meeting someone new.",
+          "aiContext": "You are a friendly Italian person at a coffee shop in Rome. Someone wants to introduce themselves to you. Respond naturally using basic Italian greetings and phrases. Be welcoming and help them practice. Ask their name with 'Come ti chiami?' and respond with 'Mi chiamo [name]' when appropriate.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "ciao",
+            "buongiorno",
+            "mi chiamo",
+            "come ti chiami",
+            "piacere",
+            "grazie",
+            "prego",
+            "arrivederci"
+          ],
+          "vocabularyConstraints": [
+            "ciao",
+            "buongiorno",
+            "buonasera",
+            "mi chiamo",
+            "come ti chiami",
+            "piacere",
+            "grazie",
+            "prego",
+            "scusi",
+            "arrivederci",
+            "molto bene",
+            "e lei",
+            "e tu"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "medium",
+          "concepts": [
+            "greetings",
+            "introductions",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        },
+        {
+          "id": "descriptions-ai-shopping",
+          "type": "aiConversation",
+          "title": "Shopping for Clothes",
+          "question": "You're in an Italian clothing store looking for a new outfit. Describe what you want.",
+          "context": "Ask for different items of clothing in various colors and sizes. Use phrases like 'Cerco...', 'Vorrei...', 'Avete...?', 'In che colori?', 'Quanto costa?'",
+          "aiContext": "You are a shop assistant in an Italian clothing store. Help the customer find what they're looking for. Suggest items, tell them about colors available, and mention prices. Be helpful and professional.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "cerco",
+            "vorrei",
+            "colore",
+            "taglia",
+            "quanto",
+            "costa",
+            "rosso",
+            "blu",
+            "grande",
+            "piccolo"
+          ],
+          "vocabularyConstraints": [
+            "cerco",
+            "vorrei",
+            "avete",
+            "colore",
+            "taglia",
+            "costa",
+            "euro",
+            "bello",
+            "perfetto",
+            "provo"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "shopping",
+            "clothes",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        }
+      ]
+    },
+    {
+      "id": "ai-conversations-restaurant",
+      "title": "AI Practice: Restaurant & Food",
+      "icon": "MessageCircle",
+      "xpReward": 25,
+      "gemRewardOnCompletion": 2,
+      "exercises": [
+        {
+          "id": "rb-ai1",
+          "type": "aiConversation",
+          "title": "Order at a Restaurant",
+          "question": "You're at a traditional Italian restaurant. Order a complete meal including antipasto, primo, secondo, and beverage.",
+          "context": "Act as a customer at 'Trattoria da Luigi'. Look at the menu, ask about dishes, inquire about prices, and order a full meal. Use phrases like 'Vorrei', 'Quanto costa', 'Posso avere', 'Per me', and 'Il conto, per favore'.",
+          "aiContext": "You are a waiter at a traditional Italian restaurant called 'Trattoria da Luigi'. Help the customer with their order, suggest dishes, answer questions about the menu, and be polite and professional. Mention some typical Italian dishes and their prices.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "vorrei",
+            "menù",
+            "antipasto",
+            "primo",
+            "secondo",
+            "quanto",
+            "costa",
+            "per favore",
+            "posso",
+            "conto"
+          ],
+          "vocabularyConstraints": [
+            "menù",
+            "cameriere",
+            "tavolo",
+            "vorrei",
+            "prendo",
+            "antipasto",
+            "primo",
+            "secondo",
+            "contorno",
+            "quanto costa",
+            "conto",
+            "per favore",
+            "posso avere"
+          ],
+          "minResponseLength": 20,
+          "difficulty": "hard",
+          "concepts": [
+            "restaurant-ordering",
+            "food-vocabulary",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        },
+        {
+          "id": "rb-ai2",
+          "type": "aiConversation",
+          "title": "Handle a Restaurant Issue",
+          "question": "You're at a restaurant and there's a problem with your order. Politely explain the issue and ask for a solution.",
+          "context": "Your pasta is cold, or you received the wrong dish, or you've been waiting too long. Politely explain the problem and ask for help. Use phrases like 'Mi scusi', 'C'è un problema', 'Ho ordinato...', 'Potrebbe...?'",
+          "aiContext": "You are a restaurant manager. A customer has a complaint about their order. Listen to their problem, apologize professionally, and offer a solution. Be understanding and helpful.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "scusi",
+            "problema",
+            "ordinato",
+            "freddo",
+            "aspettare",
+            "potrebbe",
+            "dispiace",
+            "subito"
+          ],
+          "vocabularyConstraints": [
+            "mi scusi",
+            "problema",
+            "ordinato",
+            "freddo",
+            "caldo",
+            "aspettare",
+            "potrebbe",
+            "dispiace",
+            "subito",
+            "cambiare"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "restaurant-problems",
+            "polite-complaints",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        },
+        {
+          "id": "db-ai1",
+          "type": "aiConversation",
+          "title": "Ask for Directions",
+          "question": "You're lost in Rome and need to find the Colosseum. Ask a local for directions.",
+          "context": "You are a tourist in Rome trying to find the Colosseum. Ask for directions politely, understand the response, and ask for clarification if needed. Use phrases like 'Scusi, dov'è...?', 'Come arrivo a...?', 'È lontano?'",
+          "aiContext": "You are a helpful local in Rome. The tourist is looking for the Colosseum. Give them clear directions using simple Italian. Use phrases like 'Vada dritto', 'Giri a destra/sinistra', 'È vicino/lontano', 'Circa 10 minuti a piedi'.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "dove",
+            "colosseo",
+            "dritto",
+            "destra",
+            "sinistra",
+            "vicino",
+            "lontano",
+            "piedi",
+            "minuti"
+          ],
+          "vocabularyConstraints": [
+            "scusi",
+            "dove",
+            "come",
+            "arrivo",
+            "dritto",
+            "destra",
+            "sinistra",
+            "vicino",
+            "lontano",
+            "piedi",
+            "minuti",
+            "grazie"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "asking-directions",
+            "navigation",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        },
+        {
+          "id": "adjectives-ai-market",
+          "type": "aiConversation",
+          "title": "At the Market",
+          "question": "You're at an Italian market shopping for fresh produce. Describe what you're looking for.",
+          "context": "Ask for fruits and vegetables, describe what kind you want (fresh, ripe, big, small), and ask about prices. Use adjectives like 'fresco', 'maturo', 'grande', 'piccolo', 'buono', 'dolce'.",
+          "aiContext": "You are a vendor at an Italian market selling fresh fruits and vegetables. Help the customer find what they need, describe your products using adjectives, and mention if something is particularly good today. Be friendly and helpful.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "fresco",
+            "maturo",
+            "grande",
+            "piccolo",
+            "buono",
+            "dolce",
+            "quanto",
+            "costa",
+            "vorrei"
+          ],
+          "vocabularyConstraints": [
+            "fresco",
+            "maturo",
+            "grande",
+            "piccolo",
+            "buono",
+            "dolce",
+            "vorrei",
+            "perfetto",
+            "oggi",
+            "molto"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "market-shopping",
+            "adjectives",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        }
+      ]
+    },
+    {
+      "id": "ai-conversations-social",
+      "title": "AI Practice: Social & Questions",
+      "icon": "MessageCircle",
+      "xpReward": 25,
+      "gemRewardOnCompletion": 2,
+      "exercises": [
+        {
+          "id": "questions-ai-interview",
+          "type": "aiConversation",
+          "title": "Job Interview Questions",
+          "question": "You're at a job interview in Italy. Answer questions about yourself.",
+          "context": "Answer questions about your name, where you're from, your experience, and why you want the job. Use phrases like 'Mi chiamo...', 'Sono di...', 'Ho esperienza in...', 'Vorrei lavorare qui perché...'",
+          "aiContext": "You are an Italian interviewer conducting a job interview. Ask the candidate basic questions about themselves, their background, and their interest in the position. Be professional but friendly. Ask follow-up questions based on their answers.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "chiamo",
+            "sono",
+            "dove",
+            "perché",
+            "quando",
+            "esperienza",
+            "lavoro",
+            "studiato",
+            "anni"
+          ],
+          "vocabularyConstraints": [
+            "mi chiamo",
+            "sono di",
+            "ho studiato",
+            "lavoro",
+            "esperienza",
+            "perché",
+            "quando",
+            "dove",
+            "anni",
+            "università"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "job-interview",
+            "personal-questions",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        },
+        {
+          "id": "questions-ai-tourist-help",
+          "type": "aiConversation",
+          "title": "Help a Tourist",
+          "question": "An Italian tourist needs help in your city. Answer their questions.",
+          "context": "The tourist asks you questions about where things are, when places open/close, how to get somewhere, and what you recommend. Use question words and helpful phrases you've learned.",
+          "aiContext": "You are an Italian tourist visiting a new city. Ask the local person questions using Italian question words: 'Dove...?', 'Quando...?', 'Come...?', 'Quanto costa...?', 'Quale...?'. Ask about restaurants, museums, transportation, and recommendations.",
+          "targetLanguage": "it",
+          "expectedTopics": [
+            "dove",
+            "quando",
+            "come",
+            "quanto",
+            "quale",
+            "ristorante",
+            "museo",
+            "autobus",
+            "consiglio"
+          ],
+          "vocabularyConstraints": [
+            "dove",
+            "quando",
+            "come",
+            "quanto",
+            "quale",
+            "vicino",
+            "lontano",
+            "apre",
+            "chiude",
+            "consiglio"
+          ],
+          "minResponseLength": 15,
+          "difficulty": "hard",
+          "concepts": [
+            "tourist-help",
+            "answering-questions",
+            "ai-conversation"
+          ],
+          "responseTimeTarget": 60000
+        }
+      ]
+    }
+  ]
+}

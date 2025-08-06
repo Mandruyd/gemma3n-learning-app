@@ -1,0 +1,180 @@
+{
+  "chapterId": "01-greetings",
+  "chapterMetadata": {
+    "id": "01-greetings",
+    "title": "Greetings & Introductions",
+    "description": "Learn basic Spanish greetings and how to introduce yourself",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 2,
+    "vocabulary": ["hola", "adiós", "buenos días", "buenas tardes", "buenas noches", "me llamo", "soy", "mucho gusto", "encantado", "¿cómo estás?", "bien", "gracias", "de nada", "por favor"],
+    "grammar": ["Subject pronouns", "Verb 'ser' introduction", "Basic question formation"],
+    "culturalNotes": ["Spanish greetings vary by time of day", "Formal vs informal greetings", "Regional variations in greetings"],
+    "skills": ["speaking", "listening", "pronunciation"],
+    "tags": ["greetings", "introductions", "basic-conversation"],
+    "totalLessons": 1,
+    "totalExercises": 10,
+    "prerequisites": [],
+    "learningObjectives": [
+      "Greet people appropriately in different situations",
+      "Introduce yourself and ask others' names",
+      "Use basic courtesy expressions",
+      "Understand formal vs informal greeting contexts"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 7
+    }
+  },
+  "lessons": [
+    {
+      "id": "greetings-essentials",
+      "title": "Essential Greetings",
+      "description": "Master the most important Spanish greetings and introductions",
+      "icon": "MessageCircle",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": ["hola", "adiós", "buenos días", "buenas tardes", "buenas noches", "me llamo", "soy", "mucho gusto", "encantado", "¿cómo estás?", "bien", "gracias", "de nada", "por favor"],
+      "reviewVocabulary": [],
+      "exercises": [
+        {
+          "id": "basic-hello",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'hello' in Spanish?",
+          "options": ["hola", "adiós", "gracias", "por favor"],
+          "correctAnswer": "hola",
+          "explanation": "'Hola' is the most common way to say hello in Spanish, used in both formal and informal situations."
+        },
+        {
+          "id": "good-morning",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What greeting would you use in the morning?",
+          "options": ["buenas noches", "buenos días", "buenas tardes", "adiós"],
+          "correctAnswer": "buenos días",
+          "explanation": "'Buenos días' means 'good morning' and is used from morning until around noon."
+        },
+        {
+          "id": "introduce-name",
+          "type": "translation",
+          "points": 15,
+          "question": "How do you say 'My name is Maria'?",
+          "options": ["Me llamo María", "Soy María", "Hola María", "Mucho gusto"],
+          "correctAnswer": ["Me llamo María", "Soy María"],
+          "explanation": "Both 'Me llamo María' (My name is Maria) and 'Soy María' (I am Maria) are correct ways to introduce yourself."
+        },
+        {
+          "id": "how-are-you",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "¿__BLANK__ estás?",
+          "bankOptions": ["cómo", "qué", "cuándo", "dónde"],
+          "correctBlanks": ["cómo"],
+          "explanation": "'¿Cómo estás?' means 'How are you?' - a common question when greeting someone.",
+          "promptEnglish": "How are you?"
+        },
+        {
+          "id": "nice-to-meet",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'nice to meet you'?",
+          "options": ["mucho gusto", "de nada", "por favor", "bien"],
+          "correctAnswer": "mucho gusto",
+          "explanation": "'Mucho gusto' means 'nice to meet you' and is used when meeting someone for the first time."
+        },
+        {
+          "id": "goodbye-translation",
+          "type": "translation",
+          "points": 15,
+          "question": "Translate to Spanish: 'goodbye'",
+          "options": ["adiós", "hasta luego", "nos vemos", "chao"],
+          "correctAnswer": ["adiós", "hasta luego"],
+          "explanation": "'Adiós' is the most formal way to say goodbye, while 'hasta luego' means 'see you later'."
+        },
+        {
+          "id": "thank-you",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'thank you'?",
+          "options": ["de nada", "gracias", "por favor", "perdón"],
+          "correctAnswer": "gracias",
+          "explanation": "'Gracias' means 'thank you' and is an essential courtesy word in Spanish."
+        },
+        {
+          "id": "formal-greeting",
+          "type": "multipleChoice",
+          "points": 15,
+          "question": "Which greeting is more formal?",
+          "options": ["¡Hola!", "Buenos días", "¡Ey!", "¿Qué tal?"],
+          "correctAnswer": "Buenos días",
+          "explanation": "'Buenos días' is more formal than 'hola' and is appropriate for business or formal situations."
+        },
+        {
+          "id": "conversation-fill",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "- Hola, me llamo Carlos. - Mucho __BLANK__, Carlos. Soy Ana.",
+          "bankOptions": ["gusto", "bien", "gracias", "adiós"],
+          "correctBlanks": ["gusto"],
+          "explanation": "This completes the phrase 'Mucho gusto' (Nice to meet you) in response to an introduction.",
+          "promptEnglish": "Complete the conversation"
+        },
+        {
+          "id": "time-appropriate",
+          "type": "multipleChoice",
+          "points": 15,
+          "question": "What would you say when leaving in the evening?",
+          "options": ["buenos días", "buenas tardes", "buenas noches", "hasta mañana"],
+          "correctAnswer": "buenas noches",
+          "explanation": "'Buenas noches' means 'good evening/good night' and is used when greeting or saying goodbye in the evening."
+        }
+      ],
+      "culturalNotes": [
+        "In Spain, 'buenos días' is used until around 2 PM, when people switch to 'buenas tardes'.",
+        "Physical contact like handshakes or cheek kisses often accompanies greetings in Spanish-speaking countries.",
+        "'Usted' vs 'tú' - formal vs informal 'you' affects which greetings you use.",
+        "Regional variations: In some countries, 'chao' (from Italian 'ciao') is common for goodbye."
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "hola",
+          "translation": "hello",
+          "pronunciation": "OH-lah",
+          "example": "¡Hola! ¿Cómo estás?",
+          "category": "greeting"
+        },
+        {
+          "word": "adiós",
+          "translation": "goodbye",
+          "pronunciation": "ah-DYOHS",
+          "example": "Adiós, hasta mañana.",
+          "category": "greeting"
+        },
+        {
+          "word": "me llamo",
+          "translation": "my name is",
+          "pronunciation": "meh YAH-moh",
+          "example": "Me llamo María.",
+          "category": "introduction"
+        },
+        {
+          "word": "mucho gusto",
+          "translation": "nice to meet you",
+          "pronunciation": "MOO-choh GOOS-toh",
+          "example": "Mucho gusto, soy Carlos.",
+          "category": "courtesy"
+        },
+        {
+          "word": "gracias",
+          "translation": "thank you",
+          "pronunciation": "GRAH-thyahs",
+          "example": "Gracias por tu ayuda.",
+          "category": "courtesy"
+        }
+      ]
+    }
+  ]
+}

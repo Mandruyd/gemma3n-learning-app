@@ -1,0 +1,155 @@
+{
+  "chapterId": "03-colors",
+  "chapterMetadata": {
+    "id": "03-colors",
+    "title": "Colors & Descriptions",
+    "description": "Learn colors and basic descriptions in Spanish",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 1.5,
+    "vocabulary": ["rojo", "azul", "verde", "amarillo", "negro", "blanco", "rosa", "morado", "naranja", "gris", "marrón", "color", "claro", "oscuro", "grande", "pequeño"],
+    "grammar": ["Adjective agreement", "Color as adjectives", "Basic descriptions"],
+    "culturalNotes": ["Color symbolism in Spanish culture", "Regional color preferences"],
+    "skills": ["vocabulary", "adjective-agreement", "descriptions"],
+    "tags": ["colors", "adjectives", "descriptions", "beginner"],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "prerequisites": ["01-greetings", "02-numbers"],
+    "learningObjectives": [
+      "Name basic colors in Spanish",
+      "Use colors as adjectives with proper agreement",
+      "Describe objects using colors and size",
+      "Understand light/dark color variations"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 6
+    }
+  },
+  "lessons": [
+    {
+      "id": "colors-shapes",
+      "title": "Colors & Basic Descriptions",
+      "description": "Learn essential colors and how to describe things",
+      "icon": "Palette",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": ["rojo", "azul", "verde", "amarillo", "negro", "blanco", "rosa", "morado", "naranja", "gris", "marrón", "color", "claro", "oscuro", "grande", "pequeño"],
+      "reviewVocabulary": ["uno", "dos", "tres", "hola", "gracias"],
+      "exercises": [
+        {
+          "id": "basic-red",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'red' in Spanish?",
+          "options": ["rojo", "azul", "verde", "amarillo"],
+          "correctAnswer": "rojo",
+          "explanation": "'Rojo' means red in Spanish."
+        },
+        {
+          "id": "color-blue",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What color is 'azul'?",
+          "options": ["red", "blue", "green", "yellow"],
+          "correctAnswer": "blue",
+          "explanation": "'Azul' means blue in Spanish."
+        },
+        {
+          "id": "yellow-translation",
+          "type": "translation",
+          "points": 15,
+          "question": "Translate to Spanish: 'yellow'",
+          "options": ["amarillo", "verde", "naranja", "rosa", "morado", "blanco"],
+          "correctAnswer": ["amarillo"],
+          "explanation": "'Amarillo' means yellow in Spanish."
+        },
+        {
+          "id": "describe-car",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "El coche es __BLANK__",
+          "bankOptions": ["rojo", "azul", "verde", "negro"],
+          "correctBlanks": ["rojo"],
+          "explanation": "'El coche es rojo' means 'The car is red'.",
+          "promptEnglish": "The car is red"
+        },
+        {
+          "id": "black-white",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'black' in Spanish?",
+          "options": ["blanco", "gris", "negro", "marrón"],
+          "correctAnswer": "negro",
+          "explanation": "'Negro' means black in Spanish."
+        },
+        {
+          "id": "green-object",
+          "type": "translation",
+          "points": 15,
+          "question": "How do you say 'green tree'?",
+          "options": ["árbol verde", "verde árbol", "árbol rojo", "casa verde"],
+          "correctAnswer": ["árbol verde"],
+          "explanation": "In Spanish, adjectives usually come after nouns: 'árbol verde' (green tree)."
+        },
+        {
+          "id": "color-agreement",
+          "type": "multipleChoice",
+          "points": 15,
+          "question": "Which is correct for 'white house'?",
+          "options": ["casa blanca", "casa blanco", "blanca casa", "blanco casa"],
+          "correctAnswer": "casa blanca",
+          "explanation": "Colors must agree with the gender of the noun. 'Casa' is feminine, so we use 'blanca'."
+        },
+        {
+          "id": "multiple-colors",
+          "type": "fillInBlanks",
+          "points": 10,
+          "template": "La flor es __BLANK__ y __BLANK__",
+          "bankOptions": ["rosa", "verde", "azul", "rojo"],
+          "correctBlanks": ["rosa", "verde"],
+          "explanation": "'La flor es rosa y verde' means 'The flower is pink and green'.",
+          "promptEnglish": "The flower is pink and green"
+        }
+      ],
+      "culturalNotes": [
+        "In Spanish, most color adjectives come after the noun they describe",
+        "Colors must agree in gender and number with the nouns they modify",
+        "Some colors like 'rosa' and 'naranja' don't change form",
+        "Color symbolism varies across Spanish-speaking countries"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "rojo",
+          "translation": "red",
+          "pronunciation": "ROH-hoh",
+          "example": "La manzana es roja.",
+          "category": "color"
+        },
+        {
+          "word": "azul",
+          "translation": "blue",
+          "pronunciation": "ah-THOOL",
+          "example": "El cielo es azul.",
+          "category": "color"
+        },
+        {
+          "word": "verde",
+          "translation": "green",
+          "pronunciation": "VEHR-deh",
+          "example": "Las hojas son verdes.",
+          "category": "color"
+        },
+        {
+          "word": "amarillo",
+          "translation": "yellow",
+          "pronunciation": "ah-mah-REE-yoh",
+          "example": "El sol es amarillo.",
+          "category": "color"
+        }
+      ]
+    }
+  ]
+}

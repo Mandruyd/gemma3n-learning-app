@@ -1,0 +1,303 @@
+{
+  "chapterId": "02-directions",
+  "chapterMetadata": {
+    "id": "02-directions",
+    "title": "02 Directions",
+    "description": "Chapter 02-directions",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "directions-basics",
+      "title": "Directions Basics",
+      "icon": "MapPin",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "destra",
+        "sinistra",
+        "dritto",
+        "vicino",
+        "lontano",
+        "qui",
+        "là",
+        "strada"
+      ],
+      "reviewVocabulary": [
+        "dove",
+        "cosa",
+        "per favore",
+        "grazie",
+        "uno",
+        "due",
+        "grande",
+        "piccolo",
+        "ristorante"
+      ],
+      "exercises": [
+        {
+          "id": "db-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'right' (direction) in Italian?",
+          "options": [
+            "Sinistra",
+            "Destra",
+            "Dritto",
+            "Dietro"
+          ],
+          "correctAnswer": "Destra",
+          "difficulty": "easy",
+          "concepts": [
+            "destra",
+            "directions"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Destra = right, Sinistra = left"
+        },
+        {
+          "id": "db-ex2",
+          "type": "matching",
+          "question": "Match the directions",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "dbp1",
+                "content": "Left",
+                "matchId": "dba1"
+              },
+              "answer": {
+                "id": "dba1",
+                "content": "Sinistra",
+                "matchId": "dbp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "dbp2",
+                "content": "Straight",
+                "matchId": "dba2"
+              },
+              "answer": {
+                "id": "dba2",
+                "content": "Dritto",
+                "matchId": "dbp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "dbp3",
+                "content": "Near",
+                "matchId": "dba3"
+              },
+              "answer": {
+                "id": "dba3",
+                "content": "Vicino",
+                "matchId": "dbp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "sinistra",
+            "dritto",
+            "vicino"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "db-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Where is the restaurant? On the right",
+          "direction": "en-it",
+          "correctAnswer": "Dov'è il ristorante? A destra",
+          "wordTranslations": {
+            "Where is": "Dov'è",
+            "the": "il",
+            "restaurant": "ristorante",
+            "On the": "A",
+            "right": "destra"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "dove",
+            "ristorante",
+            "destra",
+            "giving-directions"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Use 'a' before directions: a destra, a sinistra"
+        },
+        {
+          "id": "db-ex4",
+          "type": "translation",
+          "question": "Translate: 'Lontano'",
+          "options": [
+            "Near",
+            "Far",
+            "Here",
+            "There"
+          ],
+          "correctAnswer": "Far",
+          "difficulty": "easy",
+          "concepts": [
+            "lontano",
+            "distance"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "db-ex5",
+          "type": "fillInBlanks",
+          "question": "Give directions:",
+          "promptEnglish": "Go straight, then turn left",
+          "italianTemplate": "Vai __BLANK__, poi gira a __BLANK__",
+          "correctBlanks": [
+            "dritto",
+            "sinistra"
+          ],
+          "bankOptions": [
+            "dritto",
+            "sinistra",
+            "destra",
+            "vicino",
+            "lontano",
+            "qui",
+            "sopra",
+            "sotto"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "dritto",
+            "sinistra",
+            "giving-directions"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Vai = go (informal), gira = turn"
+        },
+        {
+          "id": "db-ex6",
+          "type": "multipleChoice",
+          "question": "How do you say 'The bank is near here'?",
+          "options": [
+            "La banca è vicino qui",
+            "La banca è lontano qui",
+            "La banca è qui vicino",
+            "La banca è là vicino"
+          ],
+          "correctAnswer": "La banca è qui vicino",
+          "difficulty": "medium",
+          "concepts": [
+            "vicino",
+            "qui",
+            "location-description"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Qui vicino = near here (fixed expression)"
+        },
+        {
+          "id": "db-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Excuse me, where is a good restaurant?",
+          "direction": "en-it",
+          "correctAnswer": "Scusi, dov'è un buon ristorante?",
+          "wordTranslations": {
+            "Excuse me": "Scusi",
+            "where": "dov'",
+            "is": "è",
+            "a": "un",
+            "good": "buon",
+            "restaurant": "ristorante"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "scusi",
+            "dove",
+            "buono",
+            "ristorante",
+            "polite-asking"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Scusi = formal excuse me when asking strangers"
+        },
+        {
+          "id": "db-ex8",
+          "type": "translation",
+          "question": "Translate: 'La strada'",
+          "options": [
+            "The street",
+            "The station",
+            "The store",
+            "The stop"
+          ],
+          "correctAnswer": "The street",
+          "difficulty": "easy",
+          "concepts": [
+            "strada",
+            "places"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "db-ex9",
+          "type": "fillInBlanks",
+          "question": "At the corner:",
+          "promptEnglish": "Two streets on the left",
+          "italianTemplate": "__BLANK__ strade a __BLANK__",
+          "correctBlanks": [
+            "Due",
+            "sinistra"
+          ],
+          "bankOptions": [
+            "Due",
+            "Tre",
+            "sinistra",
+            "destra",
+            "dritto",
+            "vicino",
+            "sopra",
+            "sotto"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "due",
+            "strada",
+            "sinistra",
+            "counting-streets"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Counting streets is common when giving directions"
+        },
+        {
+          "id": "db-ex10",
+          "type": "multipleChoice",
+          "question": "Someone says 'È là' pointing. What does it mean?",
+          "options": [
+            "It's here",
+            "It's there",
+            "It's near",
+            "It's far"
+          ],
+          "correctAnswer": "It's there",
+          "difficulty": "easy",
+          "concepts": [
+            "là",
+            "location-indicators"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Qui = here, Là = there"
+        }
+      ],
+      "culturalNotes": [
+        "Italians often use hand gestures when giving directions",
+        "Distances are usually described in minutes of walking, not meters",
+        "It's polite to thank someone after receiving directions with 'Grazie mille!'"
+      ]
+    }
+  ]
+}

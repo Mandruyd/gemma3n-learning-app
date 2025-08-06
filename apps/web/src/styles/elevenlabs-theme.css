@@ -1,0 +1,255 @@
+/* ElevenLabs-inspired design system */
+:root {
+  /* Light theme colors */
+  --el-background: #ffffff;
+  --el-background-secondary: #fafafa;
+  --el-background-tertiary: #f5f5f5;
+  
+  /* Text colors */
+  --el-text-primary: #000000;
+  --el-text-secondary: #666666;
+  --el-text-tertiary: #999999;
+  
+  /* Accent colors */
+  --el-accent-primary: #000000;
+  --el-accent-teal: #50e3c2;
+  --el-accent-green: #00d084;
+  --el-accent-blue: #4169e1;
+  
+  /* Gradient colors */
+  --el-gradient-blue-start: #5b86e5;
+  --el-gradient-blue-end: #36d1dc;
+  
+  /* Border and shadow */
+  --el-border: #e5e5e5;
+  --el-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --el-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --el-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Spacing */
+  --el-spacing-xs: 0.5rem;
+  --el-spacing-sm: 1rem;
+  --el-spacing-md: 1.5rem;
+  --el-spacing-lg: 2rem;
+  --el-spacing-xl: 3rem;
+  
+  /* Border radius */
+  --el-radius-sm: 0.375rem;
+  --el-radius-md: 0.5rem;
+  --el-radius-lg: 0.75rem;
+  --el-radius-xl: 1rem;
+  --el-radius-full: 9999px;
+}
+
+/* Dark theme overrides */
+.dark {
+  --el-background: #0a0a0a;
+  --el-background-secondary: #111111;
+  --el-background-tertiary: #1a1a1a;
+  
+  --el-text-primary: #ffffff;
+  --el-text-secondary: #a0a0a0;
+  --el-text-tertiary: #666666;
+  
+  --el-accent-primary: #ffffff;
+  --el-border: #2a2a2a;
+  
+  --el-shadow-sm: 0 1px 3px rgba(255, 255, 255, 0.05);
+  --el-shadow-md: 0 4px 6px rgba(255, 255, 255, 0.05);
+  --el-shadow-lg: 0 10px 15px rgba(255, 255, 255, 0.05);
+}
+
+/* Typography */
+.el-heading-1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.el-heading-2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.el-heading-3 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.el-body-large {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.el-body {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.el-body-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.el-button {
+  padding: 0.75rem 2rem;
+  border-radius: var(--el-radius-full);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.el-button-primary {
+  background-color: var(--el-accent-primary);
+  color: var(--el-background);
+}
+
+.el-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--el-shadow-md);
+}
+
+.el-button-outline {
+  background-color: transparent;
+  color: var(--el-text-primary);
+  border: 1px solid var(--el-border);
+}
+
+.el-button-outline:hover {
+  background-color: var(--el-background-secondary);
+}
+
+/* Cards */
+.el-card {
+  background-color: var(--el-background);
+  border: 1px solid var(--el-border);
+  border-radius: var(--el-radius-lg);
+  padding: var(--el-spacing-lg);
+  transition: all 0.3s ease;
+}
+
+.el-card:hover {
+  box-shadow: var(--el-shadow-lg);
+  transform: translateY(-4px);
+}
+
+.el-card-highlighted {
+  background-color: var(--el-accent-primary);
+  color: var(--el-background);
+  border-color: var(--el-accent-primary);
+}
+
+.el-card-highlighted * {
+  color: var(--el-background);
+}
+
+/* Pricing specific */
+.el-price {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.el-price-currency {
+  font-size: 1.5rem;
+  vertical-align: super;
+}
+
+.el-price-period {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--el-text-secondary);
+}
+
+/* Tags and badges */
+.el-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--el-radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.el-tag-success {
+  background-color: var(--el-accent-green);
+  color: white;
+}
+
+.el-tag-teal {
+  background-color: var(--el-accent-teal);
+  color: var(--el-text-primary);
+}
+
+/* Gradient backgrounds */
+.el-gradient-bg {
+  background: linear-gradient(135deg, var(--el-gradient-blue-start) 0%, var(--el-gradient-blue-end) 100%);
+}
+
+/* Wave/Flow effect */
+.el-wave-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.el-wave {
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--el-accent-blue), transparent);
+  opacity: 0.1;
+  animation: wave 8s linear infinite;
+}
+
+@keyframes wave {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Comparison table */
+.el-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.el-table th {
+  text-align: left;
+  padding: var(--el-spacing-sm);
+  border-bottom: 2px solid var(--el-border);
+  font-weight: 600;
+}
+
+.el-table td {
+  padding: var(--el-spacing-sm);
+  border-bottom: 1px solid var(--el-border);
+}
+
+/* Utility classes */
+.el-text-center {
+  text-align: center;
+}
+
+.el-mt-sm { margin-top: var(--el-spacing-sm); }
+.el-mt-md { margin-top: var(--el-spacing-md); }
+.el-mt-lg { margin-top: var(--el-spacing-lg); }
+.el-mt-xl { margin-top: var(--el-spacing-xl); }
+
+.el-mb-sm { margin-bottom: var(--el-spacing-sm); }
+.el-mb-md { margin-bottom: var(--el-spacing-md); }
+.el-mb-lg { margin-bottom: var(--el-spacing-lg); }
+.el-mb-xl { margin-bottom: var(--el-spacing-xl); }

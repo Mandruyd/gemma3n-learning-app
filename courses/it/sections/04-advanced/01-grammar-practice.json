@@ -1,0 +1,315 @@
+{
+  "chapterId": "01-grammar-practice",
+  "chapterMetadata": {
+    "id": "01-grammar-practice",
+    "title": "01 Grammar Practice",
+    "description": "Chapter 01-grammar-practice",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "grammar-practice",
+      "title": "Grammar Practice",
+      "icon": "BookOpen",
+      "xpReward": 18,
+      "gemRewardOnCompletion": 2,
+      "difficulty": "A1",
+      "vocabulary": [
+        "io",
+        "tu",
+        "lui/lei",
+        "noi",
+        "voi",
+        "loro",
+        "sono",
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "reviewVocabulary": [
+        "famiglia",
+        "ristorante",
+        "buono",
+        "grande",
+        "piccolo",
+        "rosso",
+        "caldo",
+        "freddo",
+        "oggi",
+        "domani"
+      ],
+      "exercises": [
+        {
+          "id": "gp-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'I am' in Italian?",
+          "options": [
+            "Io sono",
+            "Tu sei",
+            "Lui è",
+            "Noi siamo"
+          ],
+          "correctAnswer": "Io sono",
+          "difficulty": "easy",
+          "concepts": [
+            "io",
+            "sono",
+            "pronouns-verbs"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Io = I, sono = am (1st person singular of essere)"
+        },
+        {
+          "id": "gp-ex2",
+          "type": "matching",
+          "question": "Match pronouns with verb forms of 'essere' (to be)",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "gpp1",
+                "content": "Io",
+                "matchId": "gpa1"
+              },
+              "answer": {
+                "id": "gpa1",
+                "content": "sono",
+                "matchId": "gpp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "gpp2",
+                "content": "Tu",
+                "matchId": "gpa2"
+              },
+              "answer": {
+                "id": "gpa2",
+                "content": "sei",
+                "matchId": "gpp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "gpp3",
+                "content": "Lui/Lei",
+                "matchId": "gpa3"
+              },
+              "answer": {
+                "id": "gpa3",
+                "content": "è",
+                "matchId": "gpp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "pronouns",
+            "essere-conjugation"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "gp-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "She is my mother",
+          "direction": "en-it",
+          "correctAnswer": "Lei è mia madre",
+          "wordTranslations": {
+            "She": "Lei",
+            "is": "è",
+            "my": "mia",
+            "mother": "madre"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "lei",
+            "è",
+            "madre",
+            "possessive"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Using pronouns with family vocabulary"
+        },
+        {
+          "id": "gp-ex4",
+          "type": "fillInBlanks",
+          "question": "Complete with the correct form of 'essere':",
+          "promptEnglish": "We are Italian",
+          "italianTemplate": "Noi __BLANK__ italiani",
+          "correctBlanks": [
+            "siamo"
+          ],
+          "bankOptions": [
+            "sono",
+            "sei",
+            "è",
+            "siamo",
+            "siete",
+            "sono",
+            "anche",
+            "neanche"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "noi",
+            "siamo",
+            "nationality"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Noi siamo = we are"
+        },
+        {
+          "id": "gp-ex5",
+          "type": "multipleChoice",
+          "question": "Choose the correct sentence:",
+          "options": [
+            "Il pizza è buono",
+            "La pizza è buona",
+            "La pizza è buono",
+            "Il pizza è buona"
+          ],
+          "correctAnswer": "La pizza è buona",
+          "difficulty": "medium",
+          "concepts": [
+            "gender-agreement",
+            "pizza",
+            "buono"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Pizza is feminine, so use 'la' and 'buona'"
+        },
+        {
+          "id": "gp-ex6",
+          "type": "sentenceScramble",
+          "question": "Arrange these words correctly:",
+          "scrambledWords": [
+            "sono",
+            "io",
+            "studente",
+            "uno"
+          ],
+          "correctSentence": "Io sono uno studente",
+          "hint": "Subject + verb + article + noun",
+          "difficulty": "medium",
+          "concepts": [
+            "word-order",
+            "io-sono"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "gp-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "The restaurant is big and good",
+          "direction": "en-it",
+          "correctAnswer": "Il ristorante è grande e buono",
+          "wordTranslations": {
+            "The": "Il",
+            "restaurant": "ristorante",
+            "is": "è",
+            "big": "grande",
+            "and": "e",
+            "good": "buono"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "ristorante",
+            "è",
+            "grande",
+            "buono",
+            "adjective-agreement"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Masculine nouns take masculine adjectives"
+        },
+        {
+          "id": "gp-ex8",
+          "type": "fillInBlanks",
+          "question": "Complete the sentence:",
+          "promptEnglish": "You (formal) are very kind",
+          "italianTemplate": "__BLANK__ __BLANK__ molto gentile",
+          "correctBlanks": [
+            "Lei",
+            "è"
+          ],
+          "bankOptions": [
+            "Lei",
+            "Tu",
+            "è",
+            "sei",
+            "sono",
+            "siamo",
+            "anche",
+            "neanche"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "lei-formal",
+            "è",
+            "formal-address"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Lei (capital L) = formal 'you'"
+        },
+        {
+          "id": "gp-ex9",
+          "type": "multipleChoice",
+          "question": "How do you say 'They are cold'?",
+          "options": [
+            "Loro sono freddi",
+            "Loro è freddo",
+            "Loro sono freddo",
+            "Loro siamo freddi"
+          ],
+          "correctAnswer": "Loro sono freddi",
+          "difficulty": "hard",
+          "concepts": [
+            "loro",
+            "sono",
+            "freddo",
+            "plural-agreement"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Plural subject needs plural verb and adjective"
+        },
+        {
+          "id": "gp-ex10",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Today I am happy, tomorrow you are happy",
+          "direction": "en-it",
+          "correctAnswer": "Oggi io sono felice, domani tu sei felice",
+          "wordTranslations": {
+            "Today": "Oggi",
+            "I": "io",
+            "am": "sono",
+            "happy": "felice",
+            "tomorrow": "domani",
+            "you": "tu",
+            "are": "sei"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "oggi",
+            "domani",
+            "io-sono",
+            "tu-sei",
+            "time-expressions"
+          ],
+          "responseTimeTarget": 15000,
+          "explanation": "Combining time expressions with pronouns and verbs"
+        }
+      ],
+      "culturalNotes": [
+        "Italian has formal and informal 'you' - use Lei (formal) with strangers",
+        "Adjectives must agree in gender and number with the noun they describe",
+        "Subject pronouns are often dropped in Italian as the verb ending shows who's speaking"
+      ]
+    }
+  ]
+}

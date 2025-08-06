@@ -1,0 +1,301 @@
+{
+  "chapterId": "03-time-weather",
+  "chapterMetadata": {
+    "id": "03-time-weather",
+    "title": "03 Time Weather",
+    "description": "Chapter 03-time-weather",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "time-weather",
+      "title": "Time & Weather Basics",
+      "icon": "Clock",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "ora",
+        "minuto",
+        "oggi",
+        "domani",
+        "ieri",
+        "sole",
+        "pioggia",
+        "neve"
+      ],
+      "reviewVocabulary": [
+        "uno",
+        "due",
+        "tre",
+        "caldo",
+        "freddo",
+        "buono",
+        "cattivo",
+        "buongiorno",
+        "buonasera"
+      ],
+      "exercises": [
+        {
+          "id": "tw-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'today' in Italian?",
+          "options": [
+            "Ieri",
+            "Oggi",
+            "Domani",
+            "Sempre"
+          ],
+          "correctAnswer": "Oggi",
+          "difficulty": "easy",
+          "concepts": [
+            "oggi",
+            "time-words"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Oggi = today. Ieri = yesterday, Domani = tomorrow"
+        },
+        {
+          "id": "tw-ex2",
+          "type": "matching",
+          "question": "Match time expressions",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "twp1",
+                "content": "Yesterday",
+                "matchId": "twa1"
+              },
+              "answer": {
+                "id": "twa1",
+                "content": "Ieri",
+                "matchId": "twp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "twp2",
+                "content": "Today",
+                "matchId": "twa2"
+              },
+              "answer": {
+                "id": "twa2",
+                "content": "Oggi",
+                "matchId": "twp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "twp3",
+                "content": "Tomorrow",
+                "matchId": "twa3"
+              },
+              "answer": {
+                "id": "twa3",
+                "content": "Domani",
+                "matchId": "twp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "ieri",
+            "oggi",
+            "domani"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "tw-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! It's one o'clock",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! È l'una",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "It's": "È",
+            "one o'clock": "l'una"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "buongiorno",
+            "una",
+            "time-telling"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "For 1 o'clock, use 'l'una' (feminine)"
+        },
+        {
+          "id": "tw-ex4",
+          "type": "translation",
+          "question": "Translate: 'Che tempo fa?'",
+          "options": [
+            "What time is it?",
+            "What's the weather like?",
+            "What day is it?",
+            "How are you?"
+          ],
+          "correctAnswer": "What's the weather like?",
+          "difficulty": "medium",
+          "concepts": [
+            "che-tempo-fa",
+            "weather-question"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Tempo = weather (also means time in other contexts)"
+        },
+        {
+          "id": "tw-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the weather report:",
+          "promptEnglish": "Today it's sunny and hot",
+          "italianTemplate": "__BLANK__ c'è il __BLANK__ e fa __BLANK__",
+          "correctBlanks": [
+            "Oggi",
+            "sole",
+            "caldo"
+          ],
+          "bankOptions": [
+            "Oggi",
+            "Ieri",
+            "sole",
+            "pioggia",
+            "caldo",
+            "freddo",
+            "presto",
+            "tardi"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "oggi",
+            "sole",
+            "caldo",
+            "weather-description"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "C'è il sole = it's sunny, fa caldo = it's hot"
+        },
+        {
+          "id": "tw-ex6",
+          "type": "multipleChoice",
+          "question": "How do you say 'It's raining'?",
+          "options": [
+            "Fa sole",
+            "Piove",
+            "Nevica",
+            "Fa freddo"
+          ],
+          "correctAnswer": "Piove",
+          "difficulty": "easy",
+          "concepts": [
+            "piove",
+            "weather-verbs"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Piove = it's raining (from pioggia = rain)"
+        },
+        {
+          "id": "tw-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Yesterday was cold, today is good",
+          "direction": "en-it",
+          "correctAnswer": "Ieri faceva freddo, oggi fa bello",
+          "wordTranslations": {
+            "Yesterday": "Ieri",
+            "was cold": "faceva freddo",
+            "today": "oggi",
+            "is good": "fa bello"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "ieri",
+            "oggi",
+            "freddo",
+            "bello",
+            "weather-comparison"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Fa bello = nice weather (literally 'it makes beautiful')"
+        },
+        {
+          "id": "tw-ex8",
+          "type": "translation",
+          "question": "Translate: 'Sono le tre'",
+          "options": [
+            "It's one o'clock",
+            "It's two o'clock",
+            "It's three o'clock",
+            "It's four o'clock"
+          ],
+          "correctAnswer": "It's three o'clock",
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "time-telling"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Sono le + number for times after 1 o'clock"
+        },
+        {
+          "id": "tw-ex9",
+          "type": "fillInBlanks",
+          "question": "Planning tomorrow:",
+          "promptEnglish": "Tomorrow at two, good weather",
+          "italianTemplate": "__BLANK__ alle __BLANK__, tempo __BLANK__",
+          "correctBlanks": [
+            "Domani",
+            "due",
+            "bello"
+          ],
+          "bankOptions": [
+            "Domani",
+            "Oggi",
+            "due",
+            "tre",
+            "bello",
+            "brutto",
+            "presto",
+            "tardi"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "domani",
+            "due",
+            "bello",
+            "planning"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "tw-ex10",
+          "type": "multipleChoice",
+          "question": "Your friend asks 'Che ora è?' and it's 5 PM. How do you respond?",
+          "options": [
+            "Sono le cinque",
+            "È le cinque",
+            "Cinque ore",
+            "Le cinque sono"
+          ],
+          "correctAnswer": "Sono le cinque",
+          "difficulty": "hard",
+          "concepts": [
+            "cinque",
+            "time-response"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Always use 'Sono le' + number (except for 1 o'clock)"
+        }
+      ],
+      "culturalNotes": [
+        "Italians use 24-hour time for schedules but 12-hour in conversation",
+        "Weather is a common conversation starter - always be ready to discuss it",
+        "Italians often plan activities based on weather - 'fa bello' means let's go out!"
+      ]
+    }
+  ]
+}

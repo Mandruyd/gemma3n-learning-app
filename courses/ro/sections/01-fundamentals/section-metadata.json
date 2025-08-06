@@ -1,0 +1,58 @@
+{
+  "id": "01-fundamentals",
+  "title": "Fundamentals",
+  "description": "Basic Romanian vocabulary and essential phrases",
+  "order": 1,
+  "chapters": [
+    {
+      "id": "01-greetings",
+      "title": "Greetings & Introductions",
+      "description": "Learn basic Romanian greetings and how to introduce yourself",
+      "order": 1,
+      "difficulty": "beginner",
+      "estimatedTime": 30,
+      "lessons": ["greetings-essentials"]
+    },
+    {
+      "id": "02-numbers",
+      "title": "Numbers & Counting",
+      "description": "Master Romanian numbers from 1 to 20",
+      "order": 2,
+      "difficulty": "beginner",
+      "estimatedTime": 25,
+      "lessons": ["numbers-1-20"]
+    },
+    {
+      "id": "03-colors",
+      "title": "Colors & Descriptions",
+      "description": "Learn colors and basic descriptions in Romanian",
+      "order": 3,
+      "difficulty": "beginner",
+      "estimatedTime": 20,
+      "lessons": ["basic-colors"]
+    },
+    {
+      "id": "04-family",
+      "title": "Family Members",
+      "description": "Learn how to talk about family members in Romanian",
+      "order": 4,
+      "difficulty": "beginner",
+      "estimatedTime": 30,
+      "lessons": ["family-members"]
+    },
+    {
+      "id": "05-time",
+      "title": "Days of the Week",
+      "description": "Learn the days of the week and basic time expressions",
+      "order": 5,
+      "difficulty": "beginner",
+      "estimatedTime": 25,
+      "lessons": ["days-of-week"]
+    }
+  ],
+  "tooltipSentences": [
+    "Bine ați venit la Fundamentele limbii române!",
+    "Învățați vocabularul esențial românesc.",
+    "Stăpâniți bazele limbii române."
+  ]
+}

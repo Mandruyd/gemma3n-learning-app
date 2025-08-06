@@ -1,0 +1,58 @@
+{
+  "id": "es",
+  "title": "Spanish Course",
+  "description": "Learn Spanish from the basics with interactive lessons",
+  "language": "es",
+  "nativeLanguage": "Spanish",
+  "difficulty": "beginner",
+  "estimatedHours": 50,
+  "tags": ["spanish", "beginner", "fundamentals"],
+  "prerequisites": [],
+  "learningObjectives": [
+    "Master basic Spanish greetings and introductions",
+    "Learn numbers, colors, and everyday vocabulary",
+    "Understand basic sentence structure",
+    "Practice pronunciation with native-like accuracy"
+  ],
+  "culturalContext": "Learn Spanish as spoken in Spain and Latin America",
+  "totalSections": 1,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "01-fundamentals",
+      "title": "Fundamentals",
+      "description": "Basic Spanish vocabulary and essential phrases",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "01-greetings",
+          "title": "Greetings & Introductions",
+          "description": "Learn basic Spanish greetings and how to introduce yourself",
+          "difficulty": "beginner",
+          "order": 1
+        },
+        {
+          "id": "02-numbers",
+          "title": "Numbers & Counting",
+          "description": "Master Spanish numbers from 1 to 20",
+          "difficulty": "beginner",
+          "order": 2
+        },
+        {
+          "id": "03-family",
+          "title": "Family Members",
+          "description": "Learn Spanish vocabulary for family relationships",
+          "difficulty": "beginner",
+          "order": 3
+        },
+        {
+          "id": "04-food",
+          "title": "Food & Drinks",
+          "description": "Common Spanish words for food and beverages",
+          "difficulty": "beginner",
+          "order": 4
+        }
+      ]
+    }
+  ]
+}

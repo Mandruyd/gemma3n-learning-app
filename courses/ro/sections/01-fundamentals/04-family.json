@@ -1,0 +1,267 @@
+{
+  "chapterId": "04-family",
+  "chapterMetadata": {
+    "id": "04-family",
+    "title": "Family Members",
+    "description": "Learn how to talk about family members in Romanian",
+    "order": 4,
+    "difficulty": "beginner",
+    "estimatedHours": 4,
+    "prerequisites": ["01-greetings", "02-numbers"],
+    "learningObjectives": [
+      "Name immediate and extended family members",
+      "Describe family relationships",
+      "Talk about your family in simple terms",
+      "Understand possessive pronouns with family"
+    ],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "vocabulary": [
+      "familie", "mamă", "tată", "frate", "soră",
+      "bunic", "bunică", "fiu", "fiică", "soț", "soție",
+      "unchi", "mătușă", "văr", "verișoară"
+    ],
+    "grammar": [
+      "Possessive pronouns (meu/mea, tău/ta)",
+      "Family relationship terms"
+    ],
+    "culturalNotes": [
+      "Romanian family structure and values",
+      "Traditional family gatherings",
+      "Respectful terms for elders"
+    ],
+    "skills": [
+      "vocabulary",
+      "relationships",
+      "social-communication"
+    ],
+    "tags": [
+      "family",
+      "relationships",
+      "social",
+      "beginner"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 5
+    }
+  },
+  "lessons": [
+    {
+      "id": "family-members",
+      "title": "Family Members",
+      "description": "Learn to name and describe family members in Romanian",
+      "icon": "Users",
+      "xpReward": 18,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "familie", "mamă", "tată", "frate", "soră",
+        "bunic", "bunică", "fiu", "fiică", "soț", "soție",
+        "unchi", "mătușă", "văr", "verișoară"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "familie",
+          "translation": "family",
+          "pronunciation": "fah-MEE-lee-eh",
+          "category": "noun",
+          "example": "Familia mea este mare."
+        },
+        {
+          "word": "mamă",
+          "translation": "mother",
+          "pronunciation": "MAH-mah",
+          "category": "family",
+          "example": "Mama mea se numește Ana."
+        },
+        {
+          "word": "tată",
+          "translation": "father",
+          "pronunciation": "TAH-tah",
+          "category": "family",
+          "example": "Tatăl meu lucrează mult."
+        },
+        {
+          "word": "frate",
+          "translation": "brother",
+          "pronunciation": "FRAH-teh",
+          "category": "family",
+          "example": "Am un frate mai mic."
+        },
+        {
+          "word": "soră",
+          "translation": "sister",
+          "pronunciation": "SOH-rah",
+          "category": "family",
+          "example": "Sora mea are 20 de ani."
+        },
+        {
+          "word": "bunic",
+          "translation": "grandfather",
+          "pronunciation": "boo-NEEK",
+          "category": "family",
+          "example": "Bunicul locuiește la țară."
+        },
+        {
+          "word": "bunică",
+          "translation": "grandmother",
+          "pronunciation": "boo-NEE-kah",
+          "category": "family",
+          "example": "Bunica face prăjituri bune."
+        },
+        {
+          "word": "fiu",
+          "translation": "son",
+          "pronunciation": "fee-oo",
+          "category": "family",
+          "example": "El are doi fii."
+        },
+        {
+          "word": "fiică",
+          "translation": "daughter",
+          "pronunciation": "FEE-kah",
+          "category": "family",
+          "example": "Fiica lor merge la școală."
+        },
+        {
+          "word": "soț",
+          "translation": "husband",
+          "pronunciation": "sohts",
+          "category": "family",
+          "example": "Soțul ei este doctor."
+        },
+        {
+          "word": "soție",
+          "translation": "wife",
+          "pronunciation": "soh-TSEE-eh",
+          "category": "family",
+          "example": "Soția mea este profesoară."
+        },
+        {
+          "word": "unchi",
+          "translation": "uncle",
+          "pronunciation": "OON-kee",
+          "category": "family",
+          "example": "Unchiul meu locuiește în București."
+        },
+        {
+          "word": "mătușă",
+          "translation": "aunt",
+          "pronunciation": "mah-TOO-shah",
+          "category": "family",
+          "example": "Mătușa vine în vizită."
+        },
+        {
+          "word": "văr",
+          "translation": "cousin (male)",
+          "pronunciation": "vahr",
+          "category": "family",
+          "example": "Vărul meu are 15 ani."
+        },
+        {
+          "word": "verișoară",
+          "translation": "cousin (female)",
+          "pronunciation": "veh-ree-SHWAH-rah",
+          "category": "family",
+          "example": "Verișoara mea studiază medicina."
+        }
+      ],
+      "reviewVocabulary": ["Bună", "doi", "trei"],
+      "exercises": [
+        {
+          "id": "mother-father",
+          "type": "multipleChoice",
+          "question": "How do you say 'mother' in Romanian?",
+          "options": ["mamă", "tată", "soră", "bunică"],
+          "correctAnswer": "mamă",
+          "explanation": "'Mamă' means mother in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "translate-brother",
+          "type": "translation",
+          "question": "Translate to Romanian: 'brother'",
+          "options": ["frate", "tată", "fiu", "unchi", "văr", "soț"],
+          "correctAnswer": ["frate"],
+          "explanation": "'Frate' means brother in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "family-sentence",
+          "type": "fillInBlanks",
+          "promptEnglish": "My family is big",
+          "template": "__BLANK__ mea este mare",
+          "correctBlanks": ["Familia"],
+          "bankOptions": ["Familia", "Mama", "Tata", "Fratele"],
+          "explanation": "'Familia mea este mare' means 'My family is big'.",
+          "points": 15
+        },
+        {
+          "id": "grandparents",
+          "type": "multipleChoice",
+          "question": "Which pair means 'grandfather and grandmother'?",
+          "options": [
+            "tată și mamă",
+            "bunic și bunică",
+            "frate și soră",
+            "unchi și mătușă"
+          ],
+          "correctAnswer": "bunic și bunică",
+          "explanation": "'Bunic' means grandfather and 'bunică' means grandmother.",
+          "points": 10
+        },
+        {
+          "id": "translate-sister",
+          "type": "translation",
+          "question": "How do you say 'sister' in Romanian?",
+          "options": ["soră", "mamă", "fiică", "mătușă", "verișoară", "soție"],
+          "correctAnswer": ["soră"],
+          "explanation": "'Soră' means sister in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "family-member",
+          "type": "multipleChoice",
+          "question": "What does 'fiu' mean?",
+          "options": ["father", "son", "brother", "uncle"],
+          "correctAnswer": "son",
+          "explanation": "'Fiu' means son in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "my-mother",
+          "type": "fillInBlanks",
+          "promptEnglish": "My mother is called Ana",
+          "template": "__BLANK__ mea se numește Ana",
+          "correctBlanks": ["Mama"],
+          "bankOptions": ["Mama", "Sora", "Bunica", "Mătușa"],
+          "explanation": "'Mama mea se numește Ana' means 'My mother is called Ana'.",
+          "points": 15
+        },
+        {
+          "id": "cousin-types",
+          "type": "multipleChoice",
+          "question": "How do you say 'female cousin' in Romanian?",
+          "options": ["văr", "verișoară", "soră", "fiică"],
+          "correctAnswer": "verișoară",
+          "explanation": "'Verișoară' is female cousin, while 'văr' is male cousin.",
+          "points": 10
+        }
+      ],
+      "culturalNotes": [
+        "Romanian families are often close-knit and maintain strong bonds.",
+        "It's common for multiple generations to live together or near each other.",
+        "Children often use 'mama' and 'tata' instead of formal terms.",
+        "Respect for elders is very important in Romanian culture."
+      ],
+      "tips": [
+        "Many family terms change based on gender: 'văr' (male cousin) vs 'verișoară' (female cousin).",
+        "Use 'meu' (my) for masculine nouns and 'mea' (my) for feminine nouns.",
+        "'Tată' can also be shortened to 'tata' in informal speech.",
+        "Practice with your own family tree to remember the terms better."
+      ]
+    }
+  ]
+}

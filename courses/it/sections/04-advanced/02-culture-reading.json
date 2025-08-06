@@ -1,0 +1,288 @@
+{
+  "chapterId": "02-culture-reading",
+  "chapterMetadata": {
+    "id": "02-culture-reading",
+    "title": "02 Culture Reading",
+    "description": "Chapter 02-culture-reading",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "culture-and-reading",
+      "title": "Italian Culture & Reading",
+      "icon": "Globe",
+      "xpReward": 22,
+      "gemRewardOnCompletion": 3,
+      "difficulty": "A1",
+      "vocabulary": [
+        "cultura",
+        "tradizione",
+        "arte",
+        "storia",
+        "cucina",
+        "festa",
+        "musica",
+        "città"
+      ],
+      "reviewVocabulary": [
+        "famiglia",
+        "cibo",
+        "buono",
+        "bello",
+        "grande",
+        "piccolo",
+        "oggi",
+        "domani",
+        "grazie",
+        "per favore"
+      ],
+      "exercises": [
+        {
+          "id": "cr-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'culture' in Italian?",
+          "options": [
+            "Cultura",
+            "Cucina",
+            "Chiesa",
+            "Casa"
+          ],
+          "correctAnswer": "Cultura",
+          "difficulty": "easy",
+          "concepts": [
+            "cultura",
+            "vocabulary"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Cultura = culture (similar to English!)"
+        },
+        {
+          "id": "cr-ex2",
+          "type": "culturalQuiz",
+          "question": "What do Italians say before eating?",
+          "category": "customs",
+          "options": [
+            "Buongiorno",
+            "Buon appetito",
+            "Buona sera",
+            "Buona fortuna"
+          ],
+          "correctAnswer": "Buon appetito",
+          "explanation": "Italians say 'Buon appetito' (enjoy your meal) before eating. It's polite to respond 'Grazie, altrettanto!' (Thanks, same to you!)"
+        },
+        {
+          "id": "cr-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Italian food is good and famous",
+          "direction": "en-it",
+          "correctAnswer": "Il cibo italiano è buono e famoso",
+          "wordTranslations": {
+            "Italian": "italiano",
+            "food": "cibo",
+            "is": "è",
+            "good": "buono",
+            "and": "e",
+            "famous": "famoso"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "cibo",
+            "buono",
+            "italiano",
+            "culture-description"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Using vocabulary to describe Italian culture"
+        },
+        {
+          "id": "cr-ex4",
+          "type": "matching",
+          "question": "Match Italian cities with their features",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "crp1",
+                "content": "Roma",
+                "matchId": "cra1"
+              },
+              "answer": {
+                "id": "cra1",
+                "content": "Colosseo",
+                "matchId": "crp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "crp2",
+                "content": "Venezia",
+                "matchId": "cra2"
+              },
+              "answer": {
+                "id": "cra2",
+                "content": "Gondole",
+                "matchId": "crp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "crp3",
+                "content": "Milano",
+                "matchId": "cra3"
+              },
+              "answer": {
+                "id": "cra3",
+                "content": "Moda",
+                "matchId": "crp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "città",
+            "italian-cities"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "cr-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the sentence:",
+          "promptEnglish": "The Italian tradition is beautiful",
+          "italianTemplate": "La __BLANK__ italiana è __BLANK__",
+          "correctBlanks": [
+            "tradizione",
+            "bella"
+          ],
+          "bankOptions": [
+            "tradizione",
+            "bella",
+            "cultura",
+            "buona",
+            "grande",
+            "piccola",
+            "moderno",
+            "antico"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "tradizione",
+            "bella",
+            "gender-agreement"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Tradizione is feminine, so use 'bella'"
+        },
+        {
+          "id": "cr-ex6",
+          "type": "culturalQuiz",
+          "question": "When do Italians typically have dinner?",
+          "category": "customs",
+          "options": [
+            "5-6 PM",
+            "6-7 PM",
+            "8-9 PM",
+            "10-11 PM"
+          ],
+          "correctAnswer": "8-9 PM",
+          "explanation": "Italians typically eat dinner late, around 8-9 PM. This allows time for aperitivo and socializing after work."
+        },
+        {
+          "id": "cr-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Tomorrow we visit the art museum",
+          "direction": "en-it",
+          "correctAnswer": "Domani visitiamo il museo d'arte",
+          "wordTranslations": {
+            "Tomorrow": "Domani",
+            "we visit": "visitiamo",
+            "the": "il",
+            "art": "arte",
+            "museum": "museo"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "domani",
+            "arte",
+            "museo",
+            "future-plans"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining time expressions with cultural activities"
+        },
+        {
+          "id": "cr-ex8",
+          "type": "multipleChoice",
+          "question": "What is 'la festa' in English?",
+          "options": [
+            "The food",
+            "The party/celebration",
+            "The family",
+            "The music"
+          ],
+          "correctAnswer": "The party/celebration",
+          "difficulty": "easy",
+          "concepts": [
+            "festa",
+            "celebrations"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cr-ex9",
+          "type": "fillInBlanks",
+          "question": "Describe Italian culture:",
+          "promptEnglish": "Music, art and good food",
+          "italianTemplate": "__BLANK__, __BLANK__ e cibo __BLANK__",
+          "correctBlanks": [
+            "Musica",
+            "arte",
+            "buono"
+          ],
+          "bankOptions": [
+            "Musica",
+            "arte",
+            "buono",
+            "Storia",
+            "grande",
+            "piccolo",
+            "tradizione",
+            "moderno"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "musica",
+            "arte",
+            "cibo",
+            "buono",
+            "culture-elements"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "cr-ex10",
+          "type": "culturalQuiz",
+          "question": "What is the Italian tradition of evening stroll called?",
+          "category": "customs",
+          "options": [
+            "La corsa",
+            "La passeggiata",
+            "La festa",
+            "La cena"
+          ],
+          "correctAnswer": "La passeggiata",
+          "explanation": "La passeggiata is the beloved Italian tradition of taking an evening stroll to socialize and see friends. It's an important part of Italian social life."
+        }
+      ],
+      "culturalNotes": [
+        "Italian culture values family, food, and social connections above all",
+        "Each region in Italy has its own traditions, dialects, and specialties",
+        "Italians are proud of their artistic heritage - from ancient Rome to the Renaissance"
+      ]
+    }
+  ]
+}

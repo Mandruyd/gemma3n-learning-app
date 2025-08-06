@@ -1,0 +1,598 @@
+{
+  "chapterId": "03-social-expressions",
+  "chapterMetadata": {
+    "id": "03-social-expressions",
+    "title": "03 Social Expressions",
+    "description": "Chapter 03-social-expressions",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 2
+  },
+  "lessons": [
+    {
+      "id": "social-expressions",
+      "title": "Social Expressions",
+      "icon": "Users",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "scusa",
+        "mi dispiace",
+        "congratulazioni",
+        "auguri",
+        "in bocca al lupo",
+        "piacere",
+        "come stai",
+        "a presto"
+      ],
+      "reviewVocabulary": [
+        "ciao",
+        "buongiorno",
+        "grazie",
+        "per favore",
+        "come",
+        "chi",
+        "famiglia",
+        "amico",
+        "bene"
+      ],
+      "exercises": [
+        {
+          "id": "se-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'Excuse me' (informal) in Italian?",
+          "options": [
+            "Scusi",
+            "Scusa",
+            "Grazie",
+            "Prego"
+          ],
+          "correctAnswer": "Scusa",
+          "difficulty": "easy",
+          "concepts": [
+            "scusa",
+            "informal-apology"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Scusa = informal, Scusi = formal"
+        },
+        {
+          "id": "se-ex2",
+          "type": "matching",
+          "question": "Match the social expressions",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "sep1",
+                "content": "I'm sorry",
+                "matchId": "sea1"
+              },
+              "answer": {
+                "id": "sea1",
+                "content": "Mi dispiace",
+                "matchId": "sep1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "sep2",
+                "content": "Congratulations",
+                "matchId": "sea2"
+              },
+              "answer": {
+                "id": "sea2",
+                "content": "Congratulazioni",
+                "matchId": "sep2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "sep3",
+                "content": "Best wishes",
+                "matchId": "sea3"
+              },
+              "answer": {
+                "id": "sea3",
+                "content": "Auguri",
+                "matchId": "sep3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "mi-dispiace",
+            "congratulazioni",
+            "auguri"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "se-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "How are you? Fine, thank you",
+          "direction": "en-it",
+          "correctAnswer": "Come stai? Bene, grazie",
+          "wordTranslations": {
+            "How": "Come",
+            "are you": "stai",
+            "Fine": "Bene",
+            "thank you": "grazie"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "come-stai",
+            "bene",
+            "grazie",
+            "basic-conversation"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "The most common social exchange"
+        },
+        {
+          "id": "se-ex4",
+          "type": "translation",
+          "question": "Translate: 'Piacere'",
+          "options": [
+            "Please",
+            "Pleasure/Nice to meet you",
+            "Thank you",
+            "Excuse me"
+          ],
+          "correctAnswer": "Pleasure/Nice to meet you",
+          "difficulty": "easy",
+          "concepts": [
+            "piacere",
+            "introductions"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Said when meeting someone new"
+        },
+        {
+          "id": "se-ex5",
+          "type": "fillInBlanks",
+          "question": "At a birthday party:",
+          "promptEnglish": "Best wishes! Congratulations!",
+          "italianTemplate": "__BLANK__! __BLANK__!",
+          "correctBlanks": [
+            "Auguri",
+            "Congratulazioni"
+          ],
+          "bankOptions": [
+            "Auguri",
+            "Congratulazioni",
+            "Grazie",
+            "Prego",
+            "Scusa",
+            "Ciao",
+            "benvenuto",
+            "complimenti"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "auguri",
+            "congratulazioni",
+            "celebrations"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Common expressions at celebrations"
+        },
+        {
+          "id": "se-ex6",
+          "type": "multipleChoice",
+          "question": "Someone says 'In bocca al lupo!' (Good luck!). You reply:",
+          "options": [
+            "Grazie!",
+            "Prego!",
+            "Crepi il lupo!",
+            "Mi dispiace!"
+          ],
+          "correctAnswer": "Crepi il lupo!",
+          "difficulty": "hard",
+          "concepts": [
+            "in-bocca-al-lupo",
+            "good-luck-response"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Traditional response: 'May the wolf die!'"
+        },
+        {
+          "id": "se-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Excuse me, where is the restaurant? I'm sorry, I don't know",
+          "direction": "en-it",
+          "correctAnswer": "Scusa, dov'è il ristorante? Mi dispiace, non lo so",
+          "wordTranslations": {
+            "Excuse me": "Scusa",
+            "where": "dov'",
+            "is": "è",
+            "the": "il",
+            "restaurant": "ristorante",
+            "I'm sorry": "Mi dispiace",
+            "I don't know": "non lo so"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "scusa",
+            "dove",
+            "ristorante",
+            "mi-dispiace",
+            "non-lo-so",
+            "complete-interaction"
+          ],
+          "responseTimeTarget": 15000,
+          "explanation": "Common street interaction"
+        },
+        {
+          "id": "se-ex8",
+          "type": "translation",
+          "question": "Translate: 'A presto!'",
+          "options": [
+            "See you soon!",
+            "Good morning!",
+            "Thank you!",
+            "Welcome!"
+          ],
+          "correctAnswer": "See you soon!",
+          "difficulty": "easy",
+          "concepts": [
+            "a-presto",
+            "farewells"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "se-ex9",
+          "type": "fillInBlanks",
+          "question": "Meeting a friend's family:",
+          "promptEnglish": "Nice to meet you! How are you?",
+          "italianTemplate": "__BLANK__! __BLANK__ __BLANK__?",
+          "correctBlanks": [
+            "Piacere",
+            "Come",
+            "sta"
+          ],
+          "bankOptions": [
+            "Piacere",
+            "Come",
+            "sta",
+            "stai",
+            "Grazie",
+            "Ciao",
+            "benvenuto",
+            "complimenti"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "piacere",
+            "come-sta",
+            "formal-meeting"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Use formal 'sta' when meeting adults"
+        },
+        {
+          "id": "se-ex10",
+          "type": "multipleChoice",
+          "question": "Your friend introduces you to their mother. You say:",
+          "options": [
+            "Ciao!",
+            "Piacere, signora",
+            "Come stai?",
+            "A presto!"
+          ],
+          "correctAnswer": "Piacere, signora",
+          "difficulty": "hard",
+          "concepts": [
+            "piacere",
+            "signora",
+            "formal-introduction"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Always be formal with elders: Piacere + title"
+        }
+      ],
+      "culturalNotes": [
+        "Italians often ask 'Come stai?' even to acquaintances - always respond positively",
+        "'In bocca al lupo' (in the wolf's mouth) is the Italian 'break a leg'",
+        "Physical greetings (cheek kisses) are common even in first meetings"
+      ]
+    },
+    {
+      "id": "polite-phrases",
+      "title": "Polite Phrases",
+      "icon": "Heart",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "permesso",
+        "piacere",
+        "molto gentile",
+        "con piacere",
+        "non c'è problema",
+        "scusi",
+        "mi scusi",
+        "la ringrazio"
+      ],
+      "reviewVocabulary": [
+        "per favore",
+        "grazie",
+        "prego",
+        "buongiorno",
+        "buonasera",
+        "signore",
+        "signora",
+        "come sta",
+        "mi dispiace"
+      ],
+      "exercises": [
+        {
+          "id": "pp-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'Excuse me' to pass by someone?",
+          "options": [
+            "Scusi",
+            "Permesso",
+            "Grazie",
+            "Prego"
+          ],
+          "correctAnswer": "Permesso",
+          "difficulty": "easy",
+          "concepts": [
+            "permesso",
+            "passing-by"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Permesso = permission to pass, Scusi = to get attention"
+        },
+        {
+          "id": "pp-ex2",
+          "type": "matching",
+          "question": "Match formal polite phrases",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "ppp1",
+                "content": "With pleasure",
+                "matchId": "ppa1"
+              },
+              "answer": {
+                "id": "ppa1",
+                "content": "Con piacere",
+                "matchId": "ppp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "ppp2",
+                "content": "No problem",
+                "matchId": "ppa2"
+              },
+              "answer": {
+                "id": "ppa2",
+                "content": "Non c'è problema",
+                "matchId": "ppp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "ppp3",
+                "content": "Very kind",
+                "matchId": "ppa3"
+              },
+              "answer": {
+                "id": "ppa3",
+                "content": "Molto gentile",
+                "matchId": "ppp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "con-piacere",
+            "non-ce-problema",
+            "molto-gentile"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "pp-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good evening, sir. How are you?",
+          "direction": "en-it",
+          "correctAnswer": "Buonasera, signore. Come sta?",
+          "wordTranslations": {
+            "Good evening": "Buonasera",
+            "sir": "signore",
+            "How": "Come",
+            "are you": "sta"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "buonasera",
+            "signore",
+            "come-sta",
+            "formal-greeting"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Always use formal forms with strangers"
+        },
+        {
+          "id": "pp-ex4",
+          "type": "translation",
+          "question": "Translate: 'La ringrazio'",
+          "options": [
+            "I thank you (formal)",
+            "You're welcome",
+            "Excuse me",
+            "With pleasure"
+          ],
+          "correctAnswer": "I thank you (formal)",
+          "difficulty": "medium",
+          "concepts": [
+            "la-ringrazio",
+            "formal-thanks"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "More formal than 'grazie'"
+        },
+        {
+          "id": "pp-ex5",
+          "type": "fillInBlanks",
+          "question": "Accepting an invitation:",
+          "promptEnglish": "With pleasure! Thank you very much",
+          "italianTemplate": "__BLANK__ __BLANK__! __BLANK__ mille",
+          "correctBlanks": [
+            "Con",
+            "piacere",
+            "Grazie"
+          ],
+          "bankOptions": [
+            "Con",
+            "piacere",
+            "Grazie",
+            "Molto",
+            "Per",
+            "favore",
+            "cortese",
+            "gentile"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "con-piacere",
+            "grazie-mille",
+            "accepting-politely"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "pp-ex6",
+          "type": "multipleChoice",
+          "question": "A waiter brings your order. You say:",
+          "options": [
+            "Grazie mille, molto gentile",
+            "Ciao, grazie",
+            "Prego",
+            "Scusa"
+          ],
+          "correctAnswer": "Grazie mille, molto gentile",
+          "difficulty": "medium",
+          "concepts": [
+            "grazie-mille",
+            "molto-gentile",
+            "restaurant-politeness"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Acknowledge service with extra politeness"
+        },
+        {
+          "id": "pp-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Excuse me madam, where is the restaurant? Thank you, you're very kind",
+          "direction": "en-it",
+          "correctAnswer": "Mi scusi signora, dov'è il ristorante? Grazie, è molto gentile",
+          "wordTranslations": {
+            "Excuse me": "Mi scusi",
+            "madam": "signora",
+            "where": "dov'",
+            "is": "è",
+            "the": "il",
+            "restaurant": "ristorante",
+            "Thank you": "Grazie",
+            "you're": "è",
+            "very": "molto",
+            "kind": "gentile"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "mi-scusi",
+            "signora",
+            "dove",
+            "ristorante",
+            "molto-gentile",
+            "complete-polite-interaction"
+          ],
+          "responseTimeTarget": 15000,
+          "explanation": "Full polite interaction with a stranger"
+        },
+        {
+          "id": "pp-ex8",
+          "type": "translation",
+          "question": "Translate: 'Non c'è problema'",
+          "options": [
+            "No problem",
+            "No thank you",
+            "Not possible",
+            "No way"
+          ],
+          "correctAnswer": "No problem",
+          "difficulty": "easy",
+          "concepts": [
+            "non-ce-problema",
+            "polite-responses"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "pp-ex9",
+          "type": "fillInBlanks",
+          "question": "Declining politely:",
+          "promptEnglish": "Thank you, but no thank you",
+          "italianTemplate": "Grazie, ma __BLANK__ __BLANK__",
+          "correctBlanks": [
+            "no",
+            "grazie"
+          ],
+          "bankOptions": [
+            "no",
+            "grazie",
+            "non",
+            "per",
+            "favore",
+            "prego",
+            "cortese",
+            "gentile"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "no-grazie",
+            "polite-refusal"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Polite way to decline offers"
+        },
+        {
+          "id": "pp-ex10",
+          "type": "multipleChoice",
+          "question": "Someone holds the door for you. What's the most polite response?",
+          "options": [
+            "Grazie",
+            "Grazie mille, molto gentile",
+            "Ciao",
+            "Prego"
+          ],
+          "correctAnswer": "Grazie mille, molto gentile",
+          "difficulty": "hard",
+          "concepts": [
+            "grazie-mille",
+            "molto-gentile",
+            "acknowledging-kindness"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Italians appreciate acknowledging kind gestures"
+        }
+      ],
+      "culturalNotes": [
+        "Italians value politeness - always err on the side of being too formal",
+        "Use 'Lei' (formal you) with strangers, elderly, and in professional settings",
+        "Adding 'molto gentile' after 'grazie' shows extra appreciation"
+      ]
+    }
+  ]
+}

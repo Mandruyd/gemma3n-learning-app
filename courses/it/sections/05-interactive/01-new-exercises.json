@@ -1,0 +1,301 @@
+{
+  "chapterId": "01-new-exercises",
+  "chapterMetadata": {
+    "id": "01-new-exercises",
+    "title": "01 New Exercises",
+    "description": "Chapter 01-new-exercises",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "new-exercise-showcase",
+      "title": "Interactive Learning Showcase",
+      "icon": "Sparkles",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 2,
+      "difficulty": "A1",
+      "vocabulary": [
+        "imparare",
+        "studiare",
+        "capire",
+        "parlare",
+        "scrivere",
+        "leggere",
+        "ascoltare",
+        "ripetere"
+      ],
+      "reviewVocabulary": [
+        "ciao",
+        "grazie",
+        "famiglia",
+        "cibo",
+        "buono",
+        "grande",
+        "oggi",
+        "domani",
+        "io",
+        "tu",
+        "essere",
+        "avere"
+      ],
+      "exercises": [
+        {
+          "id": "nes-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'to learn' in Italian?",
+          "options": [
+            "Mangiare",
+            "Imparare",
+            "Dormire",
+            "Correre"
+          ],
+          "correctAnswer": "Imparare",
+          "difficulty": "easy",
+          "concepts": [
+            "imparare",
+            "verbs"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Imparare = to learn. You're doing it right now!"
+        },
+        {
+          "id": "nes-ex2",
+          "type": "sentenceScramble",
+          "question": "Arrange these words correctly:",
+          "scrambledWords": [
+            "italiano",
+            "Io",
+            "studio",
+            "l'"
+          ],
+          "correctSentence": "Io studio l'italiano",
+          "hint": "Subject + verb + object",
+          "difficulty": "easy",
+          "concepts": [
+            "io",
+            "studiare",
+            "word-order"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "nes-ex3",
+          "type": "errorCorrection",
+          "question": "Find and correct the error:",
+          "incorrectSentence": "La pizza è buono",
+          "correctSentence": "La pizza è buona",
+          "errorType": "Gender Agreement",
+          "hints": [
+            "Pizza is feminine",
+            "The adjective must agree"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "gender-agreement",
+            "buono"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "nes-ex4",
+          "type": "verbConjugation",
+          "question": "Conjugate 'parlare' (to speak):",
+          "verb": "parlare",
+          "tense": "present",
+          "person": "1st person singular",
+          "correctAnswer": "parlo",
+          "options": [
+            "parlo",
+            "parli",
+            "parla",
+            "parliamo"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "parlare",
+            "conjugation"
+          ],
+          "responseTimeTarget": 6000
+        },
+        {
+          "id": "nes-ex5",
+          "type": "contextClues",
+          "question": "What does 'ripetere' mean in this context?",
+          "passage": "Per imparare bene l'italiano, devi ripetere le parole molte volte. Ripetere aiuta la memoria.",
+          "unknownWord": "ripetere",
+          "options": [
+            "To write",
+            "To repeat",
+            "To forget",
+            "To translate"
+          ],
+          "correctAnswer": "To repeat",
+          "contextHints": [
+            "It helps memory",
+            "You do it many times",
+            "It helps learn Italian well"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "ripetere",
+            "context-understanding"
+          ],
+          "responseTimeTarget": 15000
+        },
+        {
+          "id": "nes-ex6",
+          "type": "timedWordAssociation",
+          "question": "Think of words related to learning Italian:",
+          "triggerWord": "studiare",
+          "timeLimit": 30,
+          "expectedAssociations": [
+            "libro",
+            "scuola",
+            "lezione",
+            "professore",
+            "studente",
+            "imparare",
+            "scrivere",
+            "leggere",
+            "esercizio",
+            "compiti",
+            "classe",
+            "italiano"
+          ],
+          "category": "education",
+          "minAssociations": 3,
+          "difficulty": "medium",
+          "concepts": [
+            "studiare",
+            "vocabulary-association"
+          ]
+        },
+        {
+          "id": "nes-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Today I speak Italian with my family",
+          "direction": "en-it",
+          "correctAnswer": "Oggi parlo italiano con la mia famiglia",
+          "wordTranslations": {
+            "Today": "Oggi",
+            "I speak": "parlo",
+            "Italian": "italiano",
+            "with": "con",
+            "my": "la mia",
+            "family": "famiglia"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "oggi",
+            "parlare",
+            "famiglia",
+            "complete-sentence"
+          ],
+          "responseTimeTarget": 15000,
+          "explanation": "Combining time, action, and family vocabulary"
+        },
+        {
+          "id": "nes-ex8",
+          "type": "culturalQuiz",
+          "question": "How do Italians typically learn languages?",
+          "category": "education",
+          "options": [
+            "Only from textbooks",
+            "Through conversation and immersion",
+            "By memorizing grammar rules",
+            "In silence without speaking"
+          ],
+          "correctAnswer": "Through conversation and immersion",
+          "explanation": "Italians value speaking and real-life practice. Don't be afraid to make mistakes - Italians appreciate when foreigners try to speak their language!"
+        },
+        {
+          "id": "nes-ex9",
+          "type": "fillInBlanks",
+          "question": "Complete the learning goal:",
+          "promptEnglish": "I want to understand and speak well",
+          "italianTemplate": "Voglio __BLANK__ e __BLANK__ bene",
+          "correctBlanks": [
+            "capire",
+            "parlare"
+          ],
+          "bankOptions": [
+            "capire",
+            "parlare",
+            "mangiare",
+            "dormire",
+            "correre",
+            "scrivere",
+            "altro",
+            "stesso"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "capire",
+            "parlare",
+            "learning-goals"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "nes-ex10",
+          "type": "matching",
+          "question": "Match learning activities:",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "nesp1",
+                "content": "Leggere",
+                "matchId": "nesa1"
+              },
+              "answer": {
+                "id": "nesa1",
+                "content": "To read",
+                "matchId": "nesp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "nesp2",
+                "content": "Scrivere",
+                "matchId": "nesa2"
+              },
+              "answer": {
+                "id": "nesa2",
+                "content": "To write",
+                "matchId": "nesp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "nesp3",
+                "content": "Ascoltare",
+                "matchId": "nesa3"
+              },
+              "answer": {
+                "id": "nesa3",
+                "content": "To listen",
+                "matchId": "nesp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "leggere",
+            "scrivere",
+            "ascoltare"
+          ],
+          "responseTimeTarget": 10000
+        }
+      ],
+      "culturalNotes": [
+        "Italians are patient with language learners - don't be shy to practice!",
+        "Making mistakes is part of learning - Italians will appreciate your effort",
+        "Practice with hand gestures - they're an important part of Italian communication"
+      ]
+    }
+  ]
+}

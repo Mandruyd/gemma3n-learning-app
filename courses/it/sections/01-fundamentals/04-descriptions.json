@@ -1,0 +1,593 @@
+{
+  "chapterId": "04-descriptions",
+  "chapterMetadata": {
+    "id": "04-descriptions",
+    "title": "04 Descriptions",
+    "description": "Chapter 04-descriptions",
+    "order": 4,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 2
+  },
+  "lessons": [
+    {
+      "id": "basic-descriptions",
+      "title": "Basic Descriptions",
+      "icon": "Eye",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "grande",
+        "piccolo",
+        "bello",
+        "brutto",
+        "nuovo",
+        "vecchio",
+        "alto",
+        "basso"
+      ],
+      "reviewVocabulary": [
+        "rosso",
+        "blu",
+        "verde",
+        "uno",
+        "due",
+        "tre",
+        "ciao",
+        "grazie"
+      ],
+      "exercises": [
+        {
+          "id": "bd-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'big' in Italian?",
+          "options": [
+            "Piccolo",
+            "Grande",
+            "Alto",
+            "Basso"
+          ],
+          "correctAnswer": "Grande",
+          "difficulty": "easy",
+          "concepts": [
+            "grande",
+            "size-adjectives"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Grande = big/large. Piccolo = small"
+        },
+        {
+          "id": "bd-ex2",
+          "type": "matching",
+          "question": "Match the opposites",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "bdp1",
+                "content": "Grande",
+                "matchId": "bda1"
+              },
+              "answer": {
+                "id": "bda1",
+                "content": "Piccolo",
+                "matchId": "bdp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "bdp2",
+                "content": "Nuovo",
+                "matchId": "bda2"
+              },
+              "answer": {
+                "id": "bda2",
+                "content": "Vecchio",
+                "matchId": "bdp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "bdp3",
+                "content": "Alto",
+                "matchId": "bda3"
+              },
+              "answer": {
+                "id": "bda3",
+                "content": "Basso",
+                "matchId": "bdp3"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "grande-piccolo",
+            "nuovo-vecchio",
+            "alto-basso",
+            "opposites"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "bd-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two small red cars",
+          "direction": "en-it",
+          "correctAnswer": "Due macchine rosse piccole",
+          "wordTranslations": {
+            "Two": "Due",
+            "small": "piccole",
+            "red": "rosse",
+            "cars": "macchine"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "due",
+            "piccolo",
+            "rosso",
+            "word-order"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Numbers + noun + color + size (Italian word order)"
+        },
+        {
+          "id": "bd-ex4",
+          "type": "translation",
+          "question": "Translate: 'Bello'",
+          "options": [
+            "Ugly",
+            "Beautiful",
+            "New",
+            "Old"
+          ],
+          "correctAnswer": "Beautiful",
+          "difficulty": "easy",
+          "concepts": [
+            "bello",
+            "adjectives"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "bd-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the description:",
+          "promptEnglish": "A big green house",
+          "italianTemplate": "Una casa __BLANK__ __BLANK__",
+          "correctBlanks": [
+            "verde",
+            "grande"
+          ],
+          "bankOptions": [
+            "verde",
+            "grande",
+            "piccola",
+            "rossa",
+            "blu",
+            "nuova",
+            "alto",
+            "basso"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "verde",
+            "grande",
+            "adjective-order"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Color before size in Italian: casa verde grande"
+        },
+        {
+          "id": "bd-ex6",
+          "type": "multipleChoice",
+          "question": "How do you say 'Three new tables'?",
+          "options": [
+            "Tre tavoli nuovi",
+            "Nuovi tre tavoli",
+            "Tavoli tre nuovi",
+            "Tre nuovi tavoli"
+          ],
+          "correctAnswer": "Tre tavoli nuovi",
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "nuovo",
+            "word-order"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Number + noun + adjective"
+        },
+        {
+          "id": "bd-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! The coffee is hot",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! Il caffè è caldo",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "The": "Il",
+            "coffee": "caffè",
+            "is": "è",
+            "hot": "caldo"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "buongiorno",
+            "caffè",
+            "caldo",
+            "complete-sentence"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining greetings with descriptions"
+        },
+        {
+          "id": "bd-ex8",
+          "type": "translation",
+          "question": "Translate: 'Vecchio'",
+          "options": [
+            "New",
+            "Old",
+            "Young",
+            "Ancient"
+          ],
+          "correctAnswer": "Old",
+          "difficulty": "easy",
+          "concepts": [
+            "vecchio",
+            "adjectives"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "bd-ex9",
+          "type": "fillInBlanks",
+          "question": "Describe the person:",
+          "promptEnglish": "Tall and beautiful",
+          "italianTemplate": "__BLANK__ e __BLANK__",
+          "correctBlanks": [
+            "Alto",
+            "bello"
+          ],
+          "bankOptions": [
+            "Alto",
+            "bello",
+            "basso",
+            "brutto",
+            "grande",
+            "piccolo",
+            "alto",
+            "largo"
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "alto",
+            "bello",
+            "person-description"
+          ],
+          "responseTimeTarget": 6000
+        },
+        {
+          "id": "bd-ex10",
+          "type": "multipleChoice",
+          "question": "How would you say 'Thank you! One small pizza, please'?",
+          "options": [
+            "Grazie! Una pizza piccola, per favore",
+            "Grazie! Una piccola pizza, per favore",
+            "Per favore! Una pizza piccola, grazie",
+            "Una pizza piccola, grazie per favore!"
+          ],
+          "correctAnswer": "Grazie! Una pizza piccola, per favore",
+          "difficulty": "hard",
+          "concepts": [
+            "grazie",
+            "una",
+            "piccolo",
+            "per-favore",
+            "ordering"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Combining politeness, numbers, and descriptions"
+        }
+      ],
+      "culturalNotes": [
+        "Italians often use hand gestures to emphasize size descriptions",
+        "Adjectives must agree in gender and number with the noun",
+        "'Bello' changes form before nouns: bel, bell', bello, bella"
+      ]
+    },
+    {
+      "id": "essential-adjectives",
+      "title": "Essential Adjectives",
+      "icon": "Palette",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "buono",
+        "cattivo",
+        "caldo",
+        "freddo",
+        "facile",
+        "difficile",
+        "veloce",
+        "lento"
+      ],
+      "reviewVocabulary": [
+        "grande",
+        "piccolo",
+        "bello",
+        "rosso",
+        "verde",
+        "uno",
+        "due",
+        "tre",
+        "grazie",
+        "per favore"
+      ],
+      "exercises": [
+        {
+          "id": "ea-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'good' in Italian?",
+          "options": [
+            "Cattivo",
+            "Buono",
+            "Bello",
+            "Grande"
+          ],
+          "correctAnswer": "Buono",
+          "difficulty": "easy",
+          "concepts": [
+            "buono",
+            "quality-adjectives"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Buono = good (for quality/taste). Bello = beautiful (for appearance)"
+        },
+        {
+          "id": "ea-ex2",
+          "type": "matching",
+          "question": "Match the opposites",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "eap1",
+                "content": "Buono",
+                "matchId": "eaa1"
+              },
+              "answer": {
+                "id": "eaa1",
+                "content": "Cattivo",
+                "matchId": "eap1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "eap2",
+                "content": "Caldo",
+                "matchId": "eaa2"
+              },
+              "answer": {
+                "id": "eaa2",
+                "content": "Freddo",
+                "matchId": "eap2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "eap3",
+                "content": "Facile",
+                "matchId": "eaa3"
+              },
+              "answer": {
+                "id": "eaa3",
+                "content": "Difficile",
+                "matchId": "eap3"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "buono-cattivo",
+            "caldo-freddo",
+            "facile-difficile",
+            "opposites"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "ea-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two hot coffees, please",
+          "direction": "en-it",
+          "correctAnswer": "Due caffè caldi, per favore",
+          "wordTranslations": {
+            "Two": "Due",
+            "hot": "caldi",
+            "coffees": "caffè",
+            "please": "per favore"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "due",
+            "caldo",
+            "per-favore",
+            "ordering-review"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Adjectives agree with plural nouns: caffè caldi"
+        },
+        {
+          "id": "ea-ex4",
+          "type": "translation",
+          "question": "Translate: 'Freddo'",
+          "options": [
+            "Hot",
+            "Cold",
+            "Good",
+            "Bad"
+          ],
+          "correctAnswer": "Cold",
+          "difficulty": "easy",
+          "concepts": [
+            "freddo",
+            "temperature"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "ea-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the description:",
+          "promptEnglish": "The pizza is good and hot",
+          "italianTemplate": "La pizza è __BLANK__ e __BLANK__",
+          "correctBlanks": [
+            "buona",
+            "calda"
+          ],
+          "bankOptions": [
+            "buona",
+            "calda",
+            "cattiva",
+            "fredda",
+            "grande",
+            "piccola",
+            "altro",
+            "stesso"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "buono",
+            "caldo",
+            "feminine-agreement"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Feminine endings: buona, calda (for 'la pizza')"
+        },
+        {
+          "id": "ea-ex6",
+          "type": "multipleChoice",
+          "question": "How do you say 'Three easy exercises'?",
+          "options": [
+            "Tre esercizi facili",
+            "Tre facili esercizi",
+            "Esercizi tre facili",
+            "Facili tre esercizi"
+          ],
+          "correctAnswer": "Tre esercizi facili",
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "facile",
+            "word-order"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Number + noun + adjective"
+        },
+        {
+          "id": "ea-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! The green tea is cold",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! Il tè verde è freddo",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "The": "Il",
+            "green": "verde",
+            "tea": "tè",
+            "is": "è",
+            "cold": "freddo"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "buongiorno",
+            "verde",
+            "freddo",
+            "complete-review"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining greetings, colors, and temperature"
+        },
+        {
+          "id": "ea-ex8",
+          "type": "translation",
+          "question": "Translate: 'Veloce'",
+          "options": [
+            "Slow",
+            "Fast",
+            "Easy",
+            "Difficult"
+          ],
+          "correctAnswer": "Fast",
+          "difficulty": "easy",
+          "concepts": [
+            "veloce",
+            "speed-adjectives"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "ea-ex9",
+          "type": "fillInBlanks",
+          "question": "Describe the car:",
+          "promptEnglish": "A fast red car",
+          "italianTemplate": "Una macchina __BLANK__ __BLANK__",
+          "correctBlanks": [
+            "rossa",
+            "veloce"
+          ],
+          "bankOptions": [
+            "rossa",
+            "veloce",
+            "lenta",
+            "verde",
+            "grande",
+            "piccola",
+            "altro",
+            "stesso"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "rosso",
+            "veloce",
+            "adjective-combination"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Color before other qualities: macchina rossa veloce"
+        },
+        {
+          "id": "ea-ex10",
+          "type": "multipleChoice",
+          "question": "How would you say 'Thank you! One small cold beer, please'?",
+          "options": [
+            "Grazie! Una birra piccola fredda, per favore",
+            "Grazie! Una piccola birra fredda, per favore",
+            "Grazie! Una fredda birra piccola, per favore",
+            "Grazie! Una birra fredda piccola, per favore"
+          ],
+          "correctAnswer": "Grazie! Una birra piccola fredda, per favore",
+          "difficulty": "hard",
+          "concepts": [
+            "grazie",
+            "una",
+            "piccolo",
+            "freddo",
+            "per-favore",
+            "complex-ordering"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Size before temperature: birra piccola fredda"
+        }
+      ],
+      "culturalNotes": [
+        "Italians prefer their coffee hot (caldo) and drink it quickly",
+        "When describing food, 'buono' is the highest compliment",
+        "Speed (veloce/lento) is important in Italian culture - life moves at different paces in different regions"
+      ]
+    }
+  ]
+}

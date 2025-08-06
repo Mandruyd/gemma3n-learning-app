@@ -1,0 +1,68 @@
+{
+  "id": "01-fundamentals",
+  "title": "Fundamentals",
+  "description": "Basic Spanish vocabulary and essential phrases",
+  "order": 1,
+  "chapters": [
+    {
+      "id": "01-greetings",
+      "title": "Greetings & Introductions",
+      "description": "Learn basic Spanish greetings and how to introduce yourself",
+      "order": 1,
+      "difficulty": "beginner",
+      "estimatedTime": 30,
+      "lessons": ["greetings-essentials"]
+    },
+    {
+      "id": "02-numbers",
+      "title": "Numbers & Counting",
+      "description": "Master Spanish numbers from 1 to 20",
+      "order": 2,
+      "difficulty": "beginner",
+      "estimatedTime": 25,
+      "lessons": ["numbers-1-20"]
+    },
+    {
+      "id": "03-colors",
+      "title": "Colors & Descriptions",
+      "description": "Learn colors and basic descriptions in Spanish",
+      "order": 3,
+      "difficulty": "beginner",
+      "estimatedTime": 20,
+      "lessons": ["colors-shapes"]
+    },
+    {
+      "id": "04-family",
+      "title": "Family & Relationships",
+      "description": "Vocabulary for family members and relationships",
+      "order": 4,
+      "difficulty": "beginner",
+      "estimatedTime": 25,
+      "lessons": ["family-members"]
+    },
+    {
+      "id": "05-food",
+      "title": "Food & Drinks",
+      "description": "Essential food vocabulary and dining expressions",
+      "order": 5,
+      "difficulty": "beginner",
+      "estimatedTime": 30,
+      "lessons": ["food-basics"]
+    }
+  ],
+  "totalLessons": 5,
+  "estimatedTime": 130,
+  "prerequisites": [],
+  "learningObjectives": [
+    "Greet people and introduce yourself in Spanish",
+    "Count from 1 to 20 and use numbers in context",
+    "Describe colors and basic shapes",
+    "Talk about family members and relationships",
+    "Order food and discuss meals"
+  ],
+  "culturalNotes": [
+    "Spanish greetings vary by region and time of day",
+    "Family is very important in Spanish-speaking cultures",
+    "Meal times and food culture in Spain and Latin America"
+  ]
+}

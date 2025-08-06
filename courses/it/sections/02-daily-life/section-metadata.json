@@ -1,0 +1,19 @@
+{
+  "id": "02-daily-life",
+  "title": "Daily Life",
+  "description": "Vocabulary and phrases for everyday situations",
+  "order": 2,
+  "difficulty": "beginner",
+  "estimatedHours": 25,
+  "prerequisites": ["01-fundamentals"],
+  "tooltipSentences": [
+    { "english": "My family", "italian": "La mia famiglia" },
+    { "english": "I would like a coffee", "italian": "Vorrei un caffè" },
+    { "english": "The restaurant is open", "italian": "Il ristorante è aperto" },
+    { "english": "What time is it?", "italian": "Che ore sono?" },
+    { "english": "It's sunny today", "italian": "C'è il sole oggi" },
+    { "english": "I'm hungry", "italian": "Ho fame" },
+    { "english": "The food is delicious", "italian": "Il cibo è delizioso" },
+    { "english": "See you tomorrow", "italian": "Ci vediamo domani" }
+  ]
+}

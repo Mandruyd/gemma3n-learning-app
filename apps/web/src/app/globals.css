@@ -1,0 +1,482 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* ElevenLabs-inspired accent colors */
+  --color-accent-teal: var(--accent-teal);
+  --color-accent-green: var(--accent-green);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0 0 0);
+  --primary: oklch(0 0 0);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.975 0 0);
+  --secondary-foreground: oklch(0 0 0);
+  --muted: oklch(0.975 0 0);
+  --muted-foreground: oklch(0.4 0 0);
+  --accent: oklch(0.975 0 0);
+  --accent-foreground: oklch(0 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.9 0 0);
+  --input: oklch(0.9 0 0);
+  --ring: oklch(0 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0 0 0);
+  --sidebar-primary: oklch(0 0 0);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.975 0 0);
+  --sidebar-accent-foreground: oklch(0 0 0);
+  --sidebar-border: oklch(0.9 0 0);
+  --sidebar-ring: oklch(0 0 0);
+  
+  /* ElevenLabs-inspired accent colors */
+  --accent-teal: oklch(0.89 0.13 166.86);
+  --accent-green: oklch(0.635 0.128 155.1);
+}
+
+.dark {
+  --background: oklch(0.05 0 0);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.1 0 0);
+  --card-foreground: oklch(1 0 0);
+  --popover: oklch(0.1 0 0);
+  --popover-foreground: oklch(1 0 0);
+  --primary: oklch(1 0 0);
+  --primary-foreground: oklch(0.05 0 0);
+  --secondary: oklch(0.15 0 0);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.15 0 0);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.15 0 0);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(1 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.1 0 0);
+  --sidebar-foreground: oklch(1 0 0);
+  --sidebar-primary: oklch(0.89 0.13 166.86);
+  --sidebar-primary-foreground: oklch(0.05 0 0);
+  --sidebar-accent: oklch(0.15 0 0);
+  --sidebar-accent-foreground: oklch(1 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(1 0 0);
+  
+  /* ElevenLabs-inspired accent colors */
+  --accent-teal: oklch(0.89 0.13 166.86);
+  --accent-green: oklch(0.635 0.128 155.1);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  
+  /* Global cursor styles for interactive elements */
+  button:not(:disabled),
+  a:not([aria-disabled="true"]),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="link"]:not([aria-disabled="true"]),
+  [role="menuitem"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [onclick]:not(:disabled),
+  label:has(input[type="checkbox"]),
+  label:has(input[type="radio"]),
+  input[type="checkbox"],
+  input[type="radio"],
+  select:not(:disabled),
+  summary,
+  a > span[data-slot="badge"],
+  a > div[data-slot="badge"],
+  [data-radix-collection-item],
+  [role="switch"] {
+    @apply cursor-pointer;
+  }
+  
+  /* Disabled state cursors */
+  button:disabled,
+  [aria-disabled="true"],
+  input:disabled,
+  select:disabled,
+  textarea:disabled,
+  .opacity-50[disabled],
+  .pointer-events-none {
+    @apply cursor-not-allowed;
+  }
+  
+  /* Text input cursors */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="url"],
+  input[type="number"],
+  textarea {
+    @apply cursor-text;
+  }
+  
+  /* Loading state cursor */
+  .cursor-wait,
+  [data-loading="true"] {
+    @apply cursor-wait;
+  }
+  
+  /* Draggable elements */
+  [draggable="true"] {
+    @apply cursor-move;
+  }
+  
+  /* Help cursor for tooltips */
+  [data-tooltip],
+  abbr[title] {
+    @apply cursor-help;
+  }
+  
+  /* Global scrollbar styles */
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(0.89 0.13 166.86 / 0.3) transparent;
+  }
+  
+  /* Webkit browsers (Chrome, Safari, Edge) */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: oklch(0 0 0 / 0.02);
+    border-radius: 6px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.89 0.13 166.86 / 0.3);
+    border-radius: 6px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    transition: background 0.2s ease;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.89 0.13 166.86 / 0.5);
+  }
+  
+  ::-webkit-scrollbar-thumb:active {
+    background: oklch(0.89 0.13 166.86 / 0.7);
+  }
+  
+  /* Dark mode global scrollbar */
+  .dark ::-webkit-scrollbar-track {
+    background: oklch(1 0 0 / 0.05);
+  }
+  
+  .dark ::-webkit-scrollbar-thumb {
+    background: oklch(0.89 0.13 166.86 / 0.2);
+  }
+  
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.89 0.13 166.86 / 0.4);
+  }
+  
+  .dark ::-webkit-scrollbar-thumb:active {
+    background: oklch(0.89 0.13 166.86 / 0.6);
+  }
+  
+  /* Firefox dark mode */
+  .dark {
+    scrollbar-color: oklch(0.89 0.13 166.86 / 0.2) transparent;
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+  20%, 40%, 60%, 80% { transform: translateX(2px); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* ElevenLabs-inspired custom styles */
+.el-card-hover {
+  @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+}
+
+.el-button-primary {
+  @apply bg-primary text-primary-foreground rounded-full px-6 py-3 font-semibold text-sm uppercase tracking-wider transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+}
+
+.el-button-outline {
+  @apply border border-border text-foreground rounded-full px-6 py-3 font-semibold text-sm uppercase tracking-wider transition-all duration-200 hover:bg-secondary;
+}
+
+.el-tag-teal {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-accent-teal text-black;
+}
+
+.el-tag-green {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-accent-green text-white;
+}
+
+.el-gradient-wave {
+  background: linear-gradient(135deg, #5b86e5 0%, #36d1dc 100%);
+  opacity: 0.1;
+}
+
+.el-price-display {
+  @apply text-5xl font-bold tracking-tight;
+}
+
+.el-most-popular {
+  @apply relative;
+}
+
+.el-most-popular::before {
+  content: '';
+  @apply absolute inset-0 bg-primary rounded-xl -z-10;
+  transform: scale(1.02);
+}
+
+/* Wave animation */
+@keyframes wave {
+  0% {
+    transform: translateX(-100%) skewX(-10deg);
+  }
+  100% {
+    transform: translateX(200%) skewX(-10deg);
+  }
+}
+
+.el-wave-animation {
+  @apply absolute inset-0 overflow-hidden;
+}
+
+.el-wave-animation::before {
+  content: '';
+  @apply absolute w-[200%] h-full bg-gradient-to-r from-transparent via-accent-teal/20 to-transparent;
+  animation: wave 8s linear infinite;
+}
+
+/* Blob animation for auth page */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Custom Scrollbar Styles */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-teal) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: oklch(0.89 0.13 166.86 / 0.3);
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.89 0.13 166.86 / 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:active {
+  background: oklch(0.89 0.13 166.86 / 0.7);
+}
+
+/* Dark mode scrollbar adjustments */
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: oklch(0.89 0.13 166.86 / 0.2);
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.89 0.13 166.86 / 0.4);
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb:active {
+  background: oklch(0.89 0.13 166.86 / 0.6);
+}
+
+/* Minimal scrollbar variant for subtle areas */
+.minimal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(0 0 0 / 0.1) transparent;
+}
+
+.minimal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-thumb {
+  background: oklch(0 0 0 / 0.1);
+  border-radius: 3px;
+  transition: background 0.2s ease;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: oklch(0 0 0 / 0.2);
+}
+
+.dark .minimal-scrollbar::-webkit-scrollbar-thumb {
+  background: oklch(1 0 0 / 0.1);
+}
+
+.dark .minimal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: oklch(1 0 0 / 0.2);
+}
+
+/* Hide scrollbar until hover for cleaner look */
+.scrollbar-hide-idle::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+.scrollbar-hide-idle:hover::-webkit-scrollbar-thumb {
+  background: oklch(0.89 0.13 166.86 / 0.3);
+}
+
+.dark .scrollbar-hide-idle:hover::-webkit-scrollbar-thumb {
+  background: oklch(0.89 0.13 166.86 / 0.2);
+}
+
+/* Fitts's Law - Accessibility improvements for interactive elements */
+/* Ensure minimum spacing between interactive elements */
+.interactive-group > * + * {
+  @apply mt-2; /* 8px minimum spacing */
+}
+
+.interactive-group-horizontal > * + * {
+  @apply ml-2; /* 8px minimum spacing horizontally */
+}
+
+/* Mobile-first touch targets - ensure 44px minimum */
+.touch-target {
+  @apply min-h-[44px] min-w-[44px] p-2;
+}
+
+/* Button group with proper spacing */
+.button-group {
+  @apply flex flex-wrap gap-2;
+}
+
+.button-group-vertical {
+  @apply flex flex-col gap-2;
+}
+
+/* Large touch targets for primary actions on mobile */
+.touch-target-primary {
+  @apply min-h-[48px] min-w-[120px] sm:min-h-[44px] sm:min-w-[100px];
+}
+
+/* Icon buttons with adequate touch area */
+.icon-button-touch {
+  @apply min-h-[44px] min-w-[44px] p-2 flex items-center justify-center;
+}
+
+/* Ensures adequate spacing in navigation and menu areas */
+.nav-item-touch {
+  @apply min-h-[44px] py-2 px-4 flex items-center;
+}
+
+/* Helper class for thumb-friendly positioning on mobile */
+.thumb-zone {
+  @apply mb-16 sm:mb-4; /* Extra bottom margin on mobile for thumb reach */
+}

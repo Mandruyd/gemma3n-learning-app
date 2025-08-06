@@ -1,0 +1,246 @@
+{
+  "chapterId": "05-time",
+  "chapterMetadata": {
+    "id": "05-time",
+    "title": "Days of the Week",
+    "description": "Learn the days of the week and basic time expressions in Romanian",
+    "order": 5,
+    "difficulty": "beginner",
+    "estimatedHours": 3,
+    "prerequisites": ["01-greetings", "02-numbers"],
+    "learningObjectives": [
+      "Name all days of the week",
+      "Talk about when things happen",
+      "Use basic time expressions",
+      "Understand weekly schedules"
+    ],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "vocabulary": [
+      "zi", "săptămână", "luni", "marți", "miercuri",
+      "joi", "vineri", "sâmbătă", "duminică",
+      "azi", "mâine", "ieri", "astăzi"
+    ],
+    "grammar": [
+      "Days of the week usage",
+      "Time expressions with prepositions"
+    ],
+    "culturalNotes": [
+      "Romanian work week structure",
+      "Weekend activities in Romania",
+      "Religious significance of Sunday"
+    ],
+    "skills": [
+      "vocabulary",
+      "time-management",
+      "scheduling"
+    ],
+    "tags": [
+      "time",
+      "days",
+      "calendar",
+      "beginner"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 5
+    }
+  },
+  "lessons": [
+    {
+      "id": "days-of-week",
+      "title": "Days of the Week",
+      "description": "Master the days of the week in Romanian",
+      "icon": "Calendar",
+      "xpReward": 16,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "zi", "săptămână", "luni", "marți", "miercuri",
+        "joi", "vineri", "sâmbătă", "duminică",
+        "azi", "mâine", "ieri", "astăzi"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "zi",
+          "translation": "day",
+          "pronunciation": "zee",
+          "category": "time",
+          "example": "O zi frumoasă!"
+        },
+        {
+          "word": "săptămână",
+          "translation": "week",
+          "pronunciation": "suhp-tuh-MUH-nuh",
+          "category": "time",
+          "example": "O săptămână are șapte zile."
+        },
+        {
+          "word": "luni",
+          "translation": "Monday",
+          "pronunciation": "LOON-ee",
+          "category": "weekday",
+          "example": "Luni începe săptămâna."
+        },
+        {
+          "word": "marți",
+          "translation": "Tuesday",
+          "pronunciation": "MARTS",
+          "category": "weekday",
+          "example": "Marți am curs de română."
+        },
+        {
+          "word": "miercuri",
+          "translation": "Wednesday",
+          "pronunciation": "mee-EHR-koor-ee",
+          "category": "weekday",
+          "example": "Miercuri este mijlocul săptămânii."
+        },
+        {
+          "word": "joi",
+          "translation": "Thursday",
+          "pronunciation": "zhoy",
+          "category": "weekday",
+          "example": "Joi mergem la piață."
+        },
+        {
+          "word": "vineri",
+          "translation": "Friday",
+          "pronunciation": "VEE-nehr-ee",
+          "category": "weekday",
+          "example": "Vineri se termină săptămâna de lucru."
+        },
+        {
+          "word": "sâmbătă",
+          "translation": "Saturday",
+          "pronunciation": "suhm-BUH-tuh",
+          "category": "weekend",
+          "example": "Sâmbătă este weekend."
+        },
+        {
+          "word": "duminică",
+          "translation": "Sunday",
+          "pronunciation": "doo-MEE-nee-kuh",
+          "category": "weekend",
+          "example": "Duminică ne odihnim."
+        },
+        {
+          "word": "azi",
+          "translation": "today",
+          "pronunciation": "AH-zee",
+          "category": "time",
+          "example": "Azi este o zi frumoasă."
+        },
+        {
+          "word": "mâine",
+          "translation": "tomorrow",
+          "pronunciation": "MUH-ee-neh",
+          "category": "time",
+          "example": "Mâine este vineri."
+        },
+        {
+          "word": "ieri",
+          "translation": "yesterday",
+          "pronunciation": "YEHR-ee",
+          "category": "time",
+          "example": "Ieri a plouat."
+        }
+      ],
+      "reviewVocabulary": ["șapte", "Bună ziua", "familie"],
+      "exercises": [
+        {
+          "id": "first-day",
+          "type": "multipleChoice",
+          "question": "What is the first day of the week in Romanian?",
+          "options": ["luni", "marți", "duminică", "sâmbătă"],
+          "correctAnswer": "luni",
+          "explanation": "'Luni' (Monday) is the first day of the week in Romania.",
+          "points": 10
+        },
+        {
+          "id": "translate-friday",
+          "type": "translation",
+          "question": "Translate to Romanian: 'Friday'",
+          "options": ["vineri", "joi", "luni", "marți", "miercuri", "sâmbătă"],
+          "correctAnswer": ["vineri"],
+          "explanation": "'Vineri' means Friday in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "week-sentence",
+          "type": "fillInBlanks",
+          "promptEnglish": "A week has seven days",
+          "template": "O __BLANK__ are șapte zile",
+          "correctBlanks": ["săptămână"],
+          "bankOptions": ["săptămână", "zi", "luni", "duminică"],
+          "explanation": "'O săptămână are șapte zile' means 'A week has seven days'.",
+          "points": 15
+        },
+        {
+          "id": "weekend-days",
+          "type": "multipleChoice",
+          "question": "Which pair represents the weekend days?",
+          "options": [
+            "luni și marți",
+            "joi și vineri",
+            "sâmbătă și duminică",
+            "miercuri și joi"
+          ],
+          "correctAnswer": "sâmbătă și duminică",
+          "explanation": "'Sâmbătă' (Saturday) and 'duminică' (Sunday) are the weekend days.",
+          "points": 10
+        },
+        {
+          "id": "translate-today",
+          "type": "translation",
+          "question": "How do you say 'today' in Romanian?",
+          "options": ["azi", "astăzi", "mâine", "ieri", "acum", "atunci"],
+          "correctAnswer": ["azi", "astăzi"],
+          "explanation": "Both 'azi' and 'astăzi' mean 'today' in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "wednesday-meaning",
+          "type": "multipleChoice",
+          "question": "What does 'miercuri' mean?",
+          "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "correctAnswer": "Wednesday",
+          "explanation": "'Miercuri' means Wednesday in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "tomorrow-friday",
+          "type": "fillInBlanks",
+          "promptEnglish": "Tomorrow is Friday",
+          "template": "__BLANK__ este vineri",
+          "correctBlanks": ["Mâine"],
+          "bankOptions": ["Mâine", "Azi", "Ieri", "Luni"],
+          "explanation": "'Mâine este vineri' means 'Tomorrow is Friday'.",
+          "points": 15
+        },
+        {
+          "id": "day-order",
+          "type": "multipleChoice",
+          "question": "Which day comes after 'marți' (Tuesday)?",
+          "options": ["luni", "miercuri", "joi", "vineri"],
+          "correctAnswer": "miercuri",
+          "explanation": "'Miercuri' (Wednesday) comes after 'marți' (Tuesday).",
+          "points": 10
+        }
+      ],
+      "culturalNotes": [
+        "In Romania, the work week starts on Monday (luni), not Sunday.",
+        "Many businesses are closed on Sundays, especially in smaller towns.",
+        "Saturday (sâmbătă) comes from the word 'Sabbath'.",
+        "Sunday (duminică) is traditionally a day for family and church."
+      ],
+      "tips": [
+        "Remember: 'luni' starts the week, just like 'lunar' relates to the moon.",
+        "'Joi' sounds like the French 'jeudi' - both mean Thursday.",
+        "'Vineri' comes from Venus, just like 'Friday' comes from Freya.",
+        "Practice by planning your week in Romanian!"
+      ]
+    }
+  ]
+}

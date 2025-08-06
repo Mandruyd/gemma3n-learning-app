@@ -1,0 +1,550 @@
+{
+  "chapterId": "01-family",
+  "chapterMetadata": {
+    "id": "01-family",
+    "title": "01 Family",
+    "description": "Chapter 01-family",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 2
+  },
+  "lessons": [
+    {
+      "id": "family-members",
+      "title": "Family Members",
+      "icon": "Users",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "exercises": [
+        {
+          "id": "fm-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'mother' in Italian?",
+          "options": [
+            "Padre",
+            "Madre",
+            "Fratello",
+            "Sorella"
+          ],
+          "correctAnswer": "Madre",
+          "difficulty": "easy",
+          "concepts": [
+            "madre",
+            "mother",
+            "family"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Madre means mother. Remember: la madre (feminine, like 'la donna' from greetings)"
+        },
+        {
+          "id": "fm-ex2",
+          "type": "translation",
+          "question": "Translate: 'Il padre'",
+          "options": [
+            "The mother",
+            "The father",
+            "The brother",
+            "The sister"
+          ],
+          "correctAnswer": "The father",
+          "difficulty": "easy",
+          "concepts": [
+            "padre",
+            "father",
+            "family",
+            "articles"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Il padre = the father. Notice 'il' for masculine nouns (like 'il ragazzo')"
+        },
+        {
+          "id": "fm-ex3",
+          "type": "matching",
+          "question": "Match family members",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "fmp1",
+                "content": "Brother",
+                "matchId": "fma1"
+              },
+              "answer": {
+                "id": "fma1",
+                "content": "Fratello",
+                "matchId": "fmp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fmp2",
+                "content": "Sister",
+                "matchId": "fma2"
+              },
+              "answer": {
+                "id": "fma2",
+                "content": "Sorella",
+                "matchId": "fmp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fmp3",
+                "content": "Son",
+                "matchId": "fma3"
+              },
+              "answer": {
+                "id": "fma3",
+                "content": "Figlio",
+                "matchId": "fmp3"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "fratello",
+            "sorella",
+            "figlio",
+            "family"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "fm-ex4",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning, mother",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno, madre",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "mother": "madre"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "buongiorno",
+            "madre",
+            "greetings-with-family"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Combining greetings from Lesson 1 with family vocabulary"
+        },
+        {
+          "id": "fm-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the phrase:",
+          "promptEnglish": "My three sisters",
+          "italianTemplate": "Le mie __BLANK__ __BLANK__",
+          "correctBlanks": [
+            "tre",
+            "sorelle"
+          ],
+          "bankOptions": [
+            "tre",
+            "due",
+            "sorelle",
+            "fratelli",
+            "quattro",
+            "figlie",
+            "cugino",
+            "nipote"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "tre",
+            "sorelle",
+            "numbers-with-family",
+            "possessive"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Using numbers (tre) from previous lessons with family members"
+        },
+        {
+          "id": "fm-ex6",
+          "type": "multipleChoice",
+          "question": "How would you say 'Thank you, father' in Italian?",
+          "options": [
+            "Grazie, padre",
+            "Prego, padre",
+            "Ciao, padre",
+            "Per favore, padre"
+          ],
+          "correctAnswer": "Grazie, padre",
+          "difficulty": "medium",
+          "concepts": [
+            "grazie",
+            "padre",
+            "politeness-with-family"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Combining politeness expressions with family vocabulary"
+        },
+        {
+          "id": "fm-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "I have two brothers and one sister",
+          "direction": "en-it",
+          "correctAnswer": "Ho due fratelli e una sorella",
+          "wordTranslations": {
+            "I have": "Ho",
+            "two": "due",
+            "brothers": "fratelli",
+            "and": "e",
+            "one": "una",
+            "sister": "sorella"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "ho",
+            "due",
+            "una",
+            "fratelli",
+            "sorella",
+            "numbers-family-combination"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining numbers (due, una) with family vocabulary and basic verbs"
+        },
+        {
+          "id": "fm-ex8",
+          "type": "multipleChoice",
+          "question": "If 'piccolo' means small and 'fratello' means brother, what is 'little brother'?",
+          "options": [
+            "Fratello grande",
+            "Fratello piccolo",
+            "Piccolo padre",
+            "Sorella piccola"
+          ],
+          "correctAnswer": "Fratello piccolo",
+          "difficulty": "hard",
+          "concepts": [
+            "piccolo",
+            "fratello",
+            "adjectives-with-family"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Using adjectives from previous lessons to describe family members"
+        }
+      ],
+      "vocabulary": [
+        "madre",
+        "padre",
+        "fratello",
+        "sorella",
+        "figlio",
+        "figlia",
+        "nonno",
+        "nonna",
+        "marito",
+        "moglie"
+      ],
+      "reviewVocabulary": [
+        "buongiorno",
+        "grazie",
+        "uno",
+        "due",
+        "tre",
+        "piccolo",
+        "grande"
+      ],
+      "culturalNotes": [
+        "Italian families are typically close-knit and family gatherings are important",
+        "Children often live with parents longer than in many other cultures",
+        "It's common to greet family members with kisses on both cheeks"
+      ]
+    },
+    {
+      "id": "family-members",
+      "title": "Family Members",
+      "icon": "Users",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "vocabulary": [
+        "madre",
+        "padre",
+        "fratello",
+        "sorella",
+        "figlio",
+        "figlia",
+        "nonno",
+        "nonna"
+      ],
+      "reviewVocabulary": [
+        "ciao",
+        "buongiorno",
+        "grazie",
+        "uno",
+        "due",
+        "tre",
+        "grande",
+        "piccolo"
+      ],
+      "exercises": [
+        {
+          "id": "fm-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'mother' in Italian?",
+          "options": [
+            "Padre",
+            "Madre",
+            "Fratello",
+            "Sorella"
+          ],
+          "correctAnswer": "Madre",
+          "difficulty": "easy",
+          "concepts": [
+            "madre",
+            "mother",
+            "family"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Madre means mother. Remember: la madre (feminine, like 'la donna')"
+        },
+        {
+          "id": "fm-ex2",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning, mother",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno, madre",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "mother": "madre"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "buongiorno",
+            "madre",
+            "greetings-review"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Combining greetings from previous lessons with family vocabulary"
+        },
+        {
+          "id": "fm-ex3",
+          "type": "translation",
+          "question": "Translate: 'Il padre'",
+          "options": [
+            "The mother",
+            "The father",
+            "The brother",
+            "The sister"
+          ],
+          "correctAnswer": "The father",
+          "difficulty": "easy",
+          "concepts": [
+            "padre",
+            "father",
+            "family",
+            "articles"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Il padre = the father. Notice 'il' for masculine nouns"
+        },
+        {
+          "id": "fm-ex4",
+          "type": "matching",
+          "question": "Match family members",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "fmp1",
+                "content": "Brother",
+                "matchId": "fma1"
+              },
+              "answer": {
+                "id": "fma1",
+                "content": "Fratello",
+                "matchId": "fmp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fmp2",
+                "content": "Sister",
+                "matchId": "fma2"
+              },
+              "answer": {
+                "id": "fma2",
+                "content": "Sorella",
+                "matchId": "fmp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fmp3",
+                "content": "One son",
+                "matchId": "fma3"
+              },
+              "answer": {
+                "id": "fma3",
+                "content": "Un figlio",
+                "matchId": "fmp3"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "fratello",
+            "sorella",
+            "figlio",
+            "family",
+            "numbers-review"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "fm-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the phrase:",
+          "promptEnglish": "Three sisters",
+          "italianTemplate": "__BLANK__ __BLANK__",
+          "correctBlanks": [
+            "Tre",
+            "sorelle"
+          ],
+          "bankOptions": [
+            "Tre",
+            "Due",
+            "sorelle",
+            "fratelli",
+            "Uno",
+            "figlie",
+            "cugino",
+            "nipote"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "sorelle",
+            "numbers-with-family"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Using numbers from previous lessons with family members"
+        },
+        {
+          "id": "fm-ex6",
+          "type": "multipleChoice",
+          "question": "How would you say 'Thank you, father' in Italian?",
+          "options": [
+            "Grazie, padre",
+            "Prego, padre",
+            "Ciao, padre",
+            "Per favore, padre"
+          ],
+          "correctAnswer": "Grazie, padre",
+          "difficulty": "medium",
+          "concepts": [
+            "grazie",
+            "padre",
+            "politeness-review"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Combining politeness expressions with family vocabulary"
+        },
+        {
+          "id": "fm-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "I have two brothers and one sister",
+          "direction": "en-it",
+          "correctAnswer": "Ho due fratelli e una sorella",
+          "wordTranslations": {
+            "I have": "Ho",
+            "two": "due",
+            "brothers": "fratelli",
+            "and": "e",
+            "one": "una",
+            "sister": "sorella"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "ho",
+            "due",
+            "una",
+            "fratelli",
+            "sorella",
+            "numbers-family-combination"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining numbers with family vocabulary and basic verbs"
+        },
+        {
+          "id": "fm-ex8",
+          "type": "multipleChoice",
+          "question": "If 'piccolo' means small and 'sorella' means sister, what is 'little sister'?",
+          "options": [
+            "Sorella grande",
+            "Piccola sorella",
+            "Sorella piccola",
+            "Grande sorella"
+          ],
+          "correctAnswer": "Sorella piccola",
+          "difficulty": "hard",
+          "concepts": [
+            "piccolo",
+            "sorella",
+            "adjectives-review"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "In Italian, adjectives usually come after the noun"
+        },
+        {
+          "id": "fm-ex9",
+          "type": "translation",
+          "question": "Translate: 'La nonna e il nonno'",
+          "options": [
+            "The mother and father",
+            "The grandmother and grandfather",
+            "The aunt and uncle",
+            "The sister and brother"
+          ],
+          "correctAnswer": "The grandmother and grandfather",
+          "difficulty": "medium",
+          "concepts": [
+            "nonna",
+            "nonno",
+            "grandparents"
+          ],
+          "responseTimeTarget": 5000
+        },
+        {
+          "id": "fm-ex10",
+          "type": "fillInBlanks",
+          "question": "Complete the greeting:",
+          "promptEnglish": "Hello, my big brother",
+          "italianTemplate": "__BLANK__, mio fratello __BLANK__",
+          "correctBlanks": [
+            "Ciao",
+            "grande"
+          ],
+          "bankOptions": [
+            "Ciao",
+            "Buongiorno",
+            "grande",
+            "piccolo",
+            "bello",
+            "nuovo",
+            "cugino",
+            "nipote"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "ciao",
+            "fratello",
+            "grande",
+            "combined-review"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Combining greetings, family, and adjectives from previous lessons"
+        }
+      ],
+      "culturalNotes": [
+        "Italian families are typically close-knit and family gatherings are important",
+        "Children often live with parents longer than in many other cultures",
+        "It's common to greet family members with kisses on both cheeks"
+      ]
+    }
+  ]
+}

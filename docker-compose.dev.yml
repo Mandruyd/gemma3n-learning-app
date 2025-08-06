@@ -1,0 +1,62 @@
+# Docker Compose override for development
+# This extends the main docker-compose.yml with development-specific configs
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  # Override web service for development
+  web:
+    build:
+      target: web-runner
+      args:
+        - NEXT_PUBLIC_SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL:-http://localhost:54321}
+        - NEXT_PUBLIC_SUPABASE_ANON_KEY=${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+        - NEXT_PUBLIC_API_URL=http://localhost:3001
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/postgres
+      - REDIS_URL=redis://redis:6379
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - NEXT_PUBLIC_API_URL=http://localhost:3001
+    volumes:
+      # Mount source code for hot reloading in development
+      - .:/app
+      - /app/node_modules
+      - /app/apps/web/node_modules
+      - /app/apps/api/node_modules
+    command: ["pnpm", "dev:web"]
+
+  # Override API service for development
+  api:
+    environment:
+      - NODE_ENV=development
+      - PORT=3001
+      - DATABASE_URL=postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/postgres
+      - REDIS_URL=redis://redis:6379
+    volumes:
+      # Mount source code for hot reloading in development
+      - .:/app
+      - /app/node_modules
+      - /app/apps/api/node_modules
+    command: ["pnpm", "dev:api"]
+
+  # Add Supabase for local development
+  supabase:
+    image: supabase/supabase:latest
+    container_name: learning-app-supabase
+    ports:
+      - "54321:54321"  # Supabase API
+      - "54323:54323"  # Supabase DB
+      - "54324:54324"  # Supabase Studio
+    environment:
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-postgres}
+      - JWT_SECRET=${JWT_SECRET:-this-is-a-super-secret-jwt-token-with-at-least-32-characters-long}
+      - SUPABASE_ANON_KEY=${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_KEY}
+    volumes:
+      - supabase-data:/var/lib/postgresql/data
+    networks:
+      - app-network
+    restart: unless-stopped
+
+volumes:
+  supabase-data:

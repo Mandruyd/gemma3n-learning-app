@@ -1,0 +1,945 @@
+{
+  "chapterId": "02-food-drinks",
+  "chapterMetadata": {
+    "id": "02-food-drinks",
+    "title": "02 Food Drinks",
+    "description": "Chapter 02-food-drinks",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 3
+  },
+  "lessons": [
+    {
+      "id": "food-vocabulary",
+      "title": "Food Vocabulary",
+      "icon": "Apple",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "vocabulary": [
+        "pane",
+        "pasta",
+        "pizza",
+        "carne",
+        "pesce",
+        "formaggio",
+        "frutta",
+        "verdura"
+      ],
+      "reviewVocabulary": [
+        "uno",
+        "due",
+        "tre",
+        "grande",
+        "piccolo",
+        "buono",
+        "per favore",
+        "grazie",
+        "madre",
+        "padre"
+      ],
+      "exercises": [
+        {
+          "id": "fv-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'bread' in Italian?",
+          "options": [
+            "Pane",
+            "Pasta",
+            "Pizza",
+            "Pesce"
+          ],
+          "correctAnswer": "Pane",
+          "difficulty": "easy",
+          "concepts": [
+            "pane",
+            "bread",
+            "food"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Pane means bread. Remember: il pane (masculine)"
+        },
+        {
+          "id": "fv-ex2",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two pizzas, please",
+          "direction": "en-it",
+          "correctAnswer": "Due pizze, per favore",
+          "wordTranslations": {
+            "Two": "Due",
+            "pizzas": "pizze",
+            "please": "per favore"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "due",
+            "pizza",
+            "per-favore",
+            "ordering-review"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Combining numbers and politeness from previous lessons"
+        },
+        {
+          "id": "fv-ex3",
+          "type": "translation",
+          "question": "Translate: 'La carne'",
+          "options": [
+            "The meat",
+            "The fish",
+            "The cheese",
+            "The fruit"
+          ],
+          "correctAnswer": "The meat",
+          "difficulty": "easy",
+          "concepts": [
+            "carne",
+            "meat",
+            "food"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "fv-ex4",
+          "type": "fillInBlanks",
+          "question": "Complete the order:",
+          "promptEnglish": "Three small pizzas",
+          "italianTemplate": "__BLANK__ pizze __BLANK__",
+          "correctBlanks": [
+            "Tre",
+            "piccole"
+          ],
+          "bankOptions": [
+            "Tre",
+            "Due",
+            "piccole",
+            "grandi",
+            "buone",
+            "pizze",
+            "dolce",
+            "salato"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "tre",
+            "piccolo",
+            "pizza",
+            "numbers-adjectives-food"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Using numbers and adjectives with food"
+        },
+        {
+          "id": "fv-ex5",
+          "type": "matching",
+          "question": "Match the foods",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "fvp1",
+                "content": "One cheese",
+                "matchId": "fva1"
+              },
+              "answer": {
+                "id": "fva1",
+                "content": "Un formaggio",
+                "matchId": "fvp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fvp2",
+                "content": "Good fish",
+                "matchId": "fva2"
+              },
+              "answer": {
+                "id": "fva2",
+                "content": "Pesce buono",
+                "matchId": "fvp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "fvp3",
+                "content": "Big chicken",
+                "matchId": "fva3"
+              },
+              "answer": {
+                "id": "fva3",
+                "content": "Pollo grande",
+                "matchId": "fvp3"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "formaggio",
+            "pesce",
+            "pollo",
+            "adjectives-review"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "fv-ex6",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "My mother likes pasta",
+          "direction": "en-it",
+          "correctAnswer": "A mia madre piace la pasta",
+          "wordTranslations": {
+            "My mother": "Mia madre",
+            "likes": "piace",
+            "pasta": "la pasta"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "madre",
+            "piace",
+            "pasta",
+            "family-food-combination"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Combining family vocabulary with food preferences"
+        },
+        {
+          "id": "fv-ex7",
+          "type": "multipleChoice",
+          "question": "What is 'frutta'?",
+          "options": [
+            "Vegetables",
+            "Fruit",
+            "Meat",
+            "Dairy"
+          ],
+          "correctAnswer": "Fruit",
+          "difficulty": "easy",
+          "concepts": [
+            "frutta",
+            "fruit",
+            "food-categories"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "fv-ex8",
+          "type": "fillInBlanks",
+          "question": "Complete the phrase:",
+          "promptEnglish": "Good morning! One bread, thank you",
+          "italianTemplate": "__BLANK__! __BLANK__ pane, __BLANK__",
+          "correctBlanks": [
+            "Buongiorno",
+            "Un",
+            "grazie"
+          ],
+          "bankOptions": [
+            "Buongiorno",
+            "Ciao",
+            "Un",
+            "Due",
+            "grazie",
+            "prego",
+            "dolce",
+            "salato"
+          ],
+          "difficulty": "hard",
+          "concepts": [
+            "buongiorno",
+            "un",
+            "pane",
+            "grazie",
+            "complete-review"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Using greetings, numbers, and politeness in a food context"
+        },
+        {
+          "id": "fv-ex9",
+          "type": "translation",
+          "question": "Translate: 'Verdure fresche'",
+          "options": [
+            "Fresh vegetables",
+            "Hot vegetables",
+            "Good vegetables",
+            "Small vegetables"
+          ],
+          "correctAnswer": "Fresh vegetables",
+          "difficulty": "medium",
+          "concepts": [
+            "verdure",
+            "fresche",
+            "vegetables-adjectives"
+          ],
+          "responseTimeTarget": 5000
+        },
+        {
+          "id": "fv-ex10",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Father and mother eat fish",
+          "direction": "en-it",
+          "correctAnswer": "Padre e madre mangiano pesce",
+          "wordTranslations": {
+            "Father": "Padre",
+            "and": "e",
+            "mother": "madre",
+            "eat": "mangiano",
+            "fish": "pesce"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "padre",
+            "madre",
+            "mangiano",
+            "pesce",
+            "family-food-verbs"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining family members with food and introducing the verb 'to eat'"
+        }
+      ],
+      "culturalNotes": [
+        "Italian meals are social events - families often eat together",
+        "Pasta is typically served as a first course (primo), not as a side dish",
+        "Italians rarely drink cappuccino after 11 AM"
+      ]
+    },
+    {
+      "id": "drinks-beverages",
+      "title": "Drinks & Beverages",
+      "icon": "Coffee",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "acqua",
+        "vino",
+        "birra",
+        "caffè",
+        "tè",
+        "latte",
+        "succo",
+        "bibita"
+      ],
+      "reviewVocabulary": [
+        "uno",
+        "due",
+        "per favore",
+        "grazie",
+        "caldo",
+        "freddo",
+        "buono",
+        "piccolo",
+        "grande"
+      ],
+      "exercises": [
+        {
+          "id": "db-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'water' in Italian?",
+          "options": [
+            "Acqua",
+            "Vino",
+            "Birra",
+            "Latte"
+          ],
+          "correctAnswer": "Acqua",
+          "difficulty": "easy",
+          "concepts": [
+            "acqua",
+            "drinks"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Acqua = water. Essential for life and always free in Italian restaurants!"
+        },
+        {
+          "id": "db-ex2",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two coffees, please",
+          "direction": "en-it",
+          "correctAnswer": "Due caffè, per favore",
+          "wordTranslations": {
+            "Two": "Due",
+            "coffees": "caffè",
+            "please": "per favore"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "due",
+            "caffè",
+            "per-favore",
+            "ordering-drinks"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Using numbers and politeness to order drinks"
+        },
+        {
+          "id": "db-ex3",
+          "type": "matching",
+          "question": "Match the drinks",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "dbp1",
+                "content": "Wine",
+                "matchId": "dba1"
+              },
+              "answer": {
+                "id": "dba1",
+                "content": "Vino",
+                "matchId": "dbp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "dbp2",
+                "content": "Beer",
+                "matchId": "dba2"
+              },
+              "answer": {
+                "id": "dba2",
+                "content": "Birra",
+                "matchId": "dbp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "dbp3",
+                "content": "Tea",
+                "matchId": "dba3"
+              },
+              "answer": {
+                "id": "dba3",
+                "content": "Tè",
+                "matchId": "dbp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "vino",
+            "birra",
+            "tè"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "db-ex4",
+          "type": "fillInBlanks",
+          "question": "Complete the order:",
+          "promptEnglish": "One hot coffee and one cold beer",
+          "italianTemplate": "Un caffè __BLANK__ e una birra __BLANK__",
+          "correctBlanks": [
+            "caldo",
+            "fredda"
+          ],
+          "bankOptions": [
+            "caldo",
+            "fredda",
+            "freddo",
+            "calda",
+            "grande",
+            "piccola",
+            "ghiaccio",
+            "zucchero"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "caldo",
+            "freddo",
+            "temperature-drinks"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Temperature adjectives must agree: caffè caldo (m), birra fredda (f)"
+        },
+        {
+          "id": "db-ex5",
+          "type": "translation",
+          "question": "Translate: 'Latte'",
+          "options": [
+            "Coffee",
+            "Tea",
+            "Milk",
+            "Water"
+          ],
+          "correctAnswer": "Milk",
+          "difficulty": "easy",
+          "concepts": [
+            "latte",
+            "drinks"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Careful: 'latte' means milk, not coffee with milk!"
+        },
+        {
+          "id": "db-ex6",
+          "type": "multipleChoice",
+          "question": "How do you say 'A small glass of red wine, please'?",
+          "options": [
+            "Un bicchiere piccolo di vino rosso, per favore",
+            "Un piccolo bicchiere di vino rosso, per favore",
+            "Un bicchiere di vino rosso piccolo, per favore",
+            "Per favore, un vino rosso bicchiere piccolo"
+          ],
+          "correctAnswer": "Un piccolo bicchiere di vino rosso, per favore",
+          "difficulty": "hard",
+          "concepts": [
+            "piccolo",
+            "vino",
+            "rosso",
+            "per-favore",
+            "complex-order"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Size describes the glass: piccolo bicchiere"
+        },
+        {
+          "id": "db-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! Three orange juices, thank you",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! Tre succhi d'arancia, grazie",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "Three": "Tre",
+            "orange juices": "succhi d'arancia",
+            "thank you": "grazie"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "buongiorno",
+            "tre",
+            "succo",
+            "grazie",
+            "complete-order"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining greetings, numbers, and drinks"
+        },
+        {
+          "id": "db-ex8",
+          "type": "translation",
+          "question": "Translate: 'Bibita'",
+          "options": [
+            "Soft drink",
+            "Hard drink",
+            "Hot drink",
+            "Cold drink"
+          ],
+          "correctAnswer": "Soft drink",
+          "difficulty": "medium",
+          "concepts": [
+            "bibita",
+            "drinks"
+          ],
+          "responseTimeTarget": 5000
+        },
+        {
+          "id": "db-ex9",
+          "type": "fillInBlanks",
+          "question": "At the bar:",
+          "promptEnglish": "Good evening! One good wine",
+          "italianTemplate": "__BLANK__! Un __BLANK__ __BLANK__",
+          "correctBlanks": [
+            "Buonasera",
+            "vino",
+            "buono"
+          ],
+          "bankOptions": [
+            "Buonasera",
+            "Buongiorno",
+            "vino",
+            "buono",
+            "birra",
+            "freddo",
+            "ghiaccio",
+            "zucchero"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "buonasera",
+            "vino",
+            "buono",
+            "evening-drinks"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Evening greeting + quality description"
+        },
+        {
+          "id": "db-ex10",
+          "type": "multipleChoice",
+          "question": "Your Italian friend offers you coffee. How do you politely accept?",
+          "options": [
+            "Sì, grazie!",
+            "Sì, per favore!",
+            "Sì, prego!",
+            "Sì, ciao!"
+          ],
+          "correctAnswer": "Sì, grazie!",
+          "difficulty": "medium",
+          "concepts": [
+            "grazie",
+            "accepting-offers"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Accept with 'Sì, grazie!' (Yes, thank you!)"
+        }
+      ],
+      "culturalNotes": [
+        "Italians drink cappuccino only in the morning, never after meals",
+        "Water is always free in restaurants - ask for 'acqua del rubinetto' (tap water)",
+        "Coffee means espresso - if you want American coffee, ask for 'caffè americano'"
+      ]
+    },
+    {
+      "id": "restaurant-basics",
+      "title": "Restaurant Basics",
+      "icon": "Utensils",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 0,
+      "difficulty": "A1",
+      "vocabulary": [
+        "ristorante",
+        "menù",
+        "conto",
+        "cameriere",
+        "tavolo",
+        "prenotazione",
+        "ordinare",
+        "pagare"
+      ],
+      "reviewVocabulary": [
+        "per favore",
+        "grazie",
+        "buono",
+        "acqua",
+        "vino",
+        "caffè",
+        "pizza",
+        "pasta",
+        "uno",
+        "due"
+      ],
+      "exercises": [
+        {
+          "id": "rb-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'table' in Italian?",
+          "options": [
+            "Tavolo",
+            "Menù",
+            "Conto",
+            "Sedia"
+          ],
+          "correctAnswer": "Tavolo",
+          "difficulty": "easy",
+          "concepts": [
+            "tavolo",
+            "restaurant-basics"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Tavolo = table. Remember: un tavolo per due (a table for two)"
+        },
+        {
+          "id": "rb-ex2",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "A table for two, please",
+          "direction": "en-it",
+          "correctAnswer": "Un tavolo per due, per favore",
+          "wordTranslations": {
+            "A": "Un",
+            "table": "tavolo",
+            "for": "per",
+            "two": "due",
+            "please": "per favore"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "tavolo",
+            "due",
+            "per-favore",
+            "restaurant-request"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Common phrase when entering a restaurant"
+        },
+        {
+          "id": "rb-ex3",
+          "type": "matching",
+          "question": "Match restaurant vocabulary",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "rbp1",
+                "content": "Menu",
+                "matchId": "rba1"
+              },
+              "answer": {
+                "id": "rba1",
+                "content": "Menù",
+                "matchId": "rbp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp2",
+                "content": "Bill",
+                "matchId": "rba2"
+              },
+              "answer": {
+                "id": "rba2",
+                "content": "Conto",
+                "matchId": "rbp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp3",
+                "content": "Waiter",
+                "matchId": "rba3"
+              },
+              "answer": {
+                "id": "rba3",
+                "content": "Cameriere",
+                "matchId": "rbp3"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp4",
+                "content": "Table",
+                "matchId": "rba4"
+              },
+              "answer": {
+                "id": "rba4",
+                "content": "Tavolo",
+                "matchId": "rbp4"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp5",
+                "content": "Restaurant",
+                "matchId": "rba5"
+              },
+              "answer": {
+                "id": "rba5",
+                "content": "Ristorante",
+                "matchId": "rbp5"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp6",
+                "content": "To order",
+                "matchId": "rba6"
+              },
+              "answer": {
+                "id": "rba6",
+                "content": "Ordinare",
+                "matchId": "rbp6"
+              }
+            },
+            {
+              "prompt": {
+                "id": "rbp7",
+                "content": "Reservation",
+                "matchId": "rba7"
+              },
+              "answer": {
+                "id": "rba7",
+                "content": "Prenotazione",
+                "matchId": "rbp7"
+              }
+            }
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "menù",
+            "conto",
+            "cameriere",
+            "tavolo",
+            "ristorante",
+            "ordinare",
+            "prenotazione"
+          ],
+          "responseTimeTarget": 20000
+        },
+        {
+          "id": "rb-ex4",
+          "type": "fillInBlanks",
+          "question": "Complete the order:",
+          "promptEnglish": "Good evening! The menu and a bottle of water, please",
+          "italianTemplate": "__BLANK__! Il __BLANK__ e una bottiglia di __BLANK__, per favore",
+          "correctBlanks": [
+            "Buonasera",
+            "menù",
+            "acqua"
+          ],
+          "bankOptions": [
+            "Buonasera",
+            "Buongiorno",
+            "menù",
+            "acqua",
+            "vino",
+            "conto",
+            "tavolo",
+            "sedia"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "buonasera",
+            "menù",
+            "acqua",
+            "restaurant-arrival"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Typical first interaction at a restaurant"
+        },
+        {
+          "id": "rb-ex5",
+          "type": "translation",
+          "question": "Translate: 'Ordinare'",
+          "options": [
+            "To pay",
+            "To order",
+            "To reserve",
+            "To eat"
+          ],
+          "correctAnswer": "To order",
+          "difficulty": "easy",
+          "concepts": [
+            "ordinare",
+            "restaurant-verbs"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "rb-ex6",
+          "type": "multipleChoice",
+          "question": "How do you ask for the bill?",
+          "options": [
+            "Il conto, per favore",
+            "Il menù, per favore",
+            "Un tavolo, per favore",
+            "Ordinare, per favore"
+          ],
+          "correctAnswer": "Il conto, per favore",
+          "difficulty": "medium",
+          "concepts": [
+            "conto",
+            "per-favore",
+            "asking-for-bill"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Essential phrase for ending your meal"
+        },
+        {
+          "id": "rb-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "I would like to order a good pizza and a cold beer",
+          "direction": "en-it",
+          "correctAnswer": "Vorrei ordinare una pizza buona e una birra fredda",
+          "wordTranslations": {
+            "I would like": "Vorrei",
+            "to order": "ordinare",
+            "a": "una",
+            "good": "buona",
+            "pizza": "pizza",
+            "and": "e",
+            "cold": "fredda",
+            "beer": "birra"
+          },
+          "difficulty": "hard",
+          "concepts": [
+            "ordinare",
+            "pizza",
+            "birra",
+            "buono",
+            "freddo",
+            "complete-order"
+          ],
+          "responseTimeTarget": 12000,
+          "explanation": "Combining food, drinks, and adjectives"
+        },
+        {
+          "id": "rb-ex8",
+          "type": "translation",
+          "question": "Translate: 'Prenotazione'",
+          "options": [
+            "Preparation",
+            "Reservation",
+            "Presentation",
+            "Prevention"
+          ],
+          "correctAnswer": "Reservation",
+          "difficulty": "medium",
+          "concepts": [
+            "prenotazione",
+            "restaurant-terms"
+          ],
+          "responseTimeTarget": 5000
+        },
+        {
+          "id": "rb-ex9",
+          "type": "fillInBlanks",
+          "question": "At the end of the meal:",
+          "promptEnglish": "Thank you! The bill, please",
+          "italianTemplate": "__BLANK__! Il __BLANK__, __BLANK__",
+          "correctBlanks": [
+            "Grazie",
+            "conto",
+            "per favore"
+          ],
+          "bankOptions": [
+            "Grazie",
+            "Prego",
+            "conto",
+            "menù",
+            "per favore",
+            "buono",
+            "tavolo",
+            "sedia"
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "grazie",
+            "conto",
+            "per-favore",
+            "meal-ending"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "rb-ex10",
+          "type": "multipleChoice",
+          "question": "The waiter says 'Buon appetito!' What do you reply?",
+          "options": [
+            "Grazie, altrettanto!",
+            "Per favore!",
+            "Il conto!",
+            "Arrivederci!"
+          ],
+          "correctAnswer": "Grazie, altrettanto!",
+          "difficulty": "hard",
+          "concepts": [
+            "buon-appetito",
+            "restaurant-etiquette"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Reply 'Grazie, altrettanto!' (Thanks, same to you!)"
+        }
+      ],
+      "culturalNotes": [
+        "In Italy, you seat yourself at cafés but wait to be seated at restaurants",
+        "Tipping is not mandatory but rounding up the bill is appreciated",
+        "Italians never ask for parmesan on seafood pasta - it's considered bad taste"
+      ]
+    }
+  ]
+}

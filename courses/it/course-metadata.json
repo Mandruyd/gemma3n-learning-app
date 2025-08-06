@@ -1,0 +1,247 @@
+{
+  "id": "italian-course",
+  "title": "Italian Language Course",
+  "description": "Complete Italian language learning course from beginner to advanced",
+  "language": "it",
+  "targetLanguage": "Italian",
+  "difficulty": "beginner-to-advanced",
+  "estimatedHours": 120,
+  "version": "1.0.0",
+  "lastUpdated": "2025-06-18",
+  "sections": [
+    {
+      "id": "01-fundamentals",
+      "title": "Fundamentals",
+      "description": "Basic Italian vocabulary and essential phrases",
+      "order": 1,
+      "estimatedHours": 20,
+      "difficulty": "beginner",
+      "lessons": [
+        {
+          "id": "greetings-essentials",
+          "title": "Basic Greetings",
+          "description": "Learn essential Italian greetings and introductions",
+          "order": 1,
+          "difficulty": "beginner",
+          "estimatedMinutes": 15,
+          "xpReward": 10
+        },
+        {
+          "id": "common-numbers",
+          "title": "Numbers 1-100",
+          "description": "Master Italian numbers from 1 to 100",
+          "order": 2,
+          "difficulty": "beginner",
+          "estimatedMinutes": 20,
+          "xpReward": 15
+        },
+        {
+          "id": "colors-shapes",
+          "title": "Basic Colors",
+          "description": "Learn colors and basic shapes in Italian",
+          "order": 3,
+          "difficulty": "beginner",
+          "estimatedMinutes": 15,
+          "xpReward": 10
+        },
+        {
+          "id": "basic-descriptions",
+          "title": "Basic Descriptions",
+          "description": "Describe people and objects using basic adjectives",
+          "order": 4,
+          "difficulty": "beginner",
+          "estimatedMinutes": 20,
+          "xpReward": 15
+        },
+        {
+          "id": "essential-adjectives",
+          "title": "Essential Adjectives",
+          "description": "Learn the most important Italian adjectives",
+          "order": 5,
+          "difficulty": "beginner",
+          "estimatedMinutes": 25,
+          "xpReward": 20
+        }
+      ]
+    },
+    {
+      "id": "02-daily-life",
+      "title": "Daily Life",
+      "description": "Vocabulary and phrases for everyday situations",
+      "order": 2,
+      "estimatedHours": 25,
+      "difficulty": "beginner",
+      "lessons": [
+        {
+          "id": "family-members",
+          "title": "Family Members",
+          "description": "Learn vocabulary for family relationships",
+          "order": 1,
+          "difficulty": "beginner",
+          "estimatedMinutes": 20,
+          "xpReward": 15
+        },
+        {
+          "id": "food-vocabulary",
+          "title": "Food Vocabulary",
+          "description": "Essential food and cooking vocabulary",
+          "order": 2,
+          "difficulty": "beginner",
+          "estimatedMinutes": 25,
+          "xpReward": 20
+        },
+        {
+          "id": "drinks-beverages",
+          "title": "Drinks & Beverages",
+          "description": "Learn about Italian drinks and beverages",
+          "order": 3,
+          "difficulty": "beginner",
+          "estimatedMinutes": 15,
+          "xpReward": 10
+        },
+        {
+          "id": "restaurant-basics",
+          "title": "Restaurant Basics",
+          "description": "Order food and drinks in Italian restaurants",
+          "order": 4,
+          "difficulty": "beginner",
+          "estimatedMinutes": 30,
+          "xpReward": 25
+        },
+        {
+          "id": "time-weather",
+          "title": "Time & Weather",
+          "description": "Tell time and discuss weather in Italian",
+          "order": 5,
+          "difficulty": "beginner",
+          "estimatedMinutes": 25,
+          "xpReward": 20
+        }
+      ]
+    },
+    {
+      "id": "03-communication",
+      "title": "Communication",
+      "description": "Essential communication skills and social interactions",
+      "order": 3,
+      "estimatedHours": 30,
+      "difficulty": "intermediate",
+      "lessons": [
+        {
+          "id": "questions-answers",
+          "title": "Questions & Answers",
+          "description": "Ask and answer common questions in Italian",
+          "order": 1,
+          "difficulty": "intermediate",
+          "estimatedMinutes": 30,
+          "xpReward": 25
+        },
+        {
+          "id": "directions-basics",
+          "title": "Directions Basics",
+          "description": "Ask for and give directions in Italian",
+          "order": 2,
+          "difficulty": "intermediate",
+          "estimatedMinutes": 25,
+          "xpReward": 20
+        },
+        {
+          "id": "social-expressions",
+          "title": "Social Expressions",
+          "description": "Express emotions and social interactions",
+          "order": 3,
+          "difficulty": "intermediate",
+          "estimatedMinutes": 30,
+          "xpReward": 25
+        },
+        {
+          "id": "polite-phrases",
+          "title": "Polite Phrases",
+          "description": "Learn polite expressions and formal language",
+          "order": 4,
+          "difficulty": "intermediate",
+          "estimatedMinutes": 20,
+          "xpReward": 15
+        }
+      ]
+    },
+    {
+      "id": "04-advanced",
+      "title": "Advanced Topics",
+      "description": "Grammar, culture, and advanced conversation skills",
+      "order": 4,
+      "estimatedHours": 35,
+      "difficulty": "advanced",
+      "lessons": [
+        {
+          "id": "grammar-practice",
+          "title": "Grammar Practice",
+          "description": "Advanced Italian grammar exercises",
+          "order": 1,
+          "difficulty": "advanced",
+          "estimatedMinutes": 45,
+          "xpReward": 35
+        },
+        {
+          "id": "culture-and-reading",
+          "title": "Culture & Reading",
+          "description": "Italian culture and reading comprehension",
+          "order": 2,
+          "difficulty": "advanced",
+          "estimatedMinutes": 40,
+          "xpReward": 30
+        },
+        {
+          "id": "ai-conversations-greetings",
+          "title": "AI Conversations: Greetings",
+          "description": "Practice greetings with AI conversation partner",
+          "order": 3,
+          "difficulty": "advanced",
+          "estimatedMinutes": 30,
+          "xpReward": 25
+        },
+        {
+          "id": "ai-conversations-restaurant",
+          "title": "AI Conversations: Restaurant",
+          "description": "Practice restaurant scenarios with AI",
+          "order": 4,
+          "difficulty": "advanced",
+          "estimatedMinutes": 35,
+          "xpReward": 30
+        },
+        {
+          "id": "ai-conversations-social",
+          "title": "AI Conversations: Social",
+          "description": "Practice social interactions with AI",
+          "order": 5,
+          "difficulty": "advanced",
+          "estimatedMinutes": 35,
+          "xpReward": 30
+        }
+      ]
+    },
+    {
+      "id": "05-interactive",
+      "title": "Interactive Learning",
+      "description": "AI-powered exercises and modern learning techniques",
+      "order": 5,
+      "estimatedHours": 10,
+      "difficulty": "all-levels",
+      "lessons": [
+        {
+          "id": "new-exercise-showcase",
+          "title": "Exercise Showcase",
+          "description": "Try new interactive exercise types",
+          "order": 1,
+          "difficulty": "all-levels",
+          "estimatedMinutes": 30,
+          "xpReward": 25
+        }
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "tags": ["italian", "language-learning", "beginner-friendly", "ai-powered"],
+  "authors": ["LearningApp Team"],
+  "license": "Educational Use"
+}

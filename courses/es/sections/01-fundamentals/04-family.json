@@ -1,0 +1,162 @@
+{
+  "chapterId": "04-family",
+  "chapterMetadata": {
+    "id": "04-family",
+    "title": "Family & Relationships",
+    "description": "Vocabulary for family members and relationships",
+    "order": 4,
+    "difficulty": "beginner",
+    "estimatedHours": 2,
+    "vocabulary": ["familia", "padre", "madre", "hijo", "hija", "hermano", "hermana", "abuelo", "abuela", "tío", "tía", "primo", "prima", "esposo", "esposa", "novio", "novia"],
+    "grammar": ["Possessive adjectives", "Masculine/feminine nouns", "Family relationships"],
+    "culturalNotes": ["Family importance in Hispanic culture", "Extended family concepts", "Forms of address"],
+    "skills": ["vocabulary", "family-relationships", "possessives"],
+    "tags": ["family", "relationships", "possessives", "beginner"],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "prerequisites": ["01-greetings", "02-numbers", "03-colors"],
+    "learningObjectives": [
+      "Name immediate and extended family members",
+      "Use possessive adjectives with family terms",
+      "Describe family relationships",
+      "Understand gender patterns in family vocabulary"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 6
+    }
+  },
+  "lessons": [
+    {
+      "id": "family-members",
+      "title": "Family Members",
+      "description": "Learn to talk about your family in Spanish",
+      "icon": "Users",
+      "xpReward": 20,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": ["familia", "padre", "madre", "hijo", "hija", "hermano", "hermana", "abuelo", "abuela", "tío", "tía", "primo", "prima", "esposo", "esposa", "novio", "novia"],
+      "reviewVocabulary": ["uno", "dos", "tres", "rojo", "azul", "hola"],
+      "exercises": [
+        {
+          "id": "father-mother",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'father' in Spanish?",
+          "options": ["padre", "madre", "hermano", "abuelo"],
+          "correctAnswer": "padre",
+          "explanation": "'Padre' means father in Spanish."
+        },
+        {
+          "id": "family-word",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "What does 'familia' mean?",
+          "options": ["friend", "family", "house", "food"],
+          "correctAnswer": "family",
+          "explanation": "'Familia' means family in Spanish."
+        },
+        {
+          "id": "my-brother",
+          "type": "translation",
+          "points": 15,
+          "question": "How do you say 'my brother'?",
+          "options": ["mi hermano", "mi hermana", "mi padre", "mi hijo", "mi primo", "mi tío"],
+          "correctAnswer": ["mi hermano"],
+          "explanation": "'Mi hermano' means 'my brother' in Spanish."
+        },
+        {
+          "id": "grandmother-grandfather",
+          "type": "fillInBlanks",
+          "points": 15,
+          "template": "Mi __BLANK__ y mi __BLANK__ son mis abuelos",
+          "bankOptions": ["abuelo", "abuela", "padre", "madre"],
+          "correctBlanks": ["abuelo", "abuela"],
+          "explanation": "'Mi abuelo y mi abuela son mis abuelos' means 'My grandfather and grandmother are my grandparents'.",
+          "promptEnglish": "My grandfather and grandmother are my grandparents"
+        },
+        {
+          "id": "sister-gender",
+          "type": "multipleChoice",
+          "points": 10,
+          "question": "How do you say 'sister'?",
+          "options": ["hermano", "hermana", "prima", "hija"],
+          "correctAnswer": "hermana",
+          "explanation": "'Hermana' means sister. Notice the '-a' ending for feminine."
+        },
+        {
+          "id": "uncle-aunt",
+          "type": "translation",
+          "points": 15,
+          "question": "Translate: 'My aunt and uncle'",
+          "options": ["mi tía y mi tío", "mi tío y mi tía", "mis tíos", "mi prima y primo"],
+          "correctAnswer": ["mi tía y mi tío", "mi tío y mi tía", "mis tíos"],
+          "explanation": "All three are correct: 'mi tía y mi tío', 'mi tío y mi tía', or simply 'mis tíos'."
+        },
+        {
+          "id": "son-daughter",
+          "type": "multipleChoice",
+          "points": 15,
+          "question": "Which means 'daughter'?",
+          "options": ["hijo", "hija", "hermana", "prima"],
+          "correctAnswer": "hija",
+          "explanation": "'Hija' means daughter, while 'hijo' means son."
+        },
+        {
+          "id": "family-description",
+          "type": "fillInBlanks",
+          "points": 10,
+          "template": "Tengo __BLANK__ hermanos y __BLANK__ hermana",
+          "bankOptions": ["dos", "una", "tres", "un"],
+          "correctBlanks": ["dos", "una"],
+          "explanation": "'Tengo dos hermanos y una hermana' means 'I have two brothers and one sister'.",
+          "promptEnglish": "I have two brothers and one sister"
+        }
+      ],
+      "culturalNotes": [
+        "Family is extremely important in Spanish-speaking cultures",
+        "Extended family often lives close together and meets regularly",
+        "Godparents (padrinos) are considered part of the family",
+        "Family names often include both paternal and maternal surnames"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "familia",
+          "translation": "family",
+          "pronunciation": "fah-MEE-lyah",
+          "example": "Mi familia es grande.",
+          "category": "family"
+        },
+        {
+          "word": "padre",
+          "translation": "father",
+          "pronunciation": "PAH-dreh",
+          "example": "Mi padre trabaja mucho.",
+          "category": "family"
+        },
+        {
+          "word": "madre",
+          "translation": "mother",
+          "pronunciation": "MAH-dreh",
+          "example": "Mi madre cocina muy bien.",
+          "category": "family"
+        },
+        {
+          "word": "hermano",
+          "translation": "brother",
+          "pronunciation": "ehr-MAH-noh",
+          "example": "Mi hermano es mayor.",
+          "category": "family"
+        },
+        {
+          "word": "hermana",
+          "translation": "sister",
+          "pronunciation": "ehr-MAH-nah",
+          "example": "Mi hermana estudia medicina.",
+          "category": "family"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "chapterId": "01-greetings",
+  "chapterMetadata": {
+    "id": "01-greetings",
+    "title": "Greetings & Introductions",
+    "description": "Learn essential Italian greetings, introductions, and polite expressions for everyday interactions",
+    "order": 1,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "prerequisites": [],
+    "learningObjectives": [
+      "Master basic greetings (ciao, buongiorno, buonasera)",
+      "Learn formal and informal introductions",
+      "Use polite expressions (per favore, grazie, prego)",
+      "Understand time-based greetings"
+    ],
+    "totalLessons": 1,
+    "totalExercises": 27,
+    "vocabulary": [
+      "ciao",
+      "buongiorno",
+      "buonasera",
+      "buonanotte",
+      "mi chiamo",
+      "sono",
+      "piacere",
+      "come sta",
+      "grazie",
+      "prego",
+      "per favore",
+      "scusi"
+    ],
+    "grammar": [
+      "Basic verb 'essere' (to be)",
+      "Personal pronouns (io, lei, lui)",
+      "Question formation with 'come'"
+    ],
+    "culturalNotes": [
+      "When to use formal vs informal greetings",
+      "Italian greeting customs and gestures",
+      "Regional variations in greetings"
+    ],
+    "skills": [
+      "vocabulary",
+      "pronunciation",
+      "cultural-awareness"
+    ],
+    "tags": [
+      "greetings",
+      "introductions",
+      "politeness",
+      "beginner"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 5
+    }
+  },
+  "lessons": [
+    {
+      "id": "greetings-essentials",
+      "title": "Basic Greetings",
+      "description": "Learn essential Italian greetings for everyday use",
+      "icon": "Smile",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "ciao",
+        "buongiorno",
+        "buonasera",
+        "grazie",
+        "per favore",
+        "prego",
+        "arrivederci",
+        "salve"
+      ],
+      "reviewVocabulary": [],
+      "exercises": [
+        {
+          "id": "bg-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'Hello' in Italian?",
+          "options": [
+            "Arrivederci",
+            "Buongiorno",
+            "Ciao",
+            "Grazie"
+          ],
+          "correctAnswer": "Ciao",
+          "difficulty": "easy",
+          "concepts": [
+            "ciao",
+            "greetings"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Ciao is the most common informal greeting, used for both hello and goodbye with friends."
+        },
+        {
+          "id": "bg-ex2",
+          "type": "translation",
+          "question": "Translate: 'Good morning'",
+          "options": [
+            "Buonasera",
+            "Buonanotte",
+            "Buongiorno",
+            "Ciao"
+          ],
+          "correctAnswer": "Buongiorno",
+          "difficulty": "easy",
+          "concepts": [
+            "buongiorno",
+            "greetings"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Buongiorno = Good morning/Good day (used until 2-3 PM)"
+        },
+        {
+          "id": "bg-ex3",
+          "type": "multipleChoice",
+          "question": "What does 'Grazie' mean?",
+          "options": [
+            "Hello",
+            "Goodbye",
+            "Please",
+            "Thank you"
+          ],
+          "correctAnswer": "Thank you",
+          "difficulty": "easy",
+          "concepts": [
+            "grazie",
+            "politeness"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "bg-ex4",
+          "type": "matching",
+          "question": "Match the Italian with English",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "gp1",
+                "content": "Ciao",
+                "matchId": "ga1"
+              },
+              "answer": {
+                "id": "ga1",
+                "content": "Hello/Bye",
+                "matchId": "gp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "gp2",
+                "content": "Grazie",
+                "matchId": "ga2"
+              },
+              "answer": {
+                "id": "ga2",
+                "content": "Thank you",
+                "matchId": "gp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "gp3",
+                "content": "Per favore",
+                "matchId": "ga3"
+              },
+              "answer": {
+                "id": "ga3",
+                "content": "Please",
+                "matchId": "gp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "ciao",
+            "grazie",
+            "per-favore"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "bg-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the greeting:",
+          "promptEnglish": "Good evening",
+          "template": "__BLANK__",
+          "correctBlanks": [
+            "Buonasera"
+          ],
+          "bankOptions": [
+            "Buonasera",
+            "Buongiorno",
+            "Ciao",
+            "Grazie",
+            "Arrivederci",
+            "Salve",
+            "Prego",
+            "Buonanotte"
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "buonasera",
+            "greetings"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Buonasera = Good evening (used after 2-3 PM)"
+        },
+        {
+          "id": "bg-ex6",
+          "type": "translation",
+          "question": "Translate: 'Prego'",
+          "options": [
+            "Please",
+            "Thank you",
+            "You're welcome",
+            "Hello"
+          ],
+          "correctAnswer": "You're welcome",
+          "difficulty": "medium",
+          "concepts": [
+            "prego",
+            "politeness"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Prego is the response to 'grazie' (thank you)"
+        },
+        {
+          "id": "bg-ex7",
+          "type": "multipleChoice",
+          "question": "How do you say 'Goodbye' formally?",
+          "options": [
+            "Ciao",
+            "Arrivederci",
+            "Buongiorno",
+            "Salve"
+          ],
+          "correctAnswer": "Arrivederci",
+          "difficulty": "medium",
+          "concepts": [
+            "arrivederci",
+            "formal-greetings"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Arrivederci is formal goodbye. Ciao is informal."
+        },
+        {
+          "id": "bg-ex8",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Hello, thank you",
+          "direction": "en-it",
+          "correctAnswer": "Ciao, grazie",
+          "wordTranslations": {
+            "Hello": "Ciao",
+            "thank you": "grazie"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "ciao",
+            "grazie",
+            "basic-phrases"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "bg-ex9",
+          "type": "fillInBlanks",
+          "question": "Complete the polite phrase:",
+          "promptEnglish": "Thank you very much",
+          "template": "Grazie __BLANK__",
+          "correctBlanks": [
+            "mille"
+          ],
+          "bankOptions": [
+            "mille",
+            "molto",
+            "bene",
+            "ciao",
+            "tanto",
+            "poco",
+            "sempre",
+            "mai",
+            "troppo"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "grazie-mille",
+            "emphasis"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Grazie mille = Thanks a thousand (very common)"
+        },
+        {
+          "id": "bg-ex10",
+          "type": "multipleChoice",
+          "question": "Which greeting is neutral (not too formal or informal)?",
+          "options": [
+            "Ciao",
+            "Salve",
+            "Arrivederci",
+            "Buonanotte"
+          ],
+          "correctAnswer": "Salve",
+          "difficulty": "medium",
+          "concepts": [
+            "salve",
+            "neutral-greetings"
+          ],
+          "responseTimeTarget": 5000,
+          "explanation": "Salve is a neutral greeting, perfect when you're unsure about formality"
+        }
+      ],
+      "culturalNotes": [
+        "Italians greet with kisses on both cheeks (starting with the left) among friends",
+        "Use 'Buongiorno' until 2-3 PM, then switch to 'Buonasera'",
+        "Always use formal greetings (Lei form) with strangers and elderly people"
+      ]
+    }
+  ]
+}

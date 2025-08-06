@@ -1,0 +1,250 @@
+{
+  "chapterId": "03-colors",
+  "chapterMetadata": {
+    "id": "03-colors",
+    "title": "Colors & Descriptions",
+    "description": "Learn basic colors in Romanian and how to describe objects",
+    "order": 3,
+    "difficulty": "beginner",
+    "estimatedHours": 3,
+    "prerequisites": ["01-greetings", "02-numbers"],
+    "learningObjectives": [
+      "Name basic colors in Romanian",
+      "Understand color gender agreement",
+      "Describe objects using colors",
+      "Use colors in everyday contexts"
+    ],
+    "totalLessons": 1,
+    "totalExercises": 8,
+    "vocabulary": [
+      "roșu", "albastru", "verde", "galben",
+      "negru", "alb", "portocaliu", "mov",
+      "roz", "gri", "maro", "culoare"
+    ],
+    "grammar": [
+      "Color adjective agreement with nouns",
+      "Position of color adjectives"
+    ],
+    "culturalNotes": [
+      "Traditional Romanian color symbolism",
+      "Colors in Romanian folk art and costumes"
+    ],
+    "skills": [
+      "vocabulary",
+      "description",
+      "visual-learning"
+    ],
+    "tags": [
+      "colors",
+      "descriptions",
+      "adjectives",
+      "beginner"
+    ],
+    "completionCriteria": {
+      "minimumScore": 80,
+      "requiredLessons": "all",
+      "masteryExercises": 5
+    }
+  },
+  "lessons": [
+    {
+      "id": "basic-colors",
+      "title": "Basic Colors",
+      "description": "Learn essential colors in Romanian",
+      "icon": "Palette",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "roșu", "albastru", "verde", "galben",
+        "negru", "alb", "portocaliu", "mov",
+        "roz", "gri", "maro", "culoare"
+      ],
+      "vocabularyDetails": [
+        {
+          "word": "roșu",
+          "translation": "red",
+          "pronunciation": "ROH-shoo",
+          "category": "color",
+          "example": "Mărul este roșu."
+        },
+        {
+          "word": "albastru",
+          "translation": "blue",
+          "pronunciation": "ahl-BAH-stroo",
+          "category": "color",
+          "example": "Cerul este albastru."
+        },
+        {
+          "word": "verde",
+          "translation": "green",
+          "pronunciation": "VER-deh",
+          "category": "color",
+          "example": "Iarba este verde."
+        },
+        {
+          "word": "galben",
+          "translation": "yellow",
+          "pronunciation": "GAHL-ben",
+          "category": "color",
+          "example": "Soarele este galben."
+        },
+        {
+          "word": "negru",
+          "translation": "black",
+          "pronunciation": "NEH-groo",
+          "category": "color",
+          "example": "Cafeaua este neagră."
+        },
+        {
+          "word": "alb",
+          "translation": "white",
+          "pronunciation": "ahlb",
+          "category": "color",
+          "example": "Zăpada este albă."
+        },
+        {
+          "word": "portocaliu",
+          "translation": "orange",
+          "pronunciation": "por-toh-KAH-lee-oo",
+          "category": "color",
+          "example": "Portocala este portocalie."
+        },
+        {
+          "word": "mov",
+          "translation": "purple",
+          "pronunciation": "mohv",
+          "category": "color",
+          "example": "Floarea este mov."
+        },
+        {
+          "word": "roz",
+          "translation": "pink",
+          "pronunciation": "rohz",
+          "category": "color",
+          "example": "Rochia este roz."
+        },
+        {
+          "word": "gri",
+          "translation": "gray",
+          "pronunciation": "gree",
+          "category": "color",
+          "example": "Norul este gri."
+        },
+        {
+          "word": "maro",
+          "translation": "brown",
+          "pronunciation": "MAH-roh",
+          "category": "color",
+          "example": "Copacul este maro."
+        },
+        {
+          "word": "culoare",
+          "translation": "color",
+          "pronunciation": "koo-LWAH-reh",
+          "category": "noun",
+          "example": "Ce culoare îți place?"
+        }
+      ],
+      "reviewVocabulary": ["unu", "doi", "trei"],
+      "exercises": [
+        {
+          "id": "color-red",
+          "type": "multipleChoice",
+          "question": "How do you say 'red' in Romanian?",
+          "options": ["roșu", "verde", "albastru", "galben"],
+          "correctAnswer": "roșu",
+          "explanation": "'Roșu' means red in Romanian.",
+          "points": 10
+        },
+        {
+          "id": "sky-color",
+          "type": "multipleChoice",
+          "question": "The sky is blue. How would you say this in Romanian?",
+          "options": [
+            "Cerul este verde",
+            "Cerul este albastru",
+            "Cerul este roșu",
+            "Cerul este galben"
+          ],
+          "correctAnswer": "Cerul este albastru",
+          "explanation": "'Cerul este albastru' means 'The sky is blue'.",
+          "points": 10
+        },
+        {
+          "id": "translate-green",
+          "type": "translation",
+          "question": "Translate to Romanian: 'green'",
+          "options": ["verde", "roșu", "albastru", "galben", "negru", "maro"],
+          "correctAnswer": ["verde"],
+          "explanation": "'Verde' means green in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "color-fill",
+          "type": "fillInBlanks",
+          "promptEnglish": "The apple is red",
+          "template": "Mărul este __BLANK__",
+          "correctBlanks": ["roșu"],
+          "bankOptions": ["roșu", "verde", "albastru", "galben"],
+          "explanation": "'Mărul este roșu' means 'The apple is red'.",
+          "points": 15
+        },
+        {
+          "id": "black-white",
+          "type": "multipleChoice",
+          "question": "Which pair means 'black and white'?",
+          "options": [
+            "roșu și albastru",
+            "negru și alb",
+            "verde și galben",
+            "maro și gri"
+          ],
+          "correctAnswer": "negru și alb",
+          "explanation": "'Negru' means black and 'alb' means white.",
+          "points": 10
+        },
+        {
+          "id": "translate-yellow",
+          "type": "translation",
+          "question": "How do you say 'yellow' in Romanian?",
+          "options": ["galben", "portocaliu", "verde", "roșu", "alb", "mov"],
+          "correctAnswer": ["galben"],
+          "explanation": "'Galben' means yellow in Romanian.",
+          "points": 15
+        },
+        {
+          "id": "favorite-color",
+          "type": "fillInBlanks",
+          "promptEnglish": "What color do you like?",
+          "template": "Ce __BLANK__ îți place?",
+          "correctBlanks": ["culoare"],
+          "bankOptions": ["culoare", "roșu", "verde", "albastru"],
+          "explanation": "'Ce culoare îți place?' means 'What color do you like?'",
+          "points": 15
+        },
+        {
+          "id": "color-brown",
+          "type": "multipleChoice",
+          "question": "What does 'maro' mean?",
+          "options": ["brown", "gray", "orange", "purple"],
+          "correctAnswer": "brown",
+          "explanation": "'Maro' means brown in Romanian.",
+          "points": 10
+        }
+      ],
+      "culturalNotes": [
+        "Red (roșu) is significant in Romanian folk culture, often appearing in traditional costumes.",
+        "Romanian folk art features bright, vibrant colors, especially in traditional clothing and carpets.",
+        "Some colors like 'roz' (pink) and 'mov' (purple) are borrowed from French.",
+        "In Romanian, colors change form based on the gender of the noun they describe."
+      ],
+      "tips": [
+        "Colors in Romanian can change endings: 'roșu' (masculine), 'roșie' (feminine).",
+        "Practice colors with everyday objects around you.",
+        "'Portocaliu' comes from 'portocală' (orange fruit) - similar to English!",
+        "Some colors like 'roz' and 'gri' don't change with gender."
+      ]
+    }
+  ]
+}

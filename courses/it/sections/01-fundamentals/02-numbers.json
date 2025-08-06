@@ -1,0 +1,291 @@
+{
+  "chapterId": "02-numbers",
+  "chapterMetadata": {
+    "id": "02-numbers",
+    "title": "02 Numbers",
+    "description": "Chapter 02-numbers",
+    "order": 2,
+    "difficulty": "beginner",
+    "estimatedHours": 5,
+    "totalLessons": 1
+  },
+  "lessons": [
+    {
+      "id": "common-numbers",
+      "title": "Numbers 1-10",
+      "icon": "Hash",
+      "xpReward": 15,
+      "gemRewardOnCompletion": 1,
+      "difficulty": "A1",
+      "vocabulary": [
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci"
+      ],
+      "reviewVocabulary": [
+        "ciao",
+        "grazie",
+        "per favore",
+        "buongiorno"
+      ],
+      "exercises": [
+        {
+          "id": "cn-ex1",
+          "type": "multipleChoice",
+          "question": "How do you say 'one' in Italian?",
+          "options": [
+            "Uno",
+            "Due",
+            "Tre",
+            "Quattro"
+          ],
+          "correctAnswer": "Uno",
+          "difficulty": "easy",
+          "concepts": [
+            "uno",
+            "numbers"
+          ],
+          "responseTimeTarget": 4000,
+          "explanation": "Uno = one. Remember: 'un' for masculine, 'una' for feminine"
+        },
+        {
+          "id": "cn-ex2",
+          "type": "matching",
+          "question": "Match the numbers",
+          "pairs": [
+            {
+              "prompt": {
+                "id": "cnp1",
+                "content": "2",
+                "matchId": "cna1"
+              },
+              "answer": {
+                "id": "cna1",
+                "content": "Due",
+                "matchId": "cnp1"
+              }
+            },
+            {
+              "prompt": {
+                "id": "cnp2",
+                "content": "3",
+                "matchId": "cna2"
+              },
+              "answer": {
+                "id": "cna2",
+                "content": "Tre",
+                "matchId": "cnp2"
+              }
+            },
+            {
+              "prompt": {
+                "id": "cnp3",
+                "content": "4",
+                "matchId": "cna3"
+              },
+              "answer": {
+                "id": "cna3",
+                "content": "Quattro",
+                "matchId": "cnp3"
+              }
+            }
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "due",
+            "tre",
+            "quattro"
+          ],
+          "responseTimeTarget": 10000
+        },
+        {
+          "id": "cn-ex3",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Two, please",
+          "direction": "en-it",
+          "correctAnswer": "Due, per favore",
+          "wordTranslations": {
+            "Two": "Due",
+            "please": "per favore"
+          },
+          "difficulty": "easy",
+          "concepts": [
+            "due",
+            "per-favore",
+            "ordering"
+          ],
+          "responseTimeTarget": 8000,
+          "explanation": "Using numbers with politeness from previous lesson"
+        },
+        {
+          "id": "cn-ex4",
+          "type": "translation",
+          "question": "Translate: 'Cinque'",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "correctAnswer": "Five",
+          "difficulty": "easy",
+          "concepts": [
+            "cinque",
+            "numbers"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cn-ex5",
+          "type": "fillInBlanks",
+          "question": "Complete the sequence:",
+          "promptEnglish": "Six, seven, eight",
+          "italianTemplate": "Sei, __BLANK__, otto",
+          "correctBlanks": [
+            "sette"
+          ],
+          "bankOptions": [
+            "cinque",
+            "sei",
+            "sette",
+            "otto",
+            "nove",
+            "dieci",
+            "quattro",
+            "tre",
+            "due"
+          ],
+          "difficulty": "medium",
+          "concepts": [
+            "sette",
+            "number-sequence"
+          ],
+          "responseTimeTarget": 6000
+        },
+        {
+          "id": "cn-ex6",
+          "type": "multipleChoice",
+          "question": "What number is 'nove'?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctAnswer": "9",
+          "difficulty": "easy",
+          "concepts": [
+            "nove",
+            "numbers"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cn-ex7",
+          "type": "sentenceTranslation",
+          "question": "Translate into Italian:",
+          "promptSentence": "Good morning! Three, thank you",
+          "direction": "en-it",
+          "correctAnswer": "Buongiorno! Tre, grazie",
+          "wordTranslations": {
+            "Good morning": "Buongiorno",
+            "Three": "Tre",
+            "thank you": "grazie"
+          },
+          "difficulty": "medium",
+          "concepts": [
+            "buongiorno",
+            "tre",
+            "grazie",
+            "combined-review"
+          ],
+          "responseTimeTarget": 10000,
+          "explanation": "Combining greetings and politeness with numbers"
+        },
+        {
+          "id": "cn-ex8",
+          "type": "translation",
+          "question": "Translate: 'Dieci'",
+          "options": [
+            "Eight",
+            "Nine",
+            "Ten",
+            "Eleven"
+          ],
+          "correctAnswer": "Ten",
+          "difficulty": "easy",
+          "concepts": [
+            "dieci",
+            "numbers"
+          ],
+          "responseTimeTarget": 4000
+        },
+        {
+          "id": "cn-ex9",
+          "type": "fillInBlanks",
+          "question": "Count in Italian:",
+          "promptEnglish": "One, two, three",
+          "italianTemplate": "__BLANK__, __BLANK__, __BLANK__",
+          "correctBlanks": [
+            "Uno",
+            "due",
+            "tre"
+          ],
+          "bankOptions": [
+            "Uno",
+            "due",
+            "tre",
+            "quattro",
+            "cinque",
+            "sei",
+            "sette",
+            "otto",
+            "nove",
+            "dieci"
+          ],
+          "difficulty": "easy",
+          "concepts": [
+            "uno",
+            "due",
+            "tre",
+            "counting"
+          ],
+          "responseTimeTarget": 8000
+        },
+        {
+          "id": "cn-ex10",
+          "type": "multipleChoice",
+          "question": "How would you order 'four coffees, please'?",
+          "options": [
+            "Quattro caffè, grazie",
+            "Quattro caffè, per favore",
+            "Quattro caffè, prego",
+            "Quattro caffè, ciao"
+          ],
+          "correctAnswer": "Quattro caffè, per favore",
+          "difficulty": "medium",
+          "concepts": [
+            "quattro",
+            "per-favore",
+            "practical-use"
+          ],
+          "responseTimeTarget": 6000,
+          "explanation": "Numbers + 'per favore' for polite requests"
+        }
+      ],
+      "culturalNotes": [
+        "Italians often use hand gestures when counting",
+        "Phone numbers are usually said in pairs: 06 (zero sei) 45 (quarantacinque)",
+        "Prices under €1 are said as 'centesimi' (cents)"
+      ]
+    }
+  ]
+}
